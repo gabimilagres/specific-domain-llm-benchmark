@@ -1,0 +1,19 @@
+{
+  "question_id": "revenue_growth_101",
+  "category": "revenue_growth",
+  "difficulty": "medium",
+  "company": "Nexus Communications Corp.",
+  "question": "What was the year-over-year revenue growth from FY2022 to FY2023?",
+  "ground_truth": "2.4%",
+  "ground_truth_numeric": 2.4,
+  "model_answer": "2.36%",
+  "model_answer_numeric": 2.36,
+  "is_correct": true,
+  "numeric_error": 0.04,
+  "latency_seconds": 4.348,
+  "prompt_tokens": 846,
+  "completion_tokens": 252,
+  "cost_usd": 0.0016848000000000002,
+  "error": null,
+  "raw_response": "Let's solve this step by step:\n\n1. Identify total revenue for FY2022:\n   FY2022 Total Revenue = $4,388.8 million\n\n2. Identify total revenue for FY2023:\n   FY2023 Total Revenue = $4,492.5 million\n\n3. Calculate the absolute dollar increase:\n   Revenue Increase = $4,492.5 million - $4,388.8 million = $103.7 million\n\n4. Calculate the percentage growth:\n   Revenue Growth % = ($103.7 million / $4,388.8 million) × 100\n                    = 0.0236 × 100\n                    = 2.36%\n\n5. Verify the calcula"
+}

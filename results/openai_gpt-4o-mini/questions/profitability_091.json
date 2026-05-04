@@ -1,0 +1,19 @@
+{
+  "question_id": "profitability_091",
+  "category": "profitability",
+  "difficulty": "easy",
+  "company": "Horizon Real Estate Trust",
+  "question": "What was the gross margin for FY2023?",
+  "ground_truth": "61.8%",
+  "ground_truth_numeric": 61.8,
+  "model_answer": "61.85%",
+  "model_answer_numeric": 61.85,
+  "is_correct": true,
+  "numeric_error": 0.05,
+  "latency_seconds": 3.208,
+  "prompt_tokens": 441,
+  "completion_tokens": 221,
+  "cost_usd": 0.00019874999999999998,
+  "error": null,
+  "raw_response": "To calculate the gross margin for Horizon Real Estate Trust (HRET) for FY2023, we will use the following formula:\n\n**Gross Margin = (Gross Profit / Revenue) × 100**\n\n1. **Identify Gross Profit and Revenue:**\n   - Total Gross Profit for FY2023: $458.7 million\n   - Total Revenue for FY2023: $742.2 million\n\n2. **Plug the values into the formula:**\n   \\[\n   \\text{Gross Margin} = \\left( \\frac{458.7}{742.2} \\right) \\times 100\n   \\]\n\n3. **Calculate the ratio:**\n   \\[\n   \\frac{458.7}{742.2} \\approx 0.61"
+}

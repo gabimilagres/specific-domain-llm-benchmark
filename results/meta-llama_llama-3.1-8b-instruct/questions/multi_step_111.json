@@ -1,0 +1,19 @@
+{
+  "question_id": "multi_step_111",
+  "category": "multi_step",
+  "difficulty": "hard",
+  "company": "Silverline Financial Group",
+  "question": "If Q4 revenue continues to grow at the same year-over-year rate observed between FY2022 and FY2023, what would the projected Q4 FY2024 revenue be?",
+  "ground_truth": "$338.5 million",
+  "ground_truth_numeric": 338.5,
+  "model_answer": "$338.5 million",
+  "model_answer_numeric": 338.5,
+  "is_correct": true,
+  "numeric_error": 0.0,
+  "latency_seconds": 4.095,
+  "prompt_tokens": 773,
+  "completion_tokens": 275,
+  "cost_usd": 6.288e-05,
+  "error": null,
+  "raw_response": "To find the projected Q4 FY2024 revenue, we need to calculate the year-over-year growth rate of Q4 revenue between FY2022 and FY2023.\n\nStep 1: Calculate the year-over-year growth rate of Q4 revenue between FY2022 and FY2023.\n\nQ4 FY2022 revenue = $271.8 million\nQ4 FY2023 revenue = $303.3 million\n\nYear-over-year growth rate = ((Q4 FY2023 revenue - Q4 FY2022 revenue) / Q4 FY2022 revenue) * 100\n= (($303.3 - $271.8) / $271.8) * 100\n= ($31.5 / $271.8) * 100\n= 11.59%\n\nStep 2: Apply the year-over-year g"
+}

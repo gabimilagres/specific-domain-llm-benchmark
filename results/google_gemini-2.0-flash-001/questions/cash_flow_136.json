@@ -1,0 +1,19 @@
+{
+  "question_id": "cash_flow_136",
+  "category": "cash_flow",
+  "difficulty": "medium",
+  "company": "Bluewater Maritime Holdings",
+  "question": "What is the free cash flow for FY2023?",
+  "ground_truth": "$283.2 million",
+  "ground_truth_numeric": 283.2,
+  "model_answer": "$283.2 million",
+  "model_answer_numeric": 283.2,
+  "is_correct": true,
+  "numeric_error": 0.0,
+  "latency_seconds": 1.307,
+  "prompt_tokens": 359,
+  "completion_tokens": 102,
+  "cost_usd": 7.67e-05,
+  "error": null,
+  "raw_response": "Here's the breakdown to calculate Bluewater Maritime Holdings' free cash flow for FY2023:\n\nFree Cash Flow (FCF) is calculated as Operating Cash Flow less Capital Expenditures.\n\nOperating Cash Flow = $470.1 million\nCapital Expenditures = ($186.9) million\n\nFCF = $470.1 million - $186.9 million = $283.2 million\n\nANSWER: $283.2 million\n"
+}

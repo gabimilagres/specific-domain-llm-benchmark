@@ -1,0 +1,19 @@
+{
+  "question_id": "revenue_growth_085",
+  "category": "revenue_growth",
+  "difficulty": "easy",
+  "company": "Atlas Industrial Holdings",
+  "question": "What was the revenue growth rate from Q1 to Q2 in FY2023?",
+  "ground_truth": "7.1%",
+  "ground_truth_numeric": 7.1,
+  "model_answer": "7.13%assistant",
+  "model_answer_numeric": 7.13,
+  "is_correct": true,
+  "numeric_error": 0.03,
+  "latency_seconds": 27.73,
+  "prompt_tokens": 486,
+  "completion_tokens": 512,
+  "cost_usd": 0.00016821,
+  "error": null,
+  "raw_response": "## Thinking\n\nAlright, let's figure out the revenue growth rate from Q1 to Q2 in FY2023. First, I need to find the revenue numbers for both quarters. Looking at the data, Q1 revenue is $731.2 million and Q2 revenue is $783.4 million. \n\nNow, I need to calculate the difference between these two revenues to see how much it grew. So, I'll subtract the Q1 revenue from the Q2 revenue: $783.4 million minus $731.2 million. Let me do the math... Okay, that gives me $52.2 million. \n\nNext, I want to find ou"
+}

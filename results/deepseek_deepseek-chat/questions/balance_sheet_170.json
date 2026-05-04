@@ -1,0 +1,19 @@
+{
+  "question_id": "balance_sheet_170",
+  "category": "balance_sheet",
+  "difficulty": "easy",
+  "company": "Horizon Real Estate Trust",
+  "question": "What is the working capital for FY2023?",
+  "ground_truth": "$152.1 million",
+  "ground_truth_numeric": 152.1,
+  "model_answer": "$152.1 million",
+  "model_answer_numeric": 152.1,
+  "is_correct": true,
+  "numeric_error": 0.0,
+  "latency_seconds": 4.774,
+  "prompt_tokens": 402,
+  "completion_tokens": 141,
+  "cost_usd": 9.576000000000002e-05,
+  "error": null,
+  "raw_response": "To calculate the working capital for Horizon Real Estate Trust (HRET) for FY2023, we follow these steps:\n\n### Step 1: Identify Current Assets and Current Liabilities\nFrom the balance sheet:\n- **Total Current Assets**: $301.1 million  \n- **Total Current Liabilities**: $149.0 million  \n\n### Step 2: Calculate Working Capital\nWorking Capital is calculated as:  \n**Working Capital = Total Current Assets - Total Current Liabilities**  \n\nPlugging in the numbers:  \nWorking Capital = $301.1 million - $149"
+}

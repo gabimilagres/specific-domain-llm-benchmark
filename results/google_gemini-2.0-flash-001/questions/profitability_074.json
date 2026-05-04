@@ -1,0 +1,19 @@
+{
+  "question_id": "profitability_074",
+  "category": "profitability",
+  "difficulty": "medium",
+  "company": "Meridian Technologies Inc.",
+  "question": "What was the operating margin for FY2023?",
+  "ground_truth": "33.6%",
+  "ground_truth_numeric": 33.6,
+  "model_answer": "33.65%",
+  "model_answer_numeric": 33.65,
+  "is_correct": true,
+  "numeric_error": 0.05,
+  "latency_seconds": 2.055,
+  "prompt_tokens": 522,
+  "completion_tokens": 159,
+  "cost_usd": 0.0001158,
+  "error": null,
+  "raw_response": "Here's the calculation of the operating margin for Meridian Technologies Inc. (MRDN) in FY2023:\n\n1.  **Identify Operating Income:** From the income statement, the operating income for FY2023 is $562.7 million.\n2.  **Identify Revenue:** From the income statement, the revenue for FY2023 is $1,672.4 million.\n3.  **Calculate Operating Margin:** Operating Margin = (Operating Income / Revenue) * 100\n\nOperating Margin = ($562.7 million / $1,672.4 million) * 100 = 33.645%\n\nANSWER: 33.65%\n"
+}

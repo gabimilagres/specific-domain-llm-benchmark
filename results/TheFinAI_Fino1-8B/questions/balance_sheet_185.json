@@ -1,0 +1,19 @@
+{
+  "question_id": "balance_sheet_185",
+  "category": "balance_sheet",
+  "difficulty": "easy",
+  "company": "Silverline Financial Group",
+  "question": "What is the working capital for FY2023?",
+  "ground_truth": "$230.2 million",
+  "ground_truth_numeric": 230.2,
+  "model_answer": "$230.2 millionassistant",
+  "model_answer_numeric": 230.2,
+  "is_correct": true,
+  "numeric_error": 0.0,
+  "latency_seconds": 29.694,
+  "prompt_tokens": 447,
+  "completion_tokens": 512,
+  "cost_usd": 0.00018012,
+  "error": null,
+  "raw_response": "## Thinking\n\nAlright, let's figure out the working capital for Silverline Financial Group's FY2023. First, I need to understand what working capital actually is. It's basically the difference between a company's current assets and current liabilities. So, I'll need to find those figures in the balance sheet.\n\nOkay, let's see... The current assets include cash and equivalents, accounts receivable, inventory, and other current assets. I see that the sum of these is $451.7 million. That's a pretty "
+}

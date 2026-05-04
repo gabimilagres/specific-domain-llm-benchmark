@@ -1,0 +1,19 @@
+{
+  "question_id": "profitability_173",
+  "category": "profitability",
+  "difficulty": "easy",
+  "company": "Silverline Financial Group",
+  "question": "What was the gross margin for FY2022?",
+  "ground_truth": "72.0%",
+  "ground_truth_numeric": 72.0,
+  "model_answer": "71.97%assistant",
+  "model_answer_numeric": 71.97,
+  "is_correct": true,
+  "numeric_error": 0.03,
+  "latency_seconds": 28.083,
+  "prompt_tokens": 474,
+  "completion_tokens": 512,
+  "cost_usd": 0.00017035,
+  "error": null,
+  "raw_response": "## Thinking\n\nAlright, let's figure out the gross margin for Silverline Financial Group's FY2022. First, I need to understand what gross margin actually is. It's basically the percentage of revenue that remains after accounting for the cost of goods sold, right? So, to get it, I'll divide the gross profit by the revenue and then multiply by 100 to convert it into a percentage.\n\nNow, let's see what numbers I have. The gross profit for the entire year is $746.0 million, and the total revenue is $1,"
+}

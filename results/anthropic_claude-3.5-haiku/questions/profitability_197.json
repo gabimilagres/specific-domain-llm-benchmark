@@ -1,0 +1,19 @@
+{
+  "question_id": "profitability_197",
+  "category": "profitability",
+  "difficulty": "easy",
+  "company": "Horizon Real Estate Trust",
+  "question": "What was the gross margin for FY2021?",
+  "ground_truth": "62.3%",
+  "ground_truth_numeric": 62.3,
+  "model_answer": "62.33%",
+  "model_answer_numeric": 62.33,
+  "is_correct": true,
+  "numeric_error": 0.03,
+  "latency_seconds": 3.587,
+  "prompt_tokens": 480,
+  "completion_tokens": 206,
+  "cost_usd": 0.0012079999999999999,
+  "error": null,
+  "raw_response": "Let's solve this step by step:\n\n1. Gross Margin Formula:\n   Gross Margin = (Gross Profit ÷ Revenue) × 100%\n\n2. Identify the values from the income statement:\n   - Gross Profit for FY2021: $390.9 million\n   - Revenue for FY2021: $627.4 million\n\n3. Calculate Gross Margin:\n   Gross Margin = ($390.9 million ÷ $627.4 million) × 100%\n               = 0.6233 × 100%\n               = 62.33%\n\n4. Verify the calculation:\n   - Gross Profit: $390.9 million ✓\n   - Revenue: $627.4 million ✓\n   - Percentage calc"
+}

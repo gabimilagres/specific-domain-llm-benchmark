@@ -1,0 +1,19 @@
+{
+  "question_id": "cash_flow_183",
+  "category": "cash_flow",
+  "difficulty": "medium",
+  "company": "Redwood Retail Partners",
+  "question": "What is the free cash flow for FY2023?",
+  "ground_truth": "$216.1 million",
+  "ground_truth_numeric": 216.1,
+  "model_answer": "$216.1 millionassistant",
+  "model_answer_numeric": 216.1,
+  "is_correct": true,
+  "numeric_error": 0.0,
+  "latency_seconds": 29.499,
+  "prompt_tokens": 368,
+  "completion_tokens": 512,
+  "cost_usd": 0.00017894,
+  "error": null,
+  "raw_response": "## Thinking\n\nAlright, let's figure out the free cash flow for Redwood Retail Partners in FY2023. First, I need to understand what free cash flow really means. It's basically the cash left after the company pays for its operating and investing activities. So, I'll start by looking at those two parts.\n\nOkay, let's see what we've got. The operating cash flow is $315.6 million. That's the cash generated from the company's core business operations. Now, for investing activities, it looks like they sp"
+}

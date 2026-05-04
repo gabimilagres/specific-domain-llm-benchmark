@@ -1,0 +1,19 @@
+{
+  "question_id": "cash_flow_097",
+  "category": "cash_flow",
+  "difficulty": "medium",
+  "company": "Meridian Technologies Inc.",
+  "question": "What is the free cash flow for FY2023?",
+  "ground_truth": "$382.9 million",
+  "ground_truth_numeric": 382.9,
+  "model_answer": "$382.9 millionassistant",
+  "model_answer_numeric": 382.9,
+  "is_correct": true,
+  "numeric_error": 0.0,
+  "latency_seconds": 27.675,
+  "prompt_tokens": 368,
+  "completion_tokens": 512,
+  "cost_usd": 0.00016787,
+  "error": null,
+  "raw_response": "## Thinking\n\nAlright, let's figure out the free cash flow for Meridian Technologies Inc. for the year FY2023. First, I need to understand what free cash flow really means. It's basically the cash left after the company pays for its operational and investment activities. So, I need to look at the cash flow from operating activities and subtract any cash used in investing activities.\n\nLet's start with the operating activities. The cash flow from these activities is $539.2 million. That's a pretty "
+}

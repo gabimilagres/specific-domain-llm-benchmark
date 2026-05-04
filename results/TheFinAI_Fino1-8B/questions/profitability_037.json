@@ -1,0 +1,19 @@
+{
+  "question_id": "profitability_037",
+  "category": "profitability",
+  "difficulty": "easy",
+  "company": "Pinnacle Healthcare Systems",
+  "question": "What was the gross margin for FY2023?",
+  "ground_truth": "45.0%",
+  "ground_truth_numeric": 45.0,
+  "model_answer": "45.03%assistant",
+  "model_answer_numeric": 45.03,
+  "is_correct": true,
+  "numeric_error": 0.03,
+  "latency_seconds": 29.593,
+  "prompt_tokens": 477,
+  "completion_tokens": 512,
+  "cost_usd": 0.00017951,
+  "error": null,
+  "raw_response": "## Thinking\n\nAlright, let's figure out the gross margin for Pinnacle Healthcare Systems for the entire year FY2023. First, I need to understand what gross margin actually is. It's basically the percentage of revenue that remains after accounting for the cost of goods sold, right? So, to find it, I'll need the revenue and the cost of revenue numbers.\n\nOkay, let's see what the data says. The total revenue for the year is $2,225.1 million. Got it. Now, the total cost of revenue, which is like the c"
+}

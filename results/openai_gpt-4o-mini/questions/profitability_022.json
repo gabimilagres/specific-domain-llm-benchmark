@@ -1,0 +1,19 @@
+{
+  "question_id": "profitability_022",
+  "category": "profitability",
+  "difficulty": "easy",
+  "company": "Atlas Industrial Holdings",
+  "question": "What was the gross margin for FY2021?",
+  "ground_truth": "36.9%",
+  "ground_truth_numeric": 36.9,
+  "model_answer": "36.85%",
+  "model_answer_numeric": 36.85,
+  "is_correct": true,
+  "numeric_error": 0.05,
+  "latency_seconds": 3.273,
+  "prompt_tokens": 446,
+  "completion_tokens": 214,
+  "cost_usd": 0.00019529999999999998,
+  "error": null,
+  "raw_response": "To calculate the gross margin for FY2021, we need to use the formula for gross margin, which is:\n\n\\[\n\\text{Gross Margin} = \\frac{\\text{Gross Profit}}{\\text{Revenue}}\n\\]\n\nFrom the income statement data provided, we have:\n\n- **Gross Profit for FY2021**: $1,040.6 million\n- **Revenue for FY2021**: $2,821.6 million\n\nNow, we can plug these values into the formula:\n\n\\[\n\\text{Gross Margin} = \\frac{1,040.6}{2,821.6}\n\\]\n\nCalculating this gives:\n\n\\[\n\\text{Gross Margin} \\approx 0.3685\n\\]\n\nTo express this as"
+}

@@ -1,0 +1,19 @@
+{
+  "question_id": "balance_sheet_118",
+  "category": "balance_sheet",
+  "difficulty": "easy",
+  "company": "Atlas Industrial Holdings",
+  "question": "What is the working capital for FY2023?",
+  "ground_truth": "$608.3 million",
+  "ground_truth_numeric": 608.3,
+  "model_answer": "$608.3 million",
+  "model_answer_numeric": 608.3,
+  "is_correct": true,
+  "numeric_error": 0.0,
+  "latency_seconds": 3.994,
+  "prompt_tokens": 466,
+  "completion_tokens": 279,
+  "cost_usd": 0.0014888,
+  "error": null,
+  "raw_response": "Let's solve this step by step:\n\n1. Working Capital Definition:\n   Working Capital = Total Current Assets - Total Current Liabilities\n\n2. Identify Current Assets:\n   Total Current Assets = $1,135.2 million\n\n3. Identify Current Liabilities:\n   Total Current Liabilities = $526.9 million\n\n4. Calculate Working Capital:\n   $1,135.2 million - $526.9 million = $608.3 million\n\n5. Verify the calculation:\n   Current Assets Components:\n   - Cash & Equivalents:          $278.9 million\n   - Accounts Receivabl"
+}

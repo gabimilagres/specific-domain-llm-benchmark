@@ -1,0 +1,19 @@
+{
+  "question_id": "cash_flow_042",
+  "category": "cash_flow",
+  "difficulty": "medium",
+  "company": "Ironclad Defense Systems",
+  "question": "What is the free cash flow for FY2023?",
+  "ground_truth": "$383.1 million",
+  "ground_truth_numeric": 383.1,
+  "model_answer": "$256.6 million.assistant",
+  "model_answer_numeric": 256.6,
+  "is_correct": false,
+  "numeric_error": 126.5,
+  "latency_seconds": 28.507,
+  "prompt_tokens": 368,
+  "completion_tokens": 512,
+  "cost_usd": 0.00017292,
+  "error": null,
+  "raw_response": "## Thinking\n\nAlright, let's figure out the free cash flow for Ironclad Defense Systems in FY2023. First, I need to understand what free cash flow really means. It's essentially the cash left after the company pays for its operational and investment activities. So, I'll start by looking at the cash flow from operating activities, which is $551.7 million. That's a pretty solid amount.\n\nNow, let's see what's going out. The company spent $168.6 million on capital expenditures. That's a significant c"
+}

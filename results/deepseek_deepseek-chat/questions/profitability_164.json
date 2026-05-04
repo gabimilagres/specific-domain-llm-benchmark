@@ -1,0 +1,19 @@
+{
+  "question_id": "profitability_164",
+  "category": "profitability",
+  "difficulty": "easy",
+  "company": "Cascade Pharmaceuticals",
+  "question": "What was the gross margin for FY2023?",
+  "ground_truth": "75.0%",
+  "ground_truth_numeric": 75.0,
+  "model_answer": "74.95%",
+  "model_answer_numeric": 74.95,
+  "is_correct": true,
+  "numeric_error": 0.05,
+  "latency_seconds": 4.908,
+  "prompt_tokens": 433,
+  "completion_tokens": 178,
+  "cost_usd": 0.00011046000000000001,
+  "error": null,
+  "raw_response": "To calculate the gross margin for FY2023, we'll follow these steps:\n\n1. **Gross Profit**: This is already provided in the income statement as $877.1 million for FY2023.\n2. **Revenue**: This is also provided as $1,170.2 million for FY2023.\n3. **Gross Margin Formula**: \n   \\[\n   \\text{Gross Margin} = \\left( \\frac{\\text{Gross Profit}}{\\text{Revenue}} \\right) \\times 100\n   \\]\n\n4. **Calculation**:\n   \\[\n   \\text{Gross Margin} = \\left( \\frac{877.1}{1,170.2} \\right) \\times 100 = 74.95\\%\n   \\]\n\nThus, th"
+}

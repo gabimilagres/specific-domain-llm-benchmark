@@ -1,0 +1,19 @@
+{
+  "question_id": "financial_ratios_169",
+  "category": "financial_ratios",
+  "difficulty": "easy",
+  "company": "Redwood Retail Partners",
+  "question": "What is the debt-to-equity ratio for FY2023?",
+  "ground_truth": "1.40",
+  "ground_truth_numeric": 1.4,
+  "model_answer": "139.5%assistant",
+  "model_answer_numeric": 139.5,
+  "is_correct": false,
+  "numeric_error": 138.1,
+  "latency_seconds": 37.475,
+  "prompt_tokens": 450,
+  "completion_tokens": 512,
+  "cost_usd": 0.00022732,
+  "error": null,
+  "raw_response": "## Thinking\n\nAlright, let's figure out the debt-to-equity ratio for Redwood Retail Partners. First, I need to understand what this ratio actually tells us. It's basically a way to see how much a company is using debt to finance its operations compared to the value provided by shareholders. So, we take the total liabilities and divide them by the total equity.\n\nNow, let's find the numbers we need. Looking at the liabilities, I see that the total liabilities are $930.1 million. That's a pretty big"
+}

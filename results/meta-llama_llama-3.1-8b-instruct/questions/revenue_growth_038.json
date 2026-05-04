@@ -1,0 +1,19 @@
+{
+  "question_id": "revenue_growth_038",
+  "category": "revenue_growth",
+  "difficulty": "easy",
+  "company": "Bluewater Maritime Holdings",
+  "question": "What was the revenue growth rate from Q1 to Q2 in FY2022?",
+  "ground_truth": "3.1%",
+  "ground_truth_numeric": 3.1,
+  "model_answer": "3.05%",
+  "model_answer_numeric": 3.05,
+  "is_correct": true,
+  "numeric_error": 0.05,
+  "latency_seconds": 3.454,
+  "prompt_tokens": 457,
+  "completion_tokens": 220,
+  "cost_usd": 4.062e-05,
+  "error": null,
+  "raw_response": "To find the revenue growth rate from Q1 to Q2 in FY2022, we need to calculate the percentage change in revenue between these two quarters.\n\nStep 1: Identify the revenue figures for Q1 and Q2.\n- Q1 Revenue: $655.1 million\n- Q2 Revenue: $675.1 million\n\nStep 2: Calculate the difference in revenue between Q2 and Q1.\n- Difference = Q2 Revenue - Q1 Revenue\n- Difference = $675.1 million - $655.1 million\n- Difference = $20 million\n\nStep 3: Calculate the percentage change in revenue from Q1 to Q2.\n- Perc"
+}

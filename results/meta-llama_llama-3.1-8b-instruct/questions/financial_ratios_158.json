@@ -1,0 +1,19 @@
+{
+  "question_id": "financial_ratios_158",
+  "category": "financial_ratios",
+  "difficulty": "easy",
+  "company": "Pacific Coast Energy Corp.",
+  "question": "What is the debt-to-equity ratio for FY2023?",
+  "ground_truth": "0.81",
+  "ground_truth_numeric": 0.81,
+  "model_answer": "0.705",
+  "model_answer_numeric": 0.705,
+  "is_correct": false,
+  "numeric_error": 0.105,
+  "latency_seconds": 4.916,
+  "prompt_tokens": 435,
+  "completion_tokens": 203,
+  "cost_usd": 3.828e-05,
+  "error": null,
+  "raw_response": "To calculate the debt-to-equity ratio, we need to follow these steps:\n\n1. Identify the total debt and total equity from the balance sheet.\n\nTotal Debt = Total Current Liabilities + Long-Term Debt\n= $765.5 + $609.5\n= $1,375.0 million\n\nTotal Equity = Total Equity\n= $1,951.2 million\n\n2. Calculate the debt-to-equity ratio by dividing the total debt by the total equity.\n\nDebt-to-Equity Ratio = Total Debt / Total Equity\n= $1,375.0 million / $1,951.2 million\n= 0.705\n\nTo express this ratio as a percenta"
+}

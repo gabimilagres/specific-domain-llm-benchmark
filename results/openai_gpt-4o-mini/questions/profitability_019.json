@@ -1,0 +1,19 @@
+{
+  "question_id": "profitability_019",
+  "category": "profitability",
+  "difficulty": "medium",
+  "company": "Hartwell Consumer Brands",
+  "question": "What was the operating margin for FY2023?",
+  "ground_truth": "22.5%",
+  "ground_truth_numeric": 22.5,
+  "model_answer": "22.4%",
+  "model_answer_numeric": 22.4,
+  "is_correct": true,
+  "numeric_error": 0.1,
+  "latency_seconds": 3.07,
+  "prompt_tokens": 448,
+  "completion_tokens": 205,
+  "cost_usd": 0.00019020000000000002,
+  "error": null,
+  "raw_response": "To calculate the operating margin for Hartwell Consumer Brands (HCBR) for FY2023, we will use the following formula:\n\n\\[\n\\text{Operating Margin} = \\frac{\\text{Operating Income}}{\\text{Revenue}}\n\\]\n\nFrom the income statement provided, we have:\n\n- **Operating Income (FY Total)**: $518.1 million\n- **Revenue (FY Total)**: $2,305.2 million\n\nNow, we can plug these values into the formula:\n\n\\[\n\\text{Operating Margin} = \\frac{518.1}{2305.2}\n\\]\n\nCalculating the above expression:\n\n\\[\n\\text{Operating Margi"
+}

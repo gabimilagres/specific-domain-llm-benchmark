@@ -1,0 +1,19 @@
+{
+  "question_id": "profitability_037",
+  "category": "profitability",
+  "difficulty": "easy",
+  "company": "Pinnacle Healthcare Systems",
+  "question": "What was the gross margin for FY2023?",
+  "ground_truth": "45.0%",
+  "ground_truth_numeric": 45.0,
+  "model_answer": "45.0%",
+  "model_answer_numeric": 45.0,
+  "is_correct": true,
+  "numeric_error": 0.0,
+  "latency_seconds": 3.433,
+  "prompt_tokens": 451,
+  "completion_tokens": 244,
+  "cost_usd": 4.17e-05,
+  "error": null,
+  "raw_response": "To calculate the gross margin for FY2023, we need to follow these steps:\n\n1. Calculate the gross profit for FY2023.\n2. Calculate the revenue for FY2023.\n3. Calculate the gross margin percentage.\n\nStep 1: Calculate the gross profit for FY2023.\n\nGross Profit = $239.4 million (Q1) + $254.7 million (Q2) + $252.2 million (Q3) + $254.3 million (Q4)\nGross Profit = $1,000.6 million\n\nStep 2: Calculate the revenue for FY2023.\n\nRevenue = $533.6 million (Q1) + $558.2 million (Q2) + $558.5 million (Q3) + $57"
+}

@@ -1,0 +1,19 @@
+{
+  "question_id": "balance_sheet_044",
+  "category": "balance_sheet",
+  "difficulty": "easy",
+  "company": "Summit Mining Corporation",
+  "question": "What is the working capital for FY2023?",
+  "ground_truth": "$451.7 million",
+  "ground_truth_numeric": 451.7,
+  "model_answer": "$451.7 million",
+  "model_answer_numeric": 451.7,
+  "is_correct": true,
+  "numeric_error": 0.0,
+  "latency_seconds": 2.151,
+  "prompt_tokens": 415,
+  "completion_tokens": 125,
+  "cost_usd": 0.00013725,
+  "error": null,
+  "raw_response": "To calculate the working capital for Summit Mining Corporation (SMMC) for FY2023, we will use the formula:\n\n**Working Capital = Total Current Assets - Total Current Liabilities**\n\nFrom the provided balance sheet data:\n\n- **Total Current Assets**: $863.0 million\n- **Total Current Liabilities**: $411.3 million\n\nNow, we will perform the calculation:\n\n**Working Capital = $863.0 million - $411.3 million**\n\nCalculating this gives:\n\n**Working Capital = $451.7 million**\n\nThus, the final answer is:\n\nANSW"
+}

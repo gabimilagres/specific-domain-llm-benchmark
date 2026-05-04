@@ -1,0 +1,19 @@
+{
+  "question_id": "profitability_179",
+  "category": "profitability",
+  "difficulty": "easy",
+  "company": "Starboard Logistics Inc.",
+  "question": "What was the gross margin for FY2022?",
+  "ground_truth": "29.2%",
+  "ground_truth_numeric": 29.2,
+  "model_answer": "29.15%",
+  "model_answer_numeric": 29.15,
+  "is_correct": true,
+  "numeric_error": 0.05,
+  "latency_seconds": 4.136,
+  "prompt_tokens": 445,
+  "completion_tokens": 206,
+  "cost_usd": 0.00019035,
+  "error": null,
+  "raw_response": "To calculate the gross margin for FY2022, we will use the formula for gross margin, which is:\n\n\\[\n\\text{Gross Margin} = \\frac{\\text{Gross Profit}}{\\text{Revenue}}\n\\]\n\nFrom the provided income statement data, we have:\n\n- **Total Revenue for FY2022**: $3,290.6 million\n- **Total Gross Profit for FY2022**: $960.5 million\n\nNow, we can substitute these values into the formula:\n\n\\[\n\\text{Gross Margin} = \\frac{960.5}{3290.6}\n\\]\n\nCalculating this gives:\n\n\\[\n\\text{Gross Margin} = 0.2915\n\\]\n\nTo express thi"
+}

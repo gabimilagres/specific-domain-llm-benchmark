@@ -1,0 +1,19 @@
+{
+  "question_id": "profitability_018",
+  "category": "profitability",
+  "difficulty": "easy",
+  "company": "Atlas Industrial Holdings",
+  "question": "What was the gross margin for FY2023?",
+  "ground_truth": "38.5%",
+  "ground_truth_numeric": 38.5,
+  "model_answer": "5.62%assistant",
+  "model_answer_numeric": 5.62,
+  "is_correct": false,
+  "numeric_error": 32.88,
+  "latency_seconds": 29.004,
+  "prompt_tokens": 479,
+  "completion_tokens": 512,
+  "cost_usd": 0.00017594,
+  "error": null,
+  "raw_response": "## Thinking\n\nAlright, let's figure out the gross margin for FY2023. First, I need to understand what gross margin is. It's basically the percentage of revenue that remains after accounting for the cost of goods sold. So, I'll need the revenue and the cost of revenue for this calculation.\n\nLooking at the data, the total revenue for the year is $3,041.2 million. Got it. Now, the cost of revenue, which is also known as the cost of goods sold, is $1,870.5 million. Okay, I have both numbers I need.\n\n"
+}

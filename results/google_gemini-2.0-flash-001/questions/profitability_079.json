@@ -1,0 +1,19 @@
+{
+  "question_id": "profitability_079",
+  "category": "profitability",
+  "difficulty": "easy",
+  "company": "Ironclad Defense Systems",
+  "question": "What was the gross margin for FY2021?",
+  "ground_truth": "43.7%",
+  "ground_truth_numeric": 43.7,
+  "model_answer": "Here's the",
+  "model_answer_numeric": null,
+  "is_correct": false,
+  "numeric_error": null,
+  "latency_seconds": 1.674,
+  "prompt_tokens": 521,
+  "completion_tokens": 4,
+  "cost_usd": 5.37e-05,
+  "error": null,
+  "raw_response": "Here's the"
+}

@@ -1,0 +1,19 @@
+{
+  "question_id": "comparative_157",
+  "category": "comparative",
+  "difficulty": "easy",
+  "company": "Starboard Logistics Inc.",
+  "question": "Which segment had the highest total revenue in FY2023, and what was the amount?",
+  "ground_truth": "Freight Transport: $1987.0 million",
+  "ground_truth_numeric": 1987.0,
+  "model_answer": "Freight Transport, $1,987.0 million.assistant",
+  "model_answer_numeric": 1987.0,
+  "is_correct": true,
+  "numeric_error": 0.0,
+  "latency_seconds": 28.959,
+  "prompt_tokens": 324,
+  "completion_tokens": 512,
+  "cost_usd": 0.00017566,
+  "error": null,
+  "raw_response": "## Thinking\n\nAlright, let's figure out which segment had the highest revenue in FY2023. First, I'll look at the numbers for each segment. We've got three segments here: Freight Transport, Warehousing, and Last-Mile Delivery.\n\nOkay, let's start with Freight Transport. The revenue numbers are $461.3 million for Q1, $482.0 million for Q2, $493.0 million for Q3, and $550.7 million for Q4. If I add these up, I get $1,987.0 million for the year. That's quite a bit!\n\nNext, let's check out Warehousing. "
+}

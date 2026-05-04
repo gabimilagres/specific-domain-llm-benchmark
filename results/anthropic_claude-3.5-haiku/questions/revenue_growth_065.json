@@ -1,0 +1,19 @@
+{
+  "question_id": "revenue_growth_065",
+  "category": "revenue_growth",
+  "difficulty": "medium",
+  "company": "Ironclad Defense Systems",
+  "question": "What was the year-over-year revenue growth from FY2022 to FY2023?",
+  "ground_truth": "8.6%",
+  "ground_truth_numeric": 8.6,
+  "model_answer": "8.6%",
+  "model_answer_numeric": 8.6,
+  "is_correct": true,
+  "numeric_error": 0.0,
+  "latency_seconds": 3.848,
+  "prompt_tokens": 822,
+  "completion_tokens": 222,
+  "cost_usd": 0.0015456,
+  "error": null,
+  "raw_response": "Let's solve this step by step:\n\n1. Identify total revenue for FY2022:\n   FY2022 Total Revenue = $2,341.6 million\n\n2. Identify total revenue for FY2023:\n   FY2023 Total Revenue = $2,544.0 million\n\n3. Calculate revenue growth:\n   Revenue Growth = FY2023 Revenue - FY2022 Revenue\n   = $2,544.0 million - $2,341.6 million\n   = $202.4 million\n\n4. Calculate percentage growth:\n   Percentage Growth = (Revenue Growth / FY2022 Revenue) × 100\n   = ($202.4 million / $2,341.6 million) × 100\n   = 0.0864 × 100\n "
+}

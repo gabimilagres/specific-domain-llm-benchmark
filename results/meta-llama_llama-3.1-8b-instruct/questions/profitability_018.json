@@ -1,0 +1,19 @@
+{
+  "question_id": "profitability_018",
+  "category": "profitability",
+  "difficulty": "easy",
+  "company": "Atlas Industrial Holdings",
+  "question": "What was the gross margin for FY2023?",
+  "ground_truth": "38.5%",
+  "ground_truth_numeric": 38.5,
+  "model_answer": "38.5%",
+  "model_answer_numeric": 38.5,
+  "is_correct": true,
+  "numeric_error": 0.0,
+  "latency_seconds": 4.836,
+  "prompt_tokens": 453,
+  "completion_tokens": 247,
+  "cost_usd": 4.2000000000000004e-05,
+  "error": null,
+  "raw_response": "To calculate the gross margin for FY2023, we need to follow these steps:\n\n1. Calculate the gross profit for FY2023.\n2. Calculate the revenue for FY2023.\n3. Calculate the gross margin percentage.\n\nStep 1: Calculate the gross profit for FY2023.\n\nGross Profit = $279.5 (Q1) + $308.5 (Q2) + $286.7 (Q3) + $296.2 (Q4)\nGross Profit = $1,170.9 million\n\nStep 2: Calculate the revenue for FY2023.\n\nRevenue = $731.2 (Q1) + $783.4 (Q2) + $789.8 (Q3) + $736.8 (Q4)\nRevenue = $3,041.2 million\n\nStep 3: Calculate t"
+}

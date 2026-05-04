@@ -1,0 +1,19 @@
+{
+  "question_id": "financial_ratios_075",
+  "category": "financial_ratios",
+  "difficulty": "easy",
+  "company": "Hartwell Consumer Brands",
+  "question": "What is the debt-to-equity ratio for FY2023?",
+  "ground_truth": "0.58",
+  "ground_truth_numeric": 0.58,
+  "model_answer": "57.9%assistant",
+  "model_answer_numeric": 57.9,
+  "is_correct": false,
+  "numeric_error": 57.32,
+  "latency_seconds": 29.952,
+  "prompt_tokens": 459,
+  "completion_tokens": 512,
+  "cost_usd": 0.00018169,
+  "error": null,
+  "raw_response": "## Thinking\n\nAlright, let's figure out the debt-to-equity ratio for Hartwell Consumer Brands in FY2023. First, I need to understand what this ratio actually tells us. It's basically a measure of how much debt the company is using compared to the value of its equity. So, we'll divide total liabilities by total equity.\n\nNow, let's gather the numbers we need. From the balance sheet, the total liabilities are $965.6 million. That's the sum of all the liabilities like accounts payable, short-term deb"
+}

@@ -1,0 +1,19 @@
+{
+  "question_id": "revenue_growth_016",
+  "category": "revenue_growth",
+  "difficulty": "easy",
+  "company": "Silverline Financial Group",
+  "question": "What was the revenue growth rate from Q1 to Q2 in FY2022?",
+  "ground_truth": "7.7%",
+  "ground_truth_numeric": 7.7,
+  "model_answer": "7.72%",
+  "model_answer_numeric": 7.72,
+  "is_correct": true,
+  "numeric_error": 0.02,
+  "latency_seconds": 10.227,
+  "prompt_tokens": 456,
+  "completion_tokens": 202,
+  "cost_usd": 3.9479999999999995e-05,
+  "error": null,
+  "raw_response": "To find the revenue growth rate from Q1 to Q2 in FY2022, we need to calculate the percentage change in revenue from Q1 to Q2.\n\nStep 1: Identify the revenue figures for Q1 and Q2.\nQ1 Revenue = $240.9 million\nQ2 Revenue = $259.5 million\n\nStep 2: Calculate the difference in revenue between Q2 and Q1.\nRevenue Difference = Q2 Revenue - Q1 Revenue\n= $259.5 million - $240.9 million\n= $18.6 million\n\nStep 3: Calculate the percentage change in revenue from Q1 to Q2.\nRevenue Growth Rate = (Revenue Differen"
+}

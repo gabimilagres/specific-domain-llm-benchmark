@@ -1,0 +1,19 @@
+{
+  "question_id": "profitability_172",
+  "category": "profitability",
+  "difficulty": "medium",
+  "company": "Pinnacle Healthcare Systems",
+  "question": "What was the operating margin for FY2023?",
+  "ground_truth": "19.9%",
+  "ground_truth_numeric": 19.9,
+  "model_answer": "19.95%assistant",
+  "model_answer_numeric": 19.95,
+  "is_correct": true,
+  "numeric_error": 0.05,
+  "latency_seconds": 29.659,
+  "prompt_tokens": 477,
+  "completion_tokens": 512,
+  "cost_usd": 0.00017991,
+  "error": null,
+  "raw_response": "## Thinking\n\nAlright, let's figure out the operating margin for Pinnacle Healthcare Systems for the entire year FY2023. First, I need to understand what operating margin is. It's basically the percentage of revenue that remains after covering operating expenses, right? So, I'll need the revenue and the operating income for this calculation.\n\nOkay, looking at the data, the total revenue for FY2023 is $2,225.1 million. Got it. Now, I need the operating income. According to the data, the operating "
+}

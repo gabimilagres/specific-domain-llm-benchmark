@@ -1,0 +1,19 @@
+{
+  "question_id": "cash_flow_057",
+  "category": "cash_flow",
+  "difficulty": "medium",
+  "company": "Nexus Communications Corp.",
+  "question": "What is the free cash flow for FY2023?",
+  "ground_truth": "$849.3 million",
+  "ground_truth_numeric": 849.3,
+  "model_answer": "$849.3 million",
+  "model_answer_numeric": 849.3,
+  "is_correct": true,
+  "numeric_error": 0.0,
+  "latency_seconds": 1.264,
+  "prompt_tokens": 367,
+  "completion_tokens": 107,
+  "cost_usd": 7.950000000000001e-05,
+  "error": null,
+  "raw_response": "Here's the calculation of free cash flow for Nexus Communications Corp. (NXCC) for FY2023:\n\nFree Cash Flow (FCF) is calculated as Operating Cash Flow less Capital Expenditures.\n\nOperating Cash Flow = $1,154.6 million\nCapital Expenditures = ($305.3) million\n\nFCF = $1,154.6 - $305.3 = $849.3 million\n\nANSWER: $849.3 million\n"
+}

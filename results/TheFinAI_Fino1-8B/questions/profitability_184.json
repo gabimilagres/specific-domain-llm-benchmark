@@ -1,0 +1,19 @@
+{
+  "question_id": "profitability_184",
+  "category": "profitability",
+  "difficulty": "easy",
+  "company": "Pacific Coast Energy Corp.",
+  "question": "What was the gross margin for FY2022?",
+  "ground_truth": "42.3%",
+  "ground_truth_numeric": 42.3,
+  "model_answer": "42.49%assistant",
+  "model_answer_numeric": 42.49,
+  "is_correct": true,
+  "numeric_error": 0.19,
+  "latency_seconds": 29.649,
+  "prompt_tokens": 483,
+  "completion_tokens": 512,
+  "cost_usd": 0.00017985,
+  "error": null,
+  "raw_response": "## Thinking\n\nAlright, let's figure out the gross margin for Pacific Coast Energy Corp. for the entire year 2022. First, I need to understand what gross margin is. It's basically the percentage of revenue that remains after accounting for the cost of goods sold. So, to calculate it, I'll take the gross profit and divide it by the revenue, then multiply by 100 to get a percentage.\n\nNow, let's find the numbers I need. The gross profit for the year is $1,517.8 million, and the total revenue is $3,58"
+}

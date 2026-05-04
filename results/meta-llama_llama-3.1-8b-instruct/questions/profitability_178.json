@@ -1,0 +1,19 @@
+{
+  "question_id": "profitability_178",
+  "category": "profitability",
+  "difficulty": "easy",
+  "company": "Greenfield Agricultural Inc.",
+  "question": "What was the gross margin for FY2022?",
+  "ground_truth": "36.5%",
+  "ground_truth_numeric": 36.5,
+  "model_answer": "36.4%",
+  "model_answer_numeric": 36.4,
+  "is_correct": true,
+  "numeric_error": 0.1,
+  "latency_seconds": 3.049,
+  "prompt_tokens": 450,
+  "completion_tokens": 177,
+  "cost_usd": 3.7619999999999996e-05,
+  "error": null,
+  "raw_response": "To calculate the gross margin for FY2022, we need to follow these steps:\n\n1. Calculate the gross profit for FY2022.\n2. Calculate the revenue for FY2022.\n3. Calculate the gross margin percentage.\n\nStep 1: Calculate the gross profit for FY2022.\n\nGross Profit = $619.1 million (already given in the data)\n\nStep 2: Calculate the revenue for FY2022.\n\nRevenue = $1,698.3 million (already given in the data)\n\nStep 3: Calculate the gross margin percentage.\n\nGross Margin = (Gross Profit / Revenue) * 100\n= ($"
+}

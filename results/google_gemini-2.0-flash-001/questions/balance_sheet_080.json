@@ -1,0 +1,19 @@
+{
+  "question_id": "balance_sheet_080",
+  "category": "balance_sheet",
+  "difficulty": "easy",
+  "company": "Nexus Communications Corp.",
+  "question": "What is the working capital for FY2023?",
+  "ground_truth": "$812.5 million",
+  "ground_truth_numeric": 812.5,
+  "model_answer": "Working capital is calculated as",
+  "model_answer_numeric": null,
+  "is_correct": false,
+  "numeric_error": null,
+  "latency_seconds": 1.472,
+  "prompt_tokens": 466,
+  "completion_tokens": 5,
+  "cost_usd": 4.86e-05,
+  "error": null,
+  "raw_response": "Working capital is calculated as"
+}

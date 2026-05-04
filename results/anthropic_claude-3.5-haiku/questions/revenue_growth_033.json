@@ -1,0 +1,19 @@
+{
+  "question_id": "revenue_growth_033",
+  "category": "revenue_growth",
+  "difficulty": "easy",
+  "company": "Pinnacle Healthcare Systems",
+  "question": "What was the revenue growth rate from Q1 to Q2 in FY2021?",
+  "ground_truth": "5.3%",
+  "ground_truth_numeric": 5.3,
+  "model_answer": "5.26%",
+  "model_answer_numeric": 5.26,
+  "is_correct": true,
+  "numeric_error": 0.04,
+  "latency_seconds": 3.335,
+  "prompt_tokens": 490,
+  "completion_tokens": 174,
+  "cost_usd": 0.001088,
+  "error": null,
+  "raw_response": "Let's solve this step by step:\n\n1. Q1 Revenue: $433.5 million\n2. Q2 Revenue: $456.3 million\n3. Revenue Growth Calculation:\n   - Absolute increase: $456.3 - $433.5 = $22.8 million\n   - Growth Rate Formula: (Q2 Revenue - Q1 Revenue) / Q1 Revenue × 100%\n   - Calculation: ($456.3 - $433.5) / $433.5 × 100%\n   - ($22.8 / $433.5) × 100%\n   - 0.0526 × 100%\n   - 5.26%\n\nANSWER: 5.26%"
+}

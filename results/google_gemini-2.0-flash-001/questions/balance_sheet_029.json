@@ -1,0 +1,19 @@
+{
+  "question_id": "balance_sheet_029",
+  "category": "balance_sheet",
+  "difficulty": "easy",
+  "company": "Redwood Retail Partners",
+  "question": "What is the working capital for FY2023?",
+  "ground_truth": "$319.9 million",
+  "ground_truth_numeric": 319.9,
+  "model_answer": "$319.9 million",
+  "model_answer_numeric": 319.9,
+  "is_correct": true,
+  "numeric_error": 0.0,
+  "latency_seconds": 1.691,
+  "prompt_tokens": 449,
+  "completion_tokens": 176,
+  "cost_usd": 0.00011530000000000001,
+  "error": null,
+  "raw_response": "Here's the breakdown to calculate Redwood Retail Partners' working capital for FY2023:\n\n1.  **Definition of Working Capital:** Working capital is the difference between a company's current assets and its current liabilities. It represents the company's ability to meet its short-term obligations.\n\n2.  **Identify Current Assets:** From the balance sheet, Total Current Assets = $623.8 million\n\n3.  **Identify Current Liabilities:** From the balance sheet, Total Current Liabilities = $303.9 million\n\n"
+}

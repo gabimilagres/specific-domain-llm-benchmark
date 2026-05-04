@@ -1,0 +1,19 @@
+{
+  "question_id": "comparative_106",
+  "category": "comparative",
+  "difficulty": "easy",
+  "company": "Redwood Retail Partners",
+  "question": "Which segment had the highest total revenue in FY2023, and what was the amount?",
+  "ground_truth": "Brick & Mortar Stores: $850.5 million",
+  "ground_truth_numeric": 850.5,
+  "model_answer": "Brick & Mortar Stores with $850.5 million.assistant",
+  "model_answer_numeric": 850.5,
+  "is_correct": true,
+  "numeric_error": 0.0,
+  "latency_seconds": 28.974,
+  "prompt_tokens": 324,
+  "completion_tokens": 512,
+  "cost_usd": 0.00017575,
+  "error": null,
+  "raw_response": "## Thinking\n\nAlright, let's figure out which segment had the highest total revenue in FY2023 for Redwood Retail Partners. First, I need to look at the revenue numbers for each segment. I see we have Brick & Mortar Stores, E-Commerce, and Private Label.\n\nLet's start with Brick & Mortar Stores. They brought in $850.5 million throughout the year. That's quite a lot. Now, moving on to E-Commerce, their revenue was $452.9 million. Not bad, but let's see how it compares to Brick & Mortar.\n\nNext up is "
+}

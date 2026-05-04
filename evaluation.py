@@ -42,7 +42,7 @@ def extract_numeric(text: str) -> Optional[float]:
         return -float(paren_match.group(1))
 
     # Extrair número com sinal, $ e %
-    num_match = re.search(r'[-+]?\$?\s*([\d.]+)\s*[%x]?', cleaned)
+    num_match = re.search(r'[-+]?\$?\s*(\d[\d.]*)\s*[%x]?', cleaned)
     if num_match:
         val = float(num_match.group(1))
         # Verificar sinal negativo

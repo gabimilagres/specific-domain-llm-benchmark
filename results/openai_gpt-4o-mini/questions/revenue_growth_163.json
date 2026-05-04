@@ -1,0 +1,19 @@
+{
+  "question_id": "revenue_growth_163",
+  "category": "revenue_growth",
+  "difficulty": "easy",
+  "company": "Pinnacle Healthcare Systems",
+  "question": "What was the revenue growth rate from Q1 to Q2 in FY2022?",
+  "ground_truth": "3.5%",
+  "ground_truth_numeric": 3.5,
+  "model_answer": "3.49%",
+  "model_answer_numeric": 3.49,
+  "is_correct": true,
+  "numeric_error": 0.01,
+  "latency_seconds": 2.992,
+  "prompt_tokens": 451,
+  "completion_tokens": 285,
+  "cost_usd": 0.00023865,
+  "error": null,
+  "raw_response": "To calculate the revenue growth rate from Q1 to Q2 in FY2022, we will follow these steps:\n\n1. Identify the revenue for Q1 and Q2.\n   - Revenue in Q1: $483.9 million\n   - Revenue in Q2: $500.8 million\n\n2. Calculate the change in revenue from Q1 to Q2.\n   \\[\n   \\text{Change in Revenue} = \\text{Revenue in Q2} - \\text{Revenue in Q1}\n   \\]\n   \\[\n   \\text{Change in Revenue} = 500.8 - 483.9 = 16.9 \\text{ million}\n   \\]\n\n3. Calculate the revenue growth rate using the formula:\n   \\[\n   \\text{Growth Rate}"
+}

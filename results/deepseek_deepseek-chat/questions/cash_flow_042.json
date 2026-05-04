@@ -1,0 +1,19 @@
+{
+  "question_id": "cash_flow_042",
+  "category": "cash_flow",
+  "difficulty": "medium",
+  "company": "Ironclad Defense Systems",
+  "question": "What is the free cash flow for FY2023?",
+  "ground_truth": "$383.1 million",
+  "ground_truth_numeric": 383.1,
+  "model_answer": "$383.1 million",
+  "model_answer_numeric": 383.1,
+  "is_correct": true,
+  "numeric_error": 0.0,
+  "latency_seconds": 3.596,
+  "prompt_tokens": 326,
+  "completion_tokens": 120,
+  "cost_usd": 7.924000000000001e-05,
+  "error": null,
+  "raw_response": "To calculate the free cash flow (FCF) for FY2023, we'll use the following formula:\n\n**Free Cash Flow (FCF) = Operating Cash Flow - Capital Expenditures**\n\nFrom the provided data:\n- **Operating Cash Flow** = $551.7 million  \n- **Capital Expenditures** = $168.6 million  \n\nNow, plug in the numbers:\n\n**FCF = $551.7 million - $168.6 million = $383.1 million**\n\nThus, the free cash flow for FY2023 is:\n\nANSWER: $383.1 million"
+}

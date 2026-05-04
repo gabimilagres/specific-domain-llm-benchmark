@@ -1,0 +1,19 @@
+{
+  "question_id": "profitability_172",
+  "category": "profitability",
+  "difficulty": "medium",
+  "company": "Pinnacle Healthcare Systems",
+  "question": "What was the operating margin for FY2023?",
+  "ground_truth": "19.9%",
+  "ground_truth_numeric": 19.9,
+  "model_answer": "19.91%",
+  "model_answer_numeric": 19.91,
+  "is_correct": true,
+  "numeric_error": 0.01,
+  "latency_seconds": 1.35,
+  "prompt_tokens": 521,
+  "completion_tokens": 134,
+  "cost_usd": 0.0001057,
+  "error": null,
+  "raw_response": "Here's the calculation of the operating margin for Pinnacle Healthcare Systems (PHCS) in FY2023:\n\n1.  Identify the Operating Income for FY2023: $443.0 million\n2.  Identify the Revenue for FY2023: $2,225.1 million\n3.  Calculate the Operating Margin: (Operating Income / Revenue) * 100\n    ($443.0 / $2,225.1) * 100 = 19.9092...%\n\nANSWER: 19.91%\n"
+}

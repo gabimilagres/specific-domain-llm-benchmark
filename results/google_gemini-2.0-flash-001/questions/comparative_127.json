@@ -1,0 +1,19 @@
+{
+  "question_id": "comparative_127",
+  "category": "comparative",
+  "difficulty": "easy",
+  "company": "Hartwell Consumer Brands",
+  "question": "Which segment had the highest total revenue in FY2023, and what was the amount?",
+  "ground_truth": "Household Products: $920.7 million",
+  "ground_truth_numeric": 920.7,
+  "model_answer": "Household Products, $920.7 million",
+  "model_answer_numeric": 920.7,
+  "is_correct": true,
+  "numeric_error": 0.0,
+  "latency_seconds": 2.042,
+  "prompt_tokens": 331,
+  "completion_tokens": 100,
+  "cost_usd": 7.31e-05,
+  "error": null,
+  "raw_response": "The question asks for the segment with the highest total revenue in FY2023 and the amount.\n\nThe provided data shows the following FY2023 total revenues for each segment:\nHousehold Products: $920.7 million\nPersonal Care: $818.6 million\nFood & Beverage: $565.8 million\n\nComparing these values, Household Products has the highest total revenue.\n\nANSWER: Household Products, $920.7 million\n"
+}

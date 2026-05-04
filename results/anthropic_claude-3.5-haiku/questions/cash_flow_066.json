@@ -1,0 +1,19 @@
+{
+  "question_id": "cash_flow_066",
+  "category": "cash_flow",
+  "difficulty": "medium",
+  "company": "Silverline Financial Group",
+  "question": "What is the free cash flow for FY2023?",
+  "ground_truth": "$248.6 million",
+  "ground_truth_numeric": 248.6,
+  "model_answer": "$248.6 million",
+  "model_answer_numeric": 248.6,
+  "is_correct": true,
+  "numeric_error": 0.0,
+  "latency_seconds": 3.608,
+  "prompt_tokens": 374,
+  "completion_tokens": 192,
+  "cost_usd": 0.0010672,
+  "error": null,
+  "raw_response": "Let's calculate the Free Cash Flow (FCF) step by step:\n\n1. Free Cash Flow Formula:\n   FCF = Operating Cash Flow - Capital Expenditures\n\n2. Identify the values:\n   - Operating Cash Flow: $310.1 million\n   - Capital Expenditures: ($61.5) million\n\n3. Calculate Free Cash Flow:\n   $310.1 million - $61.5 million = $248.6 million\n\n4. Verification:\n   - Operating Cash Flow represents cash generated from core business operations\n   - Capital Expenditures represent investments in long-term assets\n   - Sub"
+}

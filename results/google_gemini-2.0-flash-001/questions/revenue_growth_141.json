@@ -1,0 +1,19 @@
+{
+  "question_id": "revenue_growth_141",
+  "category": "revenue_growth",
+  "difficulty": "easy",
+  "company": "Pacific Coast Energy Corp.",
+  "question": "What was the revenue growth rate from Q1 to Q2 in FY2022?",
+  "ground_truth": "-30.0%",
+  "ground_truth_numeric": -30.0,
+  "model_answer": "1",
+  "model_answer_numeric": 1.0,
+  "is_correct": false,
+  "numeric_error": 31.0,
+  "latency_seconds": 1.872,
+  "prompt_tokens": 546,
+  "completion_tokens": 25,
+  "cost_usd": 6.46e-05,
+  "error": null,
+  "raw_response": "Here's the calculation of the revenue growth rate from Q1 to Q2 in FY2022:\n\n1"
+}

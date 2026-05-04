@@ -1,0 +1,19 @@
+{
+  "question_id": "revenue_growth_131",
+  "category": "revenue_growth",
+  "difficulty": "medium",
+  "company": "Starboard Logistics Inc.",
+  "question": "What was the year-over-year revenue growth from FY2022 to FY2023?",
+  "ground_truth": "7.9%",
+  "ground_truth_numeric": 7.9,
+  "model_answer": "7.93%assistant",
+  "model_answer_numeric": 7.93,
+  "is_correct": true,
+  "numeric_error": 0.03,
+  "latency_seconds": 30.155,
+  "prompt_tokens": 786,
+  "completion_tokens": 512,
+  "cost_usd": 0.00018292,
+  "error": null,
+  "raw_response": "## Thinking\n\nAlright, let's figure out the year-over-year revenue growth from FY2022 to FY2023 for Starboard Logistics Inc. First, I need to find the revenue numbers for both years. Looking at the data, the revenue for FY2022 is $3,290.6 million. Now, let's see what the revenue for FY2023 is—it's $3,551.9 million. \n\nOkay, so I have both numbers. Now, I need to calculate the growth. To do that, I'll use the formula for revenue growth, which is the difference between the new revenue and the old re"
+}

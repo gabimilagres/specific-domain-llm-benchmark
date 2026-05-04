@@ -1,0 +1,19 @@
+{
+  "question_id": "revenue_growth_065",
+  "category": "revenue_growth",
+  "difficulty": "medium",
+  "company": "Ironclad Defense Systems",
+  "question": "What was the year-over-year revenue growth from FY2022 to FY2023?",
+  "ground_truth": "8.6%",
+  "ground_truth_numeric": 8.6,
+  "model_answer": "8.64%",
+  "model_answer_numeric": 8.64,
+  "is_correct": true,
+  "numeric_error": 0.04,
+  "latency_seconds": 2.017,
+  "prompt_tokens": 910,
+  "completion_tokens": 191,
+  "cost_usd": 0.0001674,
+  "error": null,
+  "raw_response": "Here's the breakdown of the revenue growth calculation:\n\n1.  **Identify FY2022 Revenue:** From the provided data, FY2022 revenue for ICDS was $2,341.6 million.\n2.  **Identify FY2023 Revenue:** From the provided data, FY2023 revenue for ICDS was $2,544.0 million.\n3.  **Calculate the Dollar Increase:** $2,544.0 million (FY2023) - $2,341.6 million (FY2022) = $202.4 million.\n4.  **Calculate the Percentage Increase:** ($202.4 million / $2,341.6 million) * 100 = 8.6436%\n\nANSWER: 8.64%\n"
+}

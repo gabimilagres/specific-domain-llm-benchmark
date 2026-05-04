@@ -1,0 +1,19 @@
+{
+  "question_id": "revenue_growth_093",
+  "category": "revenue_growth",
+  "difficulty": "medium",
+  "company": "Greenfield Agricultural Inc.",
+  "question": "What was the year-over-year revenue growth from FY2022 to FY2023?",
+  "ground_truth": "9.4%",
+  "ground_truth_numeric": 9.4,
+  "model_answer": "$160.2 million",
+  "model_answer_numeric": 160.2,
+  "is_correct": false,
+  "numeric_error": 150.8,
+  "latency_seconds": 3.262,
+  "prompt_tokens": 758,
+  "completion_tokens": 236,
+  "cost_usd": 5.964e-05,
+  "error": null,
+  "raw_response": "To calculate the year-over-year revenue growth from FY2022 to FY2023, we need to find the difference in revenue between the two years and then divide it by the revenue of FY2022.\n\nStep 1: Find the revenue of FY2022 and FY2023.\nFY2022 Revenue: $1,698.3 million\nFY2023 Revenue: $1,858.5 million\n\nStep 2: Find the difference in revenue between FY2023 and FY2022.\nDifference in Revenue = FY2023 Revenue - FY2022 Revenue\n= $1,858.5 million - $1,698.3 million\n= $160.2 million\n\nStep 3: Calculate the year-o"
+}

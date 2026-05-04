@@ -1,0 +1,19 @@
+{
+  "question_id": "revenue_growth_068",
+  "category": "revenue_growth",
+  "difficulty": "medium",
+  "company": "Greenfield Agricultural Inc.",
+  "question": "What was the year-over-year revenue growth from FY2021 to FY2022?",
+  "ground_truth": "5.7%",
+  "ground_truth_numeric": 5.7,
+  "model_answer": "ANSWER: 5.65%",
+  "model_answer_numeric": 5.65,
+  "is_correct": true,
+  "numeric_error": 0.05,
+  "latency_seconds": 3.303,
+  "prompt_tokens": 752,
+  "completion_tokens": 309,
+  "cost_usd": 0.0002982,
+  "error": null,
+  "raw_response": "To calculate the year-over-year revenue growth from FY2021 to FY2022, we will follow these steps:\n\n1. **Identify the total revenue for FY2021 and FY2022**:\n   - FY2021 Total Revenue: $1,607.4 million\n   - FY2022 Total Revenue: $1,698.3 million\n\n2. **Calculate the difference in revenue between FY2022 and FY2021**:\n   \\[\n   \\text{Revenue Increase} = \\text{FY2022 Revenue} - \\text{FY2021 Revenue}\n   \\]\n   \\[\n   \\text{Revenue Increase} = 1,698.3 - 1,607.4 = 90.9 \\text{ million}\n   \\]\n\n3. **Calculate "
+}

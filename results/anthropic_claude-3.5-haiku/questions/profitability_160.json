@@ -1,0 +1,19 @@
+{
+  "question_id": "profitability_160",
+  "category": "profitability",
+  "difficulty": "easy",
+  "company": "Hartwell Consumer Brands",
+  "question": "What was the gross margin for FY2021?",
+  "ground_truth": "52.0%",
+  "ground_truth_numeric": 52.0,
+  "model_answer": "52.02%",
+  "model_answer_numeric": 52.02,
+  "is_correct": true,
+  "numeric_error": 0.02,
+  "latency_seconds": 3.439,
+  "prompt_tokens": 490,
+  "completion_tokens": 184,
+  "cost_usd": 0.001128,
+  "error": null,
+  "raw_response": "Let's solve this step by step:\n\n1. Gross Margin is calculated by dividing Gross Profit by Revenue\n\n2. From the income statement:\n   - Total Revenue for FY2021: $2,091.5 million\n   - Total Gross Profit for FY2021: $1,087.7 million\n\n3. Gross Margin Calculation:\n   Gross Margin = (Gross Profit ÷ Revenue) × 100%\n   = ($1,087.7 million ÷ $2,091.5 million) × 100%\n   = 0.5202 × 100%\n   = 52.02%\n\n4. Rounding to two decimal places: 52.02%\n\nANSWER: 52.02%"
+}

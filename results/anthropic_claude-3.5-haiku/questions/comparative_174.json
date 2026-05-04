@@ -1,0 +1,19 @@
+{
+  "question_id": "comparative_174",
+  "category": "comparative",
+  "difficulty": "easy",
+  "company": "Atlas Industrial Holdings",
+  "question": "Which segment had the highest total revenue in FY2023, and what was the amount?",
+  "ground_truth": "Aerospace Components: $1363.3 million",
+  "ground_truth_numeric": 1363.3,
+  "model_answer": "$1,363.3 million (Aerospace Components)",
+  "model_answer_numeric": 1363.3,
+  "is_correct": true,
+  "numeric_error": 0.0,
+  "latency_seconds": 3.514,
+  "prompt_tokens": 325,
+  "completion_tokens": 211,
+  "cost_usd": 0.001104,
+  "error": null,
+  "raw_response": "Let's solve this step by step:\n\n1. Identify the total revenue for each segment in FY2023:\n- Aerospace Components: $1,363.3 million\n- Automotive Parts: $1,075.4 million\n- Heavy Machinery: $602.5 million\n\n2. Compare the total revenues:\n- Aerospace Components has the highest total revenue\n- Aerospace Components: $1,363.3 million\n- Automotive Parts: $1,075.4 million\n- Heavy Machinery: $602.5 million\n\n3. Verify the total revenue matches the provided total revenue of $3,041.2 million\n(1,363.3 + 1,075."
+}

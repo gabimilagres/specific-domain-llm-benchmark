@@ -1,0 +1,19 @@
+{
+  "question_id": "profitability_001",
+  "category": "profitability",
+  "difficulty": "easy",
+  "company": "Summit Mining Corporation",
+  "question": "What was the gross margin for FY2022?",
+  "ground_truth": "40.7%",
+  "ground_truth_numeric": 40.7,
+  "model_answer": "40.77%assistant",
+  "model_answer_numeric": 40.77,
+  "is_correct": true,
+  "numeric_error": 0.07,
+  "latency_seconds": 36.182,
+  "prompt_tokens": 474,
+  "completion_tokens": 512,
+  "cost_usd": 0.00021948,
+  "error": null,
+  "raw_response": "## Thinking\n\nAlright, let's figure out the gross margin for Summit Mining Corporation's FY2022. First, I need to understand what gross margin is. It's basically the percentage of revenue that remains after accounting for the cost of goods sold, right? So, I'll need both the revenue and the cost of revenue for this calculation.\n\nLooking at the data, the total revenue for the year is $2,120.5 million. Got it. Now, the cost of revenue, which is also known as the cost of goods sold, is $1,257.1 mill"
+}

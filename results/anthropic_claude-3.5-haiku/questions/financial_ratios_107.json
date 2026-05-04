@@ -1,0 +1,19 @@
+{
+  "question_id": "financial_ratios_107",
+  "category": "financial_ratios",
+  "difficulty": "easy",
+  "company": "Atlas Industrial Holdings",
+  "question": "What is the current ratio for FY2023?",
+  "ground_truth": "2.15",
+  "ground_truth_numeric": 2.15,
+  "model_answer": "2.15",
+  "model_answer_numeric": 2.15,
+  "is_correct": true,
+  "numeric_error": 0.0,
+  "latency_seconds": 3.063,
+  "prompt_tokens": 466,
+  "completion_tokens": 164,
+  "cost_usd": 0.0010288,
+  "error": null,
+  "raw_response": "Let's solve this step by step:\n\n1. Current Ratio Formula:\n   Current Ratio = Total Current Assets ÷ Total Current Liabilities\n\n2. Identify the values:\n   - Total Current Assets: $1,135.2 million\n   - Total Current Liabilities: $526.9 million\n\n3. Calculate the Current Ratio:\n   $1,135.2 million ÷ $526.9 million = 2.15\n\n4. Verify the calculation:\n   2.15 indicates that for every $1 of current liabilities, the company has $2.15 in current assets, which suggests strong short-term liquidity.\n\nANSWER:"
+}

@@ -1,0 +1,19 @@
+{
+  "question_id": "profitability_146",
+  "category": "profitability",
+  "difficulty": "medium",
+  "company": "Redwood Retail Partners",
+  "question": "What was the operating margin for FY2023?",
+  "ground_truth": "17.1%",
+  "ground_truth_numeric": 17.1,
+  "model_answer": "17.09%assistant",
+  "model_answer_numeric": 17.09,
+  "is_correct": true,
+  "numeric_error": 0.01,
+  "latency_seconds": 28.791,
+  "prompt_tokens": 474,
+  "completion_tokens": 512,
+  "cost_usd": 0.00017464,
+  "error": null,
+  "raw_response": "## Thinking\n\nAlright, let's figure out the operating margin for Redwood Retail Partners for the year FY2023. First, I need to understand what operating margin is. It's basically the percentage of revenue that remains after covering operating costs, right? So, I need to divide the operating income by the total revenue and then multiply by 100 to get a percentage.\n\nOkay, let's see what numbers I have. The operating income for the year is $279.0 million. Got it. And the total revenue is $1,635.0 mi"
+}

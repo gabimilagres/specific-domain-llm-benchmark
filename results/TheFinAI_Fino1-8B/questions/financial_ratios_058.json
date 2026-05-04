@@ -1,0 +1,19 @@
+{
+  "question_id": "financial_ratios_058",
+  "category": "financial_ratios",
+  "difficulty": "easy",
+  "company": "Pacific Coast Energy Corp.",
+  "question": "What is the current ratio for FY2023?",
+  "ground_truth": "1.77",
+  "ground_truth_numeric": 1.77,
+  "model_answer": "1.77assistant",
+  "model_answer_numeric": 1.77,
+  "is_correct": true,
+  "numeric_error": 0.0,
+  "latency_seconds": 30.734,
+  "prompt_tokens": 458,
+  "completion_tokens": 512,
+  "cost_usd": 0.00018643,
+  "error": null,
+  "raw_response": "## Thinking\n\nAlright, let's figure out the current ratio for Pacific Coast Energy Corp. for the year FY2023. First, I need to understand what the current ratio actually tells us. It's basically a measure of a company's ability to pay off its short-term debts using its short-term assets. So, we're looking at the relationship between current assets and current liabilities.\n\nNow, let's gather the numbers we need. From the balance sheet, the total current assets are $1,356.6 million. That includes c"
+}

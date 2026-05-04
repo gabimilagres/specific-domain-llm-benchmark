@@ -1,0 +1,19 @@
+{
+  "question_id": "cash_flow_154",
+  "category": "cash_flow",
+  "difficulty": "medium",
+  "company": "Summit Mining Corporation",
+  "question": "What is the free cash flow for FY2023?",
+  "ground_truth": "$312.5 million",
+  "ground_truth_numeric": 312.5,
+  "model_answer": "$312.5 million",
+  "model_answer_numeric": 312.5,
+  "is_correct": true,
+  "numeric_error": 0.0,
+  "latency_seconds": 0.618,
+  "prompt_tokens": 365,
+  "completion_tokens": 183,
+  "cost_usd": 3.288e-05,
+  "error": null,
+  "raw_response": "To calculate the free cash flow for FY2023, we need to analyze the data step by step.\n\n1. Operating Cash Flow: This is the cash generated from the company's core operations. \n   Operating Cash Flow = $457.0 million\n\n2. Capital Expenditures: These are the investments made by the company in its assets, such as property, plant, and equipment.\n   Capital Expenditures = ($144.5) million\n\n3. Free Cash Flow (FCF) is calculated by subtracting the Capital Expenditures from the Operating Cash Flow.\n   FCF"
+}

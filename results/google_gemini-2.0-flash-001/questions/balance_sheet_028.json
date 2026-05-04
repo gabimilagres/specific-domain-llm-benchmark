@@ -1,0 +1,19 @@
+{
+  "question_id": "balance_sheet_028",
+  "category": "balance_sheet",
+  "difficulty": "easy",
+  "company": "Pacific Coast Energy Corp.",
+  "question": "What is the working capital for FY2023?",
+  "ground_truth": "$591.1 million",
+  "ground_truth_numeric": 591.1,
+  "model_answer": "$591.1 million",
+  "model_answer_numeric": 591.1,
+  "is_correct": true,
+  "numeric_error": 0.0,
+  "latency_seconds": 1.158,
+  "prompt_tokens": 466,
+  "completion_tokens": 94,
+  "cost_usd": 8.42e-05,
+  "error": null,
+  "raw_response": "Here's the breakdown to calculate working capital:\n\nWorking Capital = Total Current Assets - Total Current Liabilities\n\nFrom the provided balance sheet:\nTotal Current Assets = $1,356.6 million\nTotal Current Liabilities = $765.5 million\n\nWorking Capital = $1,356.6 million - $765.5 million = $591.1 million\n\nANSWER: $591.1 million\n"
+}

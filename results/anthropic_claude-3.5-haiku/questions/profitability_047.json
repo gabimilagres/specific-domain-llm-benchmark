@@ -1,0 +1,19 @@
+{
+  "question_id": "profitability_047",
+  "category": "profitability",
+  "difficulty": "medium",
+  "company": "Summit Mining Corporation",
+  "question": "What was the operating margin for FY2023?",
+  "ground_truth": "19.0%",
+  "ground_truth_numeric": 19.0,
+  "model_answer": "19.0%",
+  "model_answer_numeric": 19.0,
+  "is_correct": true,
+  "numeric_error": 0.0,
+  "latency_seconds": 4.373,
+  "prompt_tokens": 481,
+  "completion_tokens": 234,
+  "cost_usd": 0.0013208,
+  "error": null,
+  "raw_response": "I'll solve this step by step:\n\n1. Operating Margin Formula:\nOperating Margin = (Operating Income ÷ Revenue) × 100%\n\n2. Identify Key Values from FY2023 Total:\n- Operating Income: $438.0 million\n- Total Revenue: $2,309.8 million\n\n3. Calculate Operating Margin:\n($438.0 million ÷ $2,309.8 million) × 100% = 0.1896 × 100% = 19.0%\n\n4. Verify Calculation:\n- Operating Income: $438.0 million ✓\n- Total Revenue: $2,309.8 million ✓\n- Percentage calculation checks out ✓\n\n5. Final Answer Format:\nANSWER: 19.0%\n"
+}

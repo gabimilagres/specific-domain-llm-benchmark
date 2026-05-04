@@ -1,0 +1,19 @@
+{
+  "question_id": "cash_flow_183",
+  "category": "cash_flow",
+  "difficulty": "medium",
+  "company": "Redwood Retail Partners",
+  "question": "What is the free cash flow for FY2023?",
+  "ground_truth": "$216.1 million",
+  "ground_truth_numeric": 216.1,
+  "model_answer": "$216.1 million",
+  "model_answer_numeric": 216.1,
+  "is_correct": true,
+  "numeric_error": 0.0,
+  "latency_seconds": 2.247,
+  "prompt_tokens": 335,
+  "completion_tokens": 161,
+  "cost_usd": 0.00014685,
+  "error": null,
+  "raw_response": "To calculate the Free Cash Flow (FCF) for Redwood Retail Partners (RWRP) for FY2023, we will use the following formula:\n\n\\[ \\text{Free Cash Flow} = \\text{Operating Cash Flow} - \\text{Capital Expenditures} \\]\n\nFrom the provided financial data, we have:\n\n- Operating Cash Flow: $315.6 million\n- Capital Expenditures: ($99.5 million)\n\nNow, we will substitute these values into the formula:\n\n\\[ \\text{Free Cash Flow} = 315.6 - 99.5 \\]\n\nCalculating this gives:\n\n\\[ \\text{Free Cash Flow} = 216.1 \\]\n\nThus, "
+}

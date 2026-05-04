@@ -1,0 +1,19 @@
+{
+  "question_id": "profitability_043",
+  "category": "profitability",
+  "difficulty": "easy",
+  "company": "Pinnacle Healthcare Systems",
+  "question": "What was the gross margin for FY2021?",
+  "ground_truth": "44.8%",
+  "ground_truth_numeric": 44.8,
+  "model_answer": "44.8%",
+  "model_answer_numeric": 44.8,
+  "is_correct": true,
+  "numeric_error": 0.0,
+  "latency_seconds": 3.468,
+  "prompt_tokens": 442,
+  "completion_tokens": 232,
+  "cost_usd": 0.0002055,
+  "error": null,
+  "raw_response": "To calculate the gross margin for Pinnacle Healthcare Systems (PHCS) for FY2021, we will use the following formula:\n\n**Gross Margin = (Gross Profit / Revenue) x 100**\n\nFrom the income statement provided, we have:\n\n- **Total Revenue for FY2021**: $1,813.0 million\n- **Total Gross Profit for FY2021**: $813.1 million\n\nNow, we can plug these values into the formula:\n\n1. Calculate the gross margin:\n   \\[\n   \\text{Gross Margin} = \\left( \\frac{813.1}{1813.0} \\right) \\times 100\n   \\]\n\n2. Perform the divi"
+}

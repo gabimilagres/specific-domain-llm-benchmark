@@ -1,0 +1,19 @@
+{
+  "question_id": "profitability_052",
+  "category": "profitability",
+  "difficulty": "easy",
+  "company": "Bluewater Maritime Holdings",
+  "question": "What was the gross margin for FY2023?",
+  "ground_truth": "32.4%",
+  "ground_truth_numeric": 32.4,
+  "model_answer": "32.42%",
+  "model_answer_numeric": 32.42,
+  "is_correct": true,
+  "numeric_error": 0.02,
+  "latency_seconds": 3.793,
+  "prompt_tokens": 487,
+  "completion_tokens": 214,
+  "cost_usd": 0.0012456,
+  "error": null,
+  "raw_response": "Let's solve this step by step:\n\n1. Gross Margin Formula:\n   Gross Margin = (Gross Profit ÷ Revenue) × 100%\n\n2. Identify the values from the income statement:\n   - Gross Profit for FY2023: $913.2 million\n   - Total Revenue for FY2023: $2,817.0 million\n\n3. Calculate Gross Margin:\n   ($913.2 million ÷ $2,817.0 million) × 100% = 0.3242 × 100% = 32.42%\n\n4. Verify the calculation:\n   - Gross Profit: $913.2 million ✓\n   - Revenue: $2,817.0 million ✓\n   - Calculation checks out\n\n5. Round to two decimal "
+}

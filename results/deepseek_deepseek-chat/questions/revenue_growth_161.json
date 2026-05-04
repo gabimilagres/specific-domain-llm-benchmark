@@ -1,0 +1,19 @@
+{
+  "question_id": "revenue_growth_161",
+  "category": "revenue_growth",
+  "difficulty": "easy",
+  "company": "Cascade Pharmaceuticals",
+  "question": "What was the revenue growth rate from Q1 to Q2 in FY2022?",
+  "ground_truth": "3.1%",
+  "ground_truth_numeric": 3.1,
+  "model_answer": "3.05%",
+  "model_answer_numeric": 3.05,
+  "is_correct": true,
+  "numeric_error": 0.05,
+  "latency_seconds": 5.62,
+  "prompt_tokens": 438,
+  "completion_tokens": 197,
+  "cost_usd": 0.00011648,
+  "error": null,
+  "raw_response": "To calculate the revenue growth rate from Q1 to Q2 in FY2022, follow these steps:\n\n1. **Identify Q1 and Q2 Revenue:**\n   - Q1 Revenue = $232.6 million  \n   - Q2 Revenue = $239.7 million  \n\n2. **Calculate the Revenue Increase:**\n   \\[\n   \\text{Revenue Increase} = \\text{Q2 Revenue} - \\text{Q1 Revenue} = 239.7 - 232.6 = 7.1 \\text{ million}\n   \\]\n\n3. **Compute the Growth Rate:**\n   \\[\n   \\text{Growth Rate} = \\left( \\frac{\\text{Revenue Increase}}{\\text{Q1 Revenue}} \\right) \\times 100 = \\left( \\frac{7"
+}

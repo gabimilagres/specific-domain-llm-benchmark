@@ -1,0 +1,19 @@
+{
+  "question_id": "revenue_growth_050",
+  "category": "revenue_growth",
+  "difficulty": "medium",
+  "company": "Horizon Real Estate Trust",
+  "question": "What was the year-over-year revenue growth from FY2021 to FY2022?",
+  "ground_truth": "6.8%",
+  "ground_truth_numeric": 6.8,
+  "model_answer": "6.79%assistant",
+  "model_answer_numeric": 6.79,
+  "is_correct": true,
+  "numeric_error": 0.01,
+  "latency_seconds": 28.729,
+  "prompt_tokens": 776,
+  "completion_tokens": 512,
+  "cost_usd": 0.00017427,
+  "error": null,
+  "raw_response": "## Thinking\n\nAlright, let's figure out the year-over-year revenue growth from FY2021 to FY2022 for Horizon Real Estate Trust. First, I need to find the revenue numbers for both years. Looking at the data, I see that in FY2021, the revenue was $627.4 million. Now, let's check the revenue for FY2022, which is $670.0 million. \n\nOkay, so I have both numbers. Now, I need to calculate the growth. To do that, I'll use the formula for revenue growth, which is the difference between the revenue of the ne"
+}

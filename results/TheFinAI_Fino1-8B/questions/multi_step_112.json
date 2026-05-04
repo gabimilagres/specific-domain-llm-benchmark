@@ -1,0 +1,19 @@
+{
+  "question_id": "multi_step_112",
+  "category": "multi_step",
+  "difficulty": "hard",
+  "company": "Cascade Pharmaceuticals",
+  "question": "If Q4 revenue continues to grow at the same year-over-year rate observed between FY2022 and FY2023, what would the projected Q4 FY2024 revenue be?",
+  "ground_truth": "$387.0 million",
+  "ground_truth_numeric": 387.0,
+  "model_answer": "$389.3 million.assistant",
+  "model_answer_numeric": 389.3,
+  "is_correct": true,
+  "numeric_error": 2.3,
+  "latency_seconds": 28.009,
+  "prompt_tokens": 793,
+  "completion_tokens": 512,
+  "cost_usd": 0.0001699,
+  "error": null,
+  "raw_response": "## Thinking\n\nAlright, let's figure out the revenue growth rate from Q4 of FY2022 to Q4 of FY2023. First, I need to find the revenue numbers for these periods. For Q4 of FY2022, the revenue was $240.7 million. Then, for Q4 of FY2023, it was $305.2 million. \n\nNow, I'll calculate the growth rate. I'll use the formula for percentage growth, which is the difference between the new value and the old value, divided by the old value, and then multiplied by 100 to get a percentage. So, let's do the math:"
+}

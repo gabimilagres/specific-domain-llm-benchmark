@@ -1,0 +1,19 @@
+{
+  "question_id": "revenue_growth_194",
+  "category": "revenue_growth",
+  "difficulty": "medium",
+  "company": "Bluewater Maritime Holdings",
+  "question": "What was the year-over-year revenue growth from FY2022 to FY2023?",
+  "ground_truth": "5.3%",
+  "ground_truth_numeric": 5.3,
+  "model_answer": "5.33%",
+  "model_answer_numeric": 5.33,
+  "is_correct": true,
+  "numeric_error": 0.03,
+  "latency_seconds": 14.114,
+  "prompt_tokens": 744,
+  "completion_tokens": 289,
+  "cost_usd": 0.00018508,
+  "error": null,
+  "raw_response": "To calculate the year-over-year revenue growth from FY2022 to FY2023, follow these steps:\n\n1. **Identify the total revenue for FY2022 and FY2023:**\n   - FY2022 Total Revenue: $2,674.5 million\n   - FY2023 Total Revenue: $2,817.0 million\n\n2. **Calculate the difference in revenue between FY2023 and FY2022:**\n   \\[\n   \\text{Revenue Difference} = \\text{FY2023 Revenue} - \\text{FY2022 Revenue}\n   \\]\n   \\[\n   \\text{Revenue Difference} = \\$2,817.0 \\text{ million} - \\$2,674.5 \\text{ million} = \\$142.5 \\te"
+}

@@ -1,0 +1,19 @@
+{
+  "question_id": "financial_ratios_031",
+  "category": "financial_ratios",
+  "difficulty": "medium",
+  "company": "Atlas Industrial Holdings",
+  "question": "What is the Return on Equity (ROE) for FY2023?",
+  "ground_truth": "24.6%",
+  "ground_truth_numeric": 24.6,
+  "model_answer": "24.6%",
+  "model_answer_numeric": 24.6,
+  "is_correct": true,
+  "numeric_error": 0.0,
+  "latency_seconds": 2.242,
+  "prompt_tokens": 842,
+  "completion_tokens": 239,
+  "cost_usd": 0.0001798,
+  "error": null,
+  "raw_response": "Here's the breakdown to calculate the Return on Equity (ROE) for Atlas Industrial Holdings (ATLH) in FY2023:\n\n1.  **Identify Net Income:** From the Income Statement, Net Income for FY2023 is $377.2 million.\n\n2.  **Identify Total Equity:** From the Balance Sheet, Total Equity for FY2023 is $1,530.5 million.\n\n3.  **Calculate ROE:** ROE is calculated as Net Income divided by Total Equity.\n\n    ROE = Net Income / Total Equity\n    ROE = $377.2 million / $1,530.5 million\n    ROE = 0.246455\n\n4.  **Conv"
+}

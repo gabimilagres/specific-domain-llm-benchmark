@@ -1,0 +1,19 @@
+{
+  "question_id": "comparative_060",
+  "category": "comparative",
+  "difficulty": "easy",
+  "company": "Pinnacle Healthcare Systems",
+  "question": "Which segment had the highest total revenue in FY2023, and what was the amount?",
+  "ground_truth": "Hospital Operations: $1211.2 million",
+  "ground_truth_numeric": 1211.2,
+  "model_answer": "$1,211.2 million",
+  "model_answer_numeric": 1211.2,
+  "is_correct": true,
+  "numeric_error": 0.0,
+  "latency_seconds": 6.941,
+  "prompt_tokens": 296,
+  "completion_tokens": 355,
+  "cost_usd": 3.9059999999999995e-05,
+  "error": null,
+  "raw_response": "To determine which segment had the highest total revenue in FY2023, let's analyze the data step by step.\n\n1. **Identify the segments and their respective revenues:**\n\n   - Hospital Operations: $294.2 million (Q1), $306.3 million (Q2), $306.6 million (Q3), $304.1 million (Q4)\n   - Outpatient Clinics: $156.2 million (Q1), $170.4 million (Q2), $166.4 million (Q3), $176.0 million (Q4)\n   - Telemedicine: $83.2 million (Q1), $81.5 million (Q2), $85.6 million (Q3), $94.6 million (Q4)\n\n2. **Calculate th"
+}

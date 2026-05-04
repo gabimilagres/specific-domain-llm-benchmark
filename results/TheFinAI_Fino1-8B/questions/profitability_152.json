@@ -1,0 +1,19 @@
+{
+  "question_id": "profitability_152",
+  "category": "profitability",
+  "difficulty": "medium",
+  "company": "Cascade Pharmaceuticals",
+  "question": "What was the operating margin for FY2023?",
+  "ground_truth": "27.3%",
+  "ground_truth_numeric": 27.3,
+  "model_answer": "27.29%assistant",
+  "model_answer_numeric": 27.29,
+  "is_correct": true,
+  "numeric_error": 0.01,
+  "latency_seconds": 28.548,
+  "prompt_tokens": 472,
+  "completion_tokens": 512,
+  "cost_usd": 0.00017317,
+  "error": null,
+  "raw_response": "## Thinking\n\nAlright, let's figure out the operating margin for Cascade Pharmaceuticals for the entire year 2023. First, I need to understand what operating margin actually is. It's basically a measure of how much money a company makes from its operations after covering its costs, but before accounting for interest and taxes. So, it's calculated by taking the operating income and dividing it by the total revenue, then multiplying by 100 to get a percentage.\n\nNow, let's find the numbers we need. "
+}

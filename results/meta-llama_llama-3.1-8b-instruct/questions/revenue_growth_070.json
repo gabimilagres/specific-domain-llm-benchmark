@@ -1,0 +1,19 @@
+{
+  "question_id": "revenue_growth_070",
+  "category": "revenue_growth",
+  "difficulty": "medium",
+  "company": "Ironclad Defense Systems",
+  "question": "What was the year-over-year revenue growth from FY2021 to FY2022?",
+  "ground_truth": "6.6%",
+  "ground_truth_numeric": 6.6,
+  "model_answer": "$145.6 million",
+  "model_answer_numeric": 145.6,
+  "is_correct": false,
+  "numeric_error": 139.0,
+  "latency_seconds": 4.378,
+  "prompt_tokens": 760,
+  "completion_tokens": 247,
+  "cost_usd": 6.042000000000001e-05,
+  "error": null,
+  "raw_response": "To calculate the year-over-year revenue growth from FY2021 to FY2022, we need to find the difference in revenue between the two years and then divide it by the revenue of FY2021.\n\nStep 1: Find the revenue of FY2021 and FY2022.\nFY2021 Revenue: $2,196.0 million\nFY2022 Revenue: $2,341.6 million\n\nStep 2: Find the difference in revenue between FY2022 and FY2021.\nDifference in Revenue = FY2022 Revenue - FY2021 Revenue\n= $2,341.6 million - $2,196.0 million\n= $145.6 million\n\nStep 3: Calculate the year-o"
+}

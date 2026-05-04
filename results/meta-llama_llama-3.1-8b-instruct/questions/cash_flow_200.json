@@ -1,0 +1,19 @@
+{
+  "question_id": "cash_flow_200",
+  "category": "cash_flow",
+  "difficulty": "medium",
+  "company": "Greenfield Agricultural Inc.",
+  "question": "What is the free cash flow for FY2023?",
+  "ground_truth": "$180.0 million",
+  "ground_truth_numeric": 180.0,
+  "model_answer": "$180.0 million",
+  "model_answer_numeric": 180.0,
+  "is_correct": true,
+  "numeric_error": 0.0,
+  "latency_seconds": 1.07,
+  "prompt_tokens": 343,
+  "completion_tokens": 148,
+  "cost_usd": 2.946e-05,
+  "error": null,
+  "raw_response": "To calculate the free cash flow for FY2023, we need to follow these steps:\n\n1. Calculate the operating cash flow: This is already given in the data as $329.4 million.\n2. Calculate the capital expenditures: This is given in the investing activities section as ($149.4) million.\n3. Subtract the capital expenditures from the operating cash flow to get the free cash flow.\n\nNow, let's perform the calculation:\n\nFree Cash Flow = Operating Cash Flow - Capital Expenditures\n= $329.4 million - ($149.4 milli"
+}

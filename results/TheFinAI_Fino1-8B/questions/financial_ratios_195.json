@@ -1,0 +1,19 @@
+{
+  "question_id": "financial_ratios_195",
+  "category": "financial_ratios",
+  "difficulty": "easy",
+  "company": "Greenfield Agricultural Inc.",
+  "question": "What is the debt-to-equity ratio for FY2023?",
+  "ground_truth": "0.72",
+  "ground_truth_numeric": 0.72,
+  "model_answer": "72.4%assistant",
+  "model_answer_numeric": 72.4,
+  "is_correct": false,
+  "numeric_error": 71.68,
+  "latency_seconds": 28.571,
+  "prompt_tokens": 452,
+  "completion_tokens": 512,
+  "cost_usd": 0.00017331,
+  "error": null,
+  "raw_response": "## Thinking\n\nAlright, let's figure out the debt-to-equity ratio for Greenfield Agricultural Inc. for the year FY2023. First, I need to understand what this ratio actually tells us. It's basically a measure of how much debt the company is using compared to the value of its equity. So, it's a way to see if the company is heavily reliant on debt financing.\n\nNow, let's gather the numbers we need. From the balance sheet, I see that the total liabilities are $739.6 million. That includes both short-te"
+}

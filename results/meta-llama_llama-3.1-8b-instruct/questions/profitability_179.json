@@ -1,0 +1,19 @@
+{
+  "question_id": "profitability_179",
+  "category": "profitability",
+  "difficulty": "easy",
+  "company": "Starboard Logistics Inc.",
+  "question": "What was the gross margin for FY2022?",
+  "ground_truth": "29.2%",
+  "ground_truth_numeric": 29.2,
+  "model_answer": "28.96%",
+  "model_answer_numeric": 28.96,
+  "is_correct": true,
+  "numeric_error": 0.24,
+  "latency_seconds": 3.975,
+  "prompt_tokens": 450,
+  "completion_tokens": 183,
+  "cost_usd": 3.798e-05,
+  "error": null,
+  "raw_response": "To calculate the gross margin for FY2022, we need to follow these steps:\n\n1. Calculate the gross profit for FY2022.\n2. Calculate the cost of revenue for FY2022.\n3. Calculate the gross margin percentage.\n\nStep 1: Calculate the gross profit for FY2022.\n\nGross Profit = $960.5 million (already given in the data)\n\nStep 2: Calculate the cost of revenue for FY2022.\n\nCost of Revenue = $2,330.3 million (already given in the data)\n\nStep 3: Calculate the gross margin percentage.\n\nGross Margin = (Gross Prof"
+}

@@ -1,0 +1,19 @@
+{
+  "question_id": "profitability_149",
+  "category": "profitability",
+  "difficulty": "easy",
+  "company": "Nexus Communications Corp.",
+  "question": "What was the gross margin for FY2022?",
+  "ground_truth": "57.3%",
+  "ground_truth_numeric": 57.3,
+  "model_answer": "57.38%assistant",
+  "model_answer_numeric": 57.38,
+  "is_correct": true,
+  "numeric_error": 0.08,
+  "latency_seconds": 29.163,
+  "prompt_tokens": 488,
+  "completion_tokens": 512,
+  "cost_usd": 0.0001769,
+  "error": null,
+  "raw_response": "## Thinking\n\nAlright, let's figure out the gross margin for Nexus Communications Corp. for the year FY2022. First, I need to understand what gross margin actually is. It's basically the percentage of revenue that remains after accounting for the cost of goods sold, right? So, to get this, I'll need the revenue and the cost of revenue numbers from the data.\n\nOkay, let's see... The total revenue for the year is $4,388.8 million. Got it. Now, the cost of revenue, which is also known as the cost of "
+}

@@ -1,0 +1,19 @@
+{
+  "question_id": "multi_step_110",
+  "category": "multi_step",
+  "difficulty": "hard",
+  "company": "Horizon Real Estate Trust",
+  "question": "If Q4 revenue continues to grow at the same year-over-year rate observed between FY2022 and FY2023, what would the projected Q4 FY2024 revenue be?",
+  "ground_truth": "$223.9 million",
+  "ground_truth_numeric": 223.9,
+  "model_answer": "$223.9 million",
+  "model_answer_numeric": 223.9,
+  "is_correct": true,
+  "numeric_error": 0.0,
+  "latency_seconds": 4.519,
+  "prompt_tokens": 891,
+  "completion_tokens": 363,
+  "cost_usd": 0.0002343,
+  "error": null,
+  "raw_response": "Here's the breakdown to project Q4 FY2024 revenue:\n\n1. **Identify Q4 Revenue for FY2022 and FY2023:**\n   - Q4 FY2022 Revenue: $172.3 million\n   - Q4 FY2023 Revenue: $196.4 million\n\n2. **Calculate the Year-over-Year Growth Rate:**\n   - Growth = (Q4 FY2023 Revenue - Q4 FY2022 Revenue) / Q4 FY2022 Revenue\n   - Growth = ($196.4 - $172.3) / $172.3\n   - Growth = $24.1 / $172.3\n   - Growth = 0.139872316\n   - Growth Rate = 13.99% (approximately)\n\n3. **Project Q4 FY2024 Revenue:**\n   - Projected Q4 FY202"
+}

@@ -1,0 +1,19 @@
+{
+  "question_id": "cash_flow_132",
+  "category": "cash_flow",
+  "difficulty": "medium",
+  "company": "Cascade Pharmaceuticals",
+  "question": "What is the free cash flow for FY2023?",
+  "ground_truth": "$228.9 million",
+  "ground_truth_numeric": 228.9,
+  "model_answer": "$11.3 million.assistant",
+  "model_answer_numeric": 11.3,
+  "is_correct": false,
+  "numeric_error": 217.6,
+  "latency_seconds": 28.571,
+  "prompt_tokens": 366,
+  "completion_tokens": 512,
+  "cost_usd": 0.00017331,
+  "error": null,
+  "raw_response": "## Thinking\n\nAlright, let's figure out the free cash flow for Cascade Pharmaceuticals in FY2023. First, I need to understand what free cash flow really means. It's essentially the cash left after the company pays for its operating and investing activities. So, I'll start by looking at those two areas.\n\nOkay, let's start with the operating activities. The cash flow from operations is $324.6 million. That's the cash they generated from their core business operations. Now, I need to consider what t"
+}

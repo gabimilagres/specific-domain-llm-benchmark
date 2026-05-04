@@ -1,0 +1,19 @@
+{
+  "question_id": "profitability_001",
+  "category": "profitability",
+  "difficulty": "easy",
+  "company": "Summit Mining Corporation",
+  "question": "What was the gross margin for FY2022?",
+  "ground_truth": "40.7%",
+  "ground_truth_numeric": 40.7,
+  "model_answer": "40.7%",
+  "model_answer_numeric": 40.7,
+  "is_correct": true,
+  "numeric_error": 0.0,
+  "latency_seconds": 2.968,
+  "prompt_tokens": 518,
+  "completion_tokens": 195,
+  "cost_usd": 0.0001298,
+  "error": null,
+  "raw_response": "Here's the calculation of the gross margin for Summit Mining Corporation (SMMC) for FY2022:\n\n1.  **Identify the relevant values:**\n    *   Revenue (FY Total): $2,120.5 million\n    *   Gross Profit (FY Total): $863.4 million\n\n2.  **Calculate the gross margin:**\n    *   Gross Margin = (Gross Profit / Revenue) * 100\n    *   Gross Margin = ($863.4 million / $2,120.5 million) * 100\n    *   Gross Margin = 0.40717 * 100\n    *   Gross Margin = 40.717%\n\n3.  **Round to one decimal place:**\n    *   Gross M"
+}

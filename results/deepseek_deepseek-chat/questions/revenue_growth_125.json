@@ -1,0 +1,19 @@
+{
+  "question_id": "revenue_growth_125",
+  "category": "revenue_growth",
+  "difficulty": "medium",
+  "company": "Hartwell Consumer Brands",
+  "question": "What was the year-over-year revenue growth from FY2022 to FY2023?",
+  "ground_truth": "3.4%",
+  "ground_truth_numeric": 3.4,
+  "model_answer": "3.39%",
+  "model_answer_numeric": 3.39,
+  "is_correct": true,
+  "numeric_error": 0.01,
+  "latency_seconds": 7.317,
+  "prompt_tokens": 748,
+  "completion_tokens": 277,
+  "cost_usd": 0.00018228,
+  "error": null,
+  "raw_response": "To calculate the year-over-year revenue growth from FY2022 to FY2023, follow these steps:\n\n1. **Identify the total revenue for FY2022 and FY2023**:\n   - FY2022 Total Revenue: $2,229.6 million  \n   - FY2023 Total Revenue: $2,305.2 million  \n\n2. **Calculate the absolute change in revenue**:\n   \\[\n   \\text{Revenue Change} = \\text{FY2023 Revenue} - \\text{FY2022 Revenue} = \\$2,305.2 \\text{ million} - \\$2,229.6 \\text{ million} = \\$75.6 \\text{ million}\n   \\]\n\n3. **Calculate the percentage growth**:\n   "
+}

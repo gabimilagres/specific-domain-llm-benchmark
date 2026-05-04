@@ -1,0 +1,19 @@
+{
+  "question_id": "comparative_077",
+  "category": "comparative",
+  "difficulty": "easy",
+  "company": "Silverline Financial Group",
+  "question": "Which segment had the highest total revenue in FY2023, and what was the amount?",
+  "ground_truth": "Wealth Management: $463.5 million",
+  "ground_truth_numeric": 463.5,
+  "model_answer": "$463.5 million",
+  "model_answer_numeric": 463.5,
+  "is_correct": true,
+  "numeric_error": 0.0,
+  "latency_seconds": 2.462,
+  "prompt_tokens": 320,
+  "completion_tokens": 149,
+  "cost_usd": 0.0008519999999999999,
+  "error": null,
+  "raw_response": "Let's solve this step by step:\n\n1. Identify the total revenue for each segment in FY2023:\n- Wealth Management: $463.5 million\n- Commercial Lending: $460.1 million\n- Insurance: $232.1 million\n\n2. Compare the total revenues:\n- Wealth Management is the highest at $463.5 million\n- Commercial Lending is very close at $460.1 million\n- Insurance is significantly lower at $232.1 million\n\n3. Verify the highest segment:\nWealth Management has the highest total revenue at $463.5 million.\n\nANSWER: $463.5 mil"
+}

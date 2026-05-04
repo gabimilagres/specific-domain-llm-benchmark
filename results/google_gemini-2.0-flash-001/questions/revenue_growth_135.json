@@ -1,0 +1,19 @@
+{
+  "question_id": "revenue_growth_135",
+  "category": "revenue_growth",
+  "difficulty": "easy",
+  "company": "Summit Mining Corporation",
+  "question": "What was the revenue growth rate from Q1 to Q2 in FY2023?",
+  "ground_truth": "8.0%",
+  "ground_truth_numeric": 8.0,
+  "model_answer": "Here's the",
+  "model_answer_numeric": null,
+  "is_correct": false,
+  "numeric_error": null,
+  "latency_seconds": 1.875,
+  "prompt_tokens": 524,
+  "completion_tokens": 4,
+  "cost_usd": 5.4000000000000005e-05,
+  "error": null,
+  "raw_response": "Here's the"
+}

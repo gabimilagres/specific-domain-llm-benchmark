@@ -1,0 +1,19 @@
+{
+  "question_id": "cash_flow_042",
+  "category": "cash_flow",
+  "difficulty": "medium",
+  "company": "Ironclad Defense Systems",
+  "question": "What is the free cash flow for FY2023?",
+  "ground_truth": "$383.1 million",
+  "ground_truth_numeric": 383.1,
+  "model_answer": "Here's the calculation of free cash flow for Ironclad Defense Systems (ICDS) for FY2023:",
+  "model_answer_numeric": 2023.0,
+  "is_correct": false,
+  "numeric_error": 1639.9,
+  "latency_seconds": 1.44,
+  "prompt_tokens": 364,
+  "completion_tokens": 26,
+  "cost_usd": 4.68e-05,
+  "error": null,
+  "raw_response": "Here's the calculation of free cash flow for Ironclad Defense Systems (ICDS) for FY2023:\n\n"
+}

@@ -1,0 +1,19 @@
+{
+  "question_id": "financial_ratios_096",
+  "category": "financial_ratios",
+  "difficulty": "easy",
+  "company": "Cascade Pharmaceuticals",
+  "question": "What is the current ratio for FY2023?",
+  "ground_truth": "2.52",
+  "ground_truth_numeric": 2.52,
+  "model_answer": "2.52",
+  "model_answer_numeric": 2.52,
+  "is_correct": true,
+  "numeric_error": 0.0,
+  "latency_seconds": 10.398,
+  "prompt_tokens": 402,
+  "completion_tokens": 170,
+  "cost_usd": 0.00010388000000000002,
+  "error": null,
+  "raw_response": "To calculate the **current ratio** for FY2023, we use the formula:\n\n\\[\n\\text{Current Ratio} = \\frac{\\text{Total Current Assets}}{\\text{Total Current Liabilities}}\n\\]\n\n### Step 1: Identify Total Current Assets\nFrom the balance sheet:\n\\[\n\\text{Total Current Assets} = \\$469.1 \\text{ million}\n\\]\n\n### Step 2: Identify Total Current Liabilities\nFrom the balance sheet:\n\\[\n\\text{Total Current Liabilities} = \\$186.2 \\text{ million}\n\\]\n\n### Step 3: Calculate the Current Ratio\n\\[\n\\text{Current Ratio} = \\fr"
+}

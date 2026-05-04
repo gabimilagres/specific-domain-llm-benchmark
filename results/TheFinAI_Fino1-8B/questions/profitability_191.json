@@ -1,0 +1,19 @@
+{
+  "question_id": "profitability_191",
+  "category": "profitability",
+  "difficulty": "easy",
+  "company": "Meridian Technologies Inc.",
+  "question": "What was the gross margin for FY2021?",
+  "ground_truth": "68.1%",
+  "ground_truth_numeric": 68.1,
+  "model_answer": "68.23%assistant",
+  "model_answer_numeric": 68.23,
+  "is_correct": true,
+  "numeric_error": 0.13,
+  "latency_seconds": 28.076,
+  "prompt_tokens": 474,
+  "completion_tokens": 512,
+  "cost_usd": 0.00017031,
+  "error": null,
+  "raw_response": "## Thinking\n\nAlright, let's figure out the gross margin for Meridian Technologies Inc. for the year 2021. First, I need to understand what gross margin actually is. It's basically the percentage of revenue that remains after accounting for the cost of goods sold, right? So, to find it, I'll need the revenue and the cost of revenue numbers.\n\nOkay, let's see what the data says. The total revenue for the year is $1,205.5 million. Got it. Now, the cost of revenue, which is also known as the cost of "
+}

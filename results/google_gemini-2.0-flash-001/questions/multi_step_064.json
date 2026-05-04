@@ -1,0 +1,19 @@
+{
+  "question_id": "multi_step_064",
+  "category": "multi_step",
+  "difficulty": "hard",
+  "company": "Bluewater Maritime Holdings",
+  "question": "If Q4 revenue continues to grow at the same year-over-year rate observed between FY2022 and FY2023, what would the projected Q4 FY2024 revenue be?",
+  "ground_truth": "$786.2 million",
+  "ground_truth_numeric": 786.2,
+  "model_answer": "$786.2 million",
+  "model_answer_numeric": 786.2,
+  "is_correct": true,
+  "numeric_error": 0.0,
+  "latency_seconds": 4.022,
+  "prompt_tokens": 925,
+  "completion_tokens": 383,
+  "cost_usd": 0.0002457,
+  "error": null,
+  "raw_response": "Here's the breakdown to project Q4 FY2024 revenue:\n\n1. **Identify Q4 Revenue for FY2022 and FY2023:**\n   - Q4 FY2022 Revenue: $655.7 million\n   - Q4 FY2023 Revenue: $718.0 million\n\n2. **Calculate the Year-over-Year Growth Rate:**\n   - Growth = (Q4 FY2023 Revenue - Q4 FY2022 Revenue) / Q4 FY2022 Revenue\n   - Growth = ($718.0 - $655.7) / $655.7\n   - Growth = $62.3 / $655.7\n   - Growth = 0.095013\n\n3. **Convert to Percentage:**\n   - Growth Rate = 0.095013 * 100 = 9.5013%\n\n4. **Project Q4 FY2024 Reve"
+}

@@ -1,0 +1,19 @@
+{
+  "question_id": "profitability_041",
+  "category": "profitability",
+  "difficulty": "medium",
+  "company": "Bluewater Maritime Holdings",
+  "question": "What was the operating margin for FY2023?",
+  "ground_truth": "13.3%",
+  "ground_truth_numeric": 13.3,
+  "model_answer": "13.27%",
+  "model_answer_numeric": 13.27,
+  "is_correct": true,
+  "numeric_error": 0.03,
+  "latency_seconds": 11.446,
+  "prompt_tokens": 437,
+  "completion_tokens": 144,
+  "cost_usd": 0.00010150000000000001,
+  "error": null,
+  "raw_response": "To calculate the operating margin for FY2023, follow these steps:\n\n1. **Identify Operating Income**: From the income statement, the operating income for FY2023 is **$373.9 million**.\n\n2. **Identify Revenue**: The total revenue for FY2023 is **$2,817.0 million**.\n\n3. **Calculate Operating Margin**:  \n   Operating Margin = (Operating Income / Revenue) × 100  \n   Operating Margin = ($373.9 million / $2,817.0 million) × 100  \n\n4. **Perform the Calculation**:  \n   Operating Margin = (0.1327) × 100 = "
+}

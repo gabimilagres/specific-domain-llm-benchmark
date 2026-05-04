@@ -1,0 +1,19 @@
+{
+  "question_id": "cash_flow_200",
+  "category": "cash_flow",
+  "difficulty": "medium",
+  "company": "Greenfield Agricultural Inc.",
+  "question": "What is the free cash flow for FY2023?",
+  "ground_truth": "$180.0 million",
+  "ground_truth_numeric": 180.0,
+  "model_answer": "$180.0 million",
+  "model_answer_numeric": 180.0,
+  "is_correct": true,
+  "numeric_error": 0.0,
+  "latency_seconds": 2.117,
+  "prompt_tokens": 356,
+  "completion_tokens": 156,
+  "cost_usd": 9.800000000000002e-05,
+  "error": null,
+  "raw_response": "Here's the breakdown to calculate Free Cash Flow (FCF) for Greenfield Agricultural Inc. (GFAG) in FY2023:\n\n1.  **Free Cash Flow (FCF) Formula:** FCF = Operating Cash Flow - Capital Expenditures\n\n2.  **Operating Cash Flow:** From the provided data, Operating Cash Flow is $329.4 million.\n\n3.  **Capital Expenditures:** From the provided data, Capital Expenditures are ($149.4) million.\n\n4.  **Calculate FCF:**\n    FCF = $329.4 million - $149.4 million\n    FCF = $180.0 million\n\nANSWER: $180.0 million\n"
+}

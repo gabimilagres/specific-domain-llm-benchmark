@@ -1,0 +1,19 @@
+{
+  "question_id": "profitability_046",
+  "category": "profitability",
+  "difficulty": "easy",
+  "company": "Redwood Retail Partners",
+  "question": "What was the gross margin for FY2022?",
+  "ground_truth": "47.8%",
+  "ground_truth_numeric": 47.8,
+  "model_answer": "47.77%assistant",
+  "model_answer_numeric": 47.77,
+  "is_correct": true,
+  "numeric_error": 0.03,
+  "latency_seconds": 29.11,
+  "prompt_tokens": 474,
+  "completion_tokens": 512,
+  "cost_usd": 0.00017658,
+  "error": null,
+  "raw_response": "## Thinking\n\nAlright, let's figure out the gross margin for Redwood Retail Partners for the entire year 2022. First, I need to understand what gross margin actually is. It's basically the percentage of revenue that remains after accounting for the cost of goods sold, right? So, to find it, I'll take the gross profit and divide it by the total revenue, then multiply by 100 to get a percentage.\n\nOkay, let's see what numbers we have. The gross profit for the year is $730.1 million, and the total re"
+}

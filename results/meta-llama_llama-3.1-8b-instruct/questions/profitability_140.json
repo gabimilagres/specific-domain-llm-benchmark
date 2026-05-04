@@ -1,0 +1,19 @@
+{
+  "question_id": "profitability_140",
+  "category": "profitability",
+  "difficulty": "medium",
+  "company": "Nexus Communications Corp.",
+  "question": "What was the operating margin for FY2023?",
+  "ground_truth": "26.6%",
+  "ground_truth_numeric": 26.6,
+  "model_answer": "26.6%",
+  "model_answer_numeric": 26.6,
+  "is_correct": true,
+  "numeric_error": 0.0,
+  "latency_seconds": 4.521,
+  "prompt_tokens": 463,
+  "completion_tokens": 319,
+  "cost_usd": 4.692e-05,
+  "error": null,
+  "raw_response": "To calculate the operating margin for FY2023, we need to follow these steps:\n\n1. Calculate the total operating income for FY2023.\n2. Calculate the total revenue for FY2023.\n3. Calculate the operating margin by dividing the total operating income by the total revenue.\n\nStep 1: Calculate the total operating income for FY2023.\n\nOperating Income (Q1) = $287.1 million\nOperating Income (Q2) = $299.8 million\nOperating Income (Q3) = $317.3 million\nOperating Income (Q4) = $290.6 million\n\nTotal Operating "
+}

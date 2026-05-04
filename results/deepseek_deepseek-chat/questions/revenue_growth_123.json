@@ -1,0 +1,19 @@
+{
+  "question_id": "revenue_growth_123",
+  "category": "revenue_growth",
+  "difficulty": "easy",
+  "company": "Starboard Logistics Inc.",
+  "question": "What was the revenue growth rate from Q1 to Q2 in FY2022?",
+  "ground_truth": "6.1%",
+  "ground_truth_numeric": 6.1,
+  "model_answer": "6.07%",
+  "model_answer_numeric": 6.07,
+  "is_correct": true,
+  "numeric_error": 0.03,
+  "latency_seconds": 4.748,
+  "prompt_tokens": 444,
+  "completion_tokens": 152,
+  "cost_usd": 0.00010472,
+  "error": null,
+  "raw_response": "To calculate the revenue growth rate from Q1 to Q2 in FY2022, follow these steps:\n\n1. **Identify Q1 and Q2 Revenue:**\n   - Q1 Revenue = $749.6 million  \n   - Q2 Revenue = $795.1 million  \n\n2. **Calculate the Change in Revenue:**  \n   Change = Q2 Revenue - Q1 Revenue  \n   Change = $795.1 - $749.6 = $45.5 million  \n\n3. **Calculate the Growth Rate:**  \n   Growth Rate = (Change / Q1 Revenue) * 100  \n   Growth Rate = ($45.5 / $749.6) * 100 ≈ 6.07%  \n\nANSWER: 6.07%"
+}

@@ -1,0 +1,19 @@
+{
+  "question_id": "profitability_039",
+  "category": "profitability",
+  "difficulty": "easy",
+  "company": "Pacific Coast Energy Corp.",
+  "question": "What was the gross margin for FY2023?",
+  "ground_truth": "42.4%",
+  "ground_truth_numeric": 42.4,
+  "model_answer": "42.35%",
+  "model_answer_numeric": 42.35,
+  "is_correct": true,
+  "numeric_error": 0.05,
+  "latency_seconds": 5.37,
+  "prompt_tokens": 451,
+  "completion_tokens": 212,
+  "cost_usd": 0.00019485,
+  "error": null,
+  "raw_response": "To calculate the gross margin for FY2023, we will use the formula for gross margin, which is:\n\n\\[\n\\text{Gross Margin} = \\frac{\\text{Gross Profit}}{\\text{Revenue}}\n\\]\n\nFrom the provided income statement data, we have:\n\n- **Gross Profit for FY2023**: $1,594.8 million\n- **Revenue for FY2023**: $3,764.2 million\n\nNow, we can substitute these values into the formula:\n\n\\[\n\\text{Gross Margin} = \\frac{1,594.8}{3,764.2}\n\\]\n\nCalculating this gives:\n\n\\[\n\\text{Gross Margin} \\approx 0.4235\n\\]\n\nTo express this"
+}

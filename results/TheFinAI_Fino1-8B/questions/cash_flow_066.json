@@ -1,0 +1,19 @@
+{
+  "question_id": "cash_flow_066",
+  "category": "cash_flow",
+  "difficulty": "medium",
+  "company": "Silverline Financial Group",
+  "question": "What is the free cash flow for FY2023?",
+  "ground_truth": "$248.6 million",
+  "ground_truth_numeric": 248.6,
+  "model_answer": "$162.4 million.assistant",
+  "model_answer_numeric": 162.4,
+  "is_correct": false,
+  "numeric_error": 86.2,
+  "latency_seconds": 29.142,
+  "prompt_tokens": 368,
+  "completion_tokens": 512,
+  "cost_usd": 0.00017677,
+  "error": null,
+  "raw_response": "## Thinking\n\nAlright, let's figure out the free cash flow for Silverline Financial Group in FY2023. First, I need to understand what free cash flow really means. It's essentially the cash left after the company pays for its operational and investment activities. So, I'll start by looking at the cash flow from operating activities, which is $310.1 million. That's the cash the company generated from its core business operations.\n\nNext, I need to consider the cash used in investing activities. Here"
+}

@@ -1,0 +1,19 @@
+{
+  "question_id": "profitability_049",
+  "category": "profitability",
+  "difficulty": "easy",
+  "company": "Pacific Coast Energy Corp.",
+  "question": "What was the gross margin for FY2021?",
+  "ground_truth": "41.3%",
+  "ground_truth_numeric": 41.3,
+  "model_answer": "41.29%assistant",
+  "model_answer_numeric": 41.29,
+  "is_correct": true,
+  "numeric_error": 0.01,
+  "latency_seconds": 28.611,
+  "prompt_tokens": 481,
+  "completion_tokens": 512,
+  "cost_usd": 0.00017355,
+  "error": null,
+  "raw_response": "## Thinking\n\nAlright, let's figure out the gross margin for Pacific Coast Energy Corp. for the year 2021. First, I need to understand what gross margin actually is. It's basically the percentage of revenue that remains after accounting for the cost of goods sold. So, to calculate it, I'll need the revenue and the cost of revenue figures.\n\nLooking at the data, the total revenue for FY2021 is $3,417.4 million. That's quite a substantial amount. Now, the cost of revenue, which is also known as the "
+}

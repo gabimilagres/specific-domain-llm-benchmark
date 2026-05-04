@@ -1,0 +1,19 @@
+{
+  "question_id": "comparative_108",
+  "category": "comparative",
+  "difficulty": "easy",
+  "company": "Summit Mining Corporation",
+  "question": "Which segment had the highest total revenue in FY2023, and what was the amount?",
+  "ground_truth": "Copper: $1145.8 million",
+  "ground_truth_numeric": 1145.8,
+  "model_answer": "$1,145.8 million",
+  "model_answer_numeric": 1145.8,
+  "is_correct": true,
+  "numeric_error": 0.0,
+  "latency_seconds": 2.503,
+  "prompt_tokens": 295,
+  "completion_tokens": 190,
+  "cost_usd": 2.9100000000000003e-05,
+  "error": null,
+  "raw_response": "To determine which segment had the highest total revenue in FY2023, let's analyze the data step by step.\n\n1. Identify the total revenue for each segment in FY2023:\n   - Copper: $1,145.8 million\n   - Lithium: $698.2 million\n   - Rare Earth Minerals: $466.0 million\n\n2. Compare the total revenue for each segment to find the highest amount:\n   - Copper: $1,145.8 million\n   - Lithium: $698.2 million\n   - Rare Earth Minerals: $466.0 million\n\n3. Determine the segment with the highest total revenue:\n   "
+}

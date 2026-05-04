@@ -1,0 +1,19 @@
+{
+  "question_id": "comparative_089",
+  "category": "comparative",
+  "difficulty": "easy",
+  "company": "Pacific Coast Energy Corp.",
+  "question": "Which segment had the highest total revenue in FY2023, and what was the amount?",
+  "ground_truth": "Natural Gas: $1894.1 million",
+  "ground_truth_numeric": 1894.1,
+  "model_answer": "$1,894.1 million",
+  "model_answer_numeric": 1894.1,
+  "is_correct": true,
+  "numeric_error": 0.0,
+  "latency_seconds": 5.102,
+  "prompt_tokens": 290,
+  "completion_tokens": 414,
+  "cost_usd": 0.0002919,
+  "error": null,
+  "raw_response": "To determine which segment had the highest total revenue in FY2023 for Pacific Coast Energy Corp. (PCEC), we will analyze the total revenue for each segment as provided in the data.\n\n1. **Natural Gas Revenue**:\n   - Q1: $518.3 million\n   - Q2: $399.8 million\n   - Q3: $418.0 million\n   - Q4: $558.0 million\n   - **Total for Natural Gas**: \n     \\[\n     518.3 + 399.8 + 418.0 + 558.0 = 1,894.1 \\text{ million}\n     \\]\n\n2. **Renewables Revenue**:\n   - Q1: $264.3 million\n   - Q2: $184.1 million\n   - Q3"
+}

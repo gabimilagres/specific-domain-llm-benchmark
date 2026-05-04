@@ -96,7 +96,7 @@ def plot_overall_accuracy(results: List[dict], output_dir: str):
 
     ax.set_xlabel("Accuracy (%)", fontsize=12)
     ax.set_title("Overall Benchmark Accuracy by Model", fontsize=16, pad=15)
-    ax.set_xlim(0, max(accuracies) * 1.15 if accuracies else 100)
+    ax.set_xlim(70, max(accuracies) * 1.15 if accuracies else 100)
     ax.grid(axis="x", alpha=0.3)
     ax.invert_yaxis()
 
@@ -186,7 +186,7 @@ def plot_difficulty_curve(results: List[dict], output_dir: str):
     ax.set_xlabel("Difficulty Level", fontsize=12)
     ax.set_ylabel("Accuracy (%)", fontsize=12)
     ax.set_title("Accuracy vs. Question Difficulty", fontsize=16, pad=15)
-    ax.set_ylim(0, 105)
+    ax.set_ylim(70, 105)
     ax.grid(True, alpha=0.3)
     ax.legend(loc="lower left", fontsize=9,
               facecolor=COLORS["surface"], edgecolor=COLORS["grid"])

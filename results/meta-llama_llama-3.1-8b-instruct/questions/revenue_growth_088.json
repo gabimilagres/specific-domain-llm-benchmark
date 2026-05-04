@@ -1,0 +1,19 @@
+{
+  "question_id": "revenue_growth_088",
+  "category": "revenue_growth",
+  "difficulty": "medium",
+  "company": "Summit Mining Corporation",
+  "question": "What was the year-over-year revenue growth from FY2022 to FY2023?",
+  "ground_truth": "8.9%",
+  "ground_truth_numeric": 8.9,
+  "model_answer": "8.92%",
+  "model_answer_numeric": 8.92,
+  "is_correct": true,
+  "numeric_error": 0.02,
+  "latency_seconds": 4.985,
+  "prompt_tokens": 754,
+  "completion_tokens": 230,
+  "cost_usd": 5.903999999999999e-05,
+  "error": null,
+  "raw_response": "To calculate the year-over-year revenue growth from FY2022 to FY2023, we need to find the difference in revenue between the two years and then divide it by the revenue of FY2022.\n\nStep 1: Find the revenue of FY2022 and FY2023.\nFY2022 Revenue: $2,120.5 million\nFY2023 Revenue: $2,309.8 million\n\nStep 2: Find the difference in revenue between FY2023 and FY2022.\nDifference in Revenue = FY2023 Revenue - FY2022 Revenue\n= $2,309.8 million - $2,120.5 million\n= $189.3 million\n\nStep 3: Calculate the year-o"
+}

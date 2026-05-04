@@ -1,0 +1,19 @@
+{
+  "question_id": "profitability_079",
+  "category": "profitability",
+  "difficulty": "easy",
+  "company": "Ironclad Defense Systems",
+  "question": "What was the gross margin for FY2021?",
+  "ground_truth": "43.7%",
+  "ground_truth_numeric": 43.7,
+  "model_answer": "43.65%",
+  "model_answer_numeric": 43.65,
+  "is_correct": true,
+  "numeric_error": 0.05,
+  "latency_seconds": 12.867,
+  "prompt_tokens": 437,
+  "completion_tokens": 171,
+  "cost_usd": 0.00010906000000000002,
+  "error": null,
+  "raw_response": "To calculate the gross margin for FY2021, we need to use the following formula:\n\n\\[\n\\text{Gross Margin} = \\frac{\\text{Gross Profit}}{\\text{Revenue}} \\times 100\n\\]\n\nFrom the financial data provided:\n\n- **Gross Profit for FY2021**: $958.8 million  \n- **Revenue for FY2021**: $2,196.0 million  \n\nNow, plug these values into the formula:\n\n\\[\n\\text{Gross Margin} = \\frac{958.8}{2,196.0} \\times 100\n\\]\n\nPerform the calculation:\n\n\\[\n\\text{Gross Margin} = 0.4365 \\times 100 = 43.65\\%\n\\]\n\nThus, the gross marg"
+}

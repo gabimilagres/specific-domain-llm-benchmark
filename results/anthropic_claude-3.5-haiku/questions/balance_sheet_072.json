@@ -1,0 +1,19 @@
+{
+  "question_id": "balance_sheet_072",
+  "category": "balance_sheet",
+  "difficulty": "easy",
+  "company": "Meridian Technologies Inc.",
+  "question": "What is the working capital for FY2023?",
+  "ground_truth": "$243.4 million",
+  "ground_truth_numeric": 243.4,
+  "model_answer": "$243.4 million",
+  "model_answer_numeric": 243.4,
+  "is_correct": true,
+  "numeric_error": 0.0,
+  "latency_seconds": 3.977,
+  "prompt_tokens": 459,
+  "completion_tokens": 241,
+  "cost_usd": 0.0013312,
+  "error": null,
+  "raw_response": "Let's solve this step by step:\n\n1. Working Capital Definition:\n   Working Capital = Current Assets - Current Liabilities\n\n2. Identify Current Assets:\n   Total Current Assets = $494.9 million\n\n3. Identify Current Liabilities:\n   Total Current Liabilities = $251.5 million\n\n4. Calculate Working Capital:\n   $494.9 million - $251.5 million = $243.4 million\n\n5. Verify the calculation:\n   Current Assets: Cash & Equivalents ($154.5M) + Accounts Receivable ($199.1M) + Inventory ($94.0M) + Other Current A"
+}

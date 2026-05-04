@@ -1,0 +1,19 @@
+{
+  "question_id": "profitability_171",
+  "category": "profitability",
+  "difficulty": "easy",
+  "company": "Silverline Financial Group",
+  "question": "What was the gross margin for FY2021?",
+  "ground_truth": "72.4%",
+  "ground_truth_numeric": 72.4,
+  "model_answer": "72.4%",
+  "model_answer_numeric": 72.4,
+  "is_correct": true,
+  "numeric_error": 0.0,
+  "latency_seconds": 4.342,
+  "prompt_tokens": 441,
+  "completion_tokens": 206,
+  "cost_usd": 0.00018974999999999998,
+  "error": null,
+  "raw_response": "To calculate the gross margin for Silverline Financial Group (SLFG) for FY2021, we will use the following formula:\n\n**Gross Margin = (Gross Profit / Revenue) × 100**\n\n1. **Identify Gross Profit and Revenue:**\n   - Gross Profit for FY2021: $686.3 million\n   - Revenue for FY2021: $947.9 million\n\n2. **Plug the values into the formula:**\n   \\[\n   \\text{Gross Margin} = \\left(\\frac{686.3}{947.9}\\right) \\times 100\n   \\]\n\n3. **Calculate the ratio:**\n   \\[\n   \\frac{686.3}{947.9} \\approx 0.724\n   \\]\n\n4. *"
+}

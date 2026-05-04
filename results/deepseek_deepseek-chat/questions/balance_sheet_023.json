@@ -1,0 +1,19 @@
+{
+  "question_id": "balance_sheet_023",
+  "category": "balance_sheet",
+  "difficulty": "easy",
+  "company": "Ironclad Defense Systems",
+  "question": "What is the working capital for FY2023?",
+  "ground_truth": "$521.4 million",
+  "ground_truth_numeric": 521.4,
+  "model_answer": "$521.4 million",
+  "model_answer_numeric": 521.4,
+  "is_correct": true,
+  "numeric_error": 0.0,
+  "latency_seconds": 4.628,
+  "prompt_tokens": 412,
+  "completion_tokens": 147,
+  "cost_usd": 9.884000000000002e-05,
+  "error": null,
+  "raw_response": "To calculate the working capital for Ironclad Defense Systems (ICDS) for FY2023, we follow these steps:\n\n### Step 1: Identify Current Assets and Current Liabilities\nFrom the balance sheet:\n- **Total Current Assets** = $1,072.1 million  \n- **Total Current Liabilities** = $550.7 million  \n\n### Step 2: Calculate Working Capital\nWorking Capital is calculated as:  \n**Working Capital = Total Current Assets - Total Current Liabilities**  \n\nPlugging in the numbers:  \nWorking Capital = $1,072.1 million -"
+}

@@ -1,0 +1,19 @@
+{
+  "question_id": "financial_ratios_020",
+  "category": "financial_ratios",
+  "difficulty": "medium",
+  "company": "Starboard Logistics Inc.",
+  "question": "What is the Return on Equity (ROE) for FY2023?",
+  "ground_truth": "12.1%",
+  "ground_truth_numeric": 12.1,
+  "model_answer": "12.13%",
+  "model_answer_numeric": 12.13,
+  "is_correct": true,
+  "numeric_error": 0.03,
+  "latency_seconds": 3.048,
+  "prompt_tokens": 741,
+  "completion_tokens": 186,
+  "cost_usd": 5.562e-05,
+  "error": null,
+  "raw_response": "To calculate the Return on Equity (ROE) for FY2023, we need to follow these steps:\n\n1. Identify the Net Income for FY2023 from the Income Statement.\n2. Identify the Total Equity for FY2023 from the Balance Sheet.\n3. Calculate the ROE using the formula: ROE = Net Income / Total Equity\n\nFrom the Income Statement, the Net Income for FY2023 is $281.2 million.\n\nFrom the Balance Sheet, the Total Equity for FY2023 is $2,324.4 million.\n\nNow, let's calculate the ROE:\n\nROE = Net Income / Total Equity\n= $2"
+}

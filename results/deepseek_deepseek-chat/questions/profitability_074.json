@@ -1,0 +1,19 @@
+{
+  "question_id": "profitability_074",
+  "category": "profitability",
+  "difficulty": "medium",
+  "company": "Meridian Technologies Inc.",
+  "question": "What was the operating margin for FY2023?",
+  "ground_truth": "33.6%",
+  "ground_truth_numeric": 33.6,
+  "model_answer": "33.65%",
+  "model_answer_numeric": 33.65,
+  "is_correct": true,
+  "numeric_error": 0.05,
+  "latency_seconds": 5.027,
+  "prompt_tokens": 437,
+  "completion_tokens": 166,
+  "cost_usd": 0.00010766000000000001,
+  "error": null,
+  "raw_response": "To calculate the **operating margin** for FY2023, we'll follow these steps:\n\n1. **Operating Margin Formula**:  \n   \\[\n   \\text{Operating Margin} = \\frac{\\text{Operating Income}}{\\text{Revenue}} \\times 100\n   \\]\n\n2. **Extract the FY2023 Totals** from the data:  \n   - **Operating Income**: $562.7 million  \n   - **Revenue**: $1,672.4 million  \n\n3. **Calculate the Operating Margin**:  \n   \\[\n   \\text{Operating Margin} = \\frac{562.7}{1,672.4} \\times 100 = 33.65\\%\n   \\]\n\nThus, the operating margin for"
+}

@@ -1,0 +1,19 @@
+{
+  "question_id": "multi_step_181",
+  "category": "multi_step",
+  "difficulty": "hard",
+  "company": "Pinnacle Healthcare Systems",
+  "question": "If Q4 revenue continues to grow at the same year-over-year rate observed between FY2022 and FY2023, what would the projected Q4 FY2024 revenue be?",
+  "ground_truth": "$633.2 million",
+  "ground_truth_numeric": 633.2,
+  "model_answer": "1. **Identify",
+  "model_answer_numeric": 1.0,
+  "is_correct": false,
+  "numeric_error": 632.2,
+  "latency_seconds": 5.543,
+  "prompt_tokens": 921,
+  "completion_tokens": 21,
+  "cost_usd": 0.0001005,
+  "error": null,
+  "raw_response": "Here's the breakdown to project Q4 FY2024 revenue:\n\n1. **Identify"
+}

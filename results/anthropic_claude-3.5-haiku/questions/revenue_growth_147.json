@@ -1,0 +1,19 @@
+{
+  "question_id": "revenue_growth_147",
+  "category": "revenue_growth",
+  "difficulty": "easy",
+  "company": "Nexus Communications Corp.",
+  "question": "What was the revenue growth rate from Q1 to Q2 in FY2023?",
+  "ground_truth": "4.7%",
+  "ground_truth_numeric": 4.7,
+  "model_answer": "4.73%",
+  "model_answer_numeric": 4.73,
+  "is_correct": true,
+  "numeric_error": 0.03,
+  "latency_seconds": 3.129,
+  "prompt_tokens": 507,
+  "completion_tokens": 188,
+  "cost_usd": 0.0011576,
+  "error": null,
+  "raw_response": "Let's solve this step by step:\n\n1. Identify Q1 revenue: $1,068.8 million\n2. Identify Q2 revenue: $1,119.4 million\n3. Calculate revenue growth:\n   - Absolute growth = Q2 revenue - Q1 revenue\n   - Absolute growth = $1,119.4 million - $1,068.8 million = $50.6 million\n4. Calculate growth rate:\n   - Growth rate = (Change in revenue / Original revenue) × 100%\n   - Growth rate = ($50.6 million / $1,068.8 million) × 100%\n   - Growth rate = 0.0473 × 100%\n   - Growth rate = 4.73%\n\nANSWER: 4.73%"
+}

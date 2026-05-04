@@ -1,0 +1,19 @@
+{
+  "question_id": "revenue_growth_190",
+  "category": "revenue_growth",
+  "difficulty": "medium",
+  "company": "Bluewater Maritime Holdings",
+  "question": "What was the year-over-year revenue growth from FY2021 to FY2022?",
+  "ground_truth": "2.4%",
+  "ground_truth_numeric": 2.4,
+  "model_answer": "2.44%",
+  "model_answer_numeric": 2.44,
+  "is_correct": true,
+  "numeric_error": 0.04,
+  "latency_seconds": 2.166,
+  "prompt_tokens": 904,
+  "completion_tokens": 241,
+  "cost_usd": 0.00018680000000000001,
+  "error": null,
+  "raw_response": "Here's the breakdown of the revenue growth calculation:\n\n1. **Identify FY2021 Revenue:** From the provided data, Bluewater Maritime Holdings' (BWMH) revenue for FY2021 was $2,610.7 million.\n\n2. **Identify FY2022 Revenue:** From the provided data, BWMH's revenue for FY2022 was $2,674.5 million.\n\n3. **Calculate the Change in Revenue:** The change in revenue is FY2022 Revenue - FY2021 Revenue = $2,674.5 million - $2,610.7 million = $63.8 million.\n\n4. **Calculate the Percentage Change (Year-over-Yea"
+}

@@ -1,0 +1,19 @@
+{
+  "question_id": "profitability_191",
+  "category": "profitability",
+  "difficulty": "easy",
+  "company": "Meridian Technologies Inc.",
+  "question": "What was the gross margin for FY2021?",
+  "ground_truth": "68.1%",
+  "ground_truth_numeric": 68.1,
+  "model_answer": "68.05%",
+  "model_answer_numeric": 68.05,
+  "is_correct": true,
+  "numeric_error": 0.05,
+  "latency_seconds": 3.861,
+  "prompt_tokens": 442,
+  "completion_tokens": 199,
+  "cost_usd": 0.0001857,
+  "error": null,
+  "raw_response": "To calculate the gross margin for FY2021, we need to use the formula for gross margin, which is:\n\n\\[\n\\text{Gross Margin} = \\frac{\\text{Gross Profit}}{\\text{Revenue}}\n\\]\n\nFrom the provided income statement data for FY2021:\n\n- **Total Revenue** = $1,205.5 million\n- **Total Gross Profit** = $820.5 million\n\nNow, we can substitute these values into the formula:\n\n\\[\n\\text{Gross Margin} = \\frac{820.5}{1205.5}\n\\]\n\nCalculating this gives:\n\n\\[\n\\text{Gross Margin} = 0.6805\n\\]\n\nTo express this as a percenta"
+}

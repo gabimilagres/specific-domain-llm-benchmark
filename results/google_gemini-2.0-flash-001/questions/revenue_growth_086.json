@@ -1,0 +1,19 @@
+{
+  "question_id": "revenue_growth_086",
+  "category": "revenue_growth",
+  "difficulty": "medium",
+  "company": "Atlas Industrial Holdings",
+  "question": "What was the year-over-year revenue growth from FY2021 to FY2022?",
+  "ground_truth": "4.4%",
+  "ground_truth_numeric": 4.4,
+  "model_answer": "4.43%",
+  "model_answer_numeric": 4.43,
+  "is_correct": true,
+  "numeric_error": 0.03,
+  "latency_seconds": 1.766,
+  "prompt_tokens": 911,
+  "completion_tokens": 185,
+  "cost_usd": 0.0001651,
+  "error": null,
+  "raw_response": "Here's the breakdown of the revenue growth calculation:\n\n1.  **Identify FY2021 Revenue:** From the provided data, FY2021 Revenue was $2,821.6 million.\n2.  **Identify FY2022 Revenue:** From the provided data, FY2022 Revenue was $2,946.5 million.\n3.  **Calculate the Revenue Increase:** $2,946.5 million (FY2022) - $2,821.6 million (FY2021) = $124.9 million.\n4.  **Calculate the Percentage Growth:** ($124.9 million / $2,821.6 million) * 100 = 4.4265%\n\nANSWER: 4.43%\n"
+}

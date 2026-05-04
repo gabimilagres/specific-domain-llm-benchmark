@@ -1,0 +1,19 @@
+{
+  "question_id": "profitability_143",
+  "category": "profitability",
+  "difficulty": "easy",
+  "company": "Hartwell Consumer Brands",
+  "question": "What was the gross margin for FY2022?",
+  "ground_truth": "52.0%",
+  "ground_truth_numeric": 52.0,
+  "model_answer": "52.05%assistant",
+  "model_answer_numeric": 52.05,
+  "is_correct": true,
+  "numeric_error": 0.05,
+  "latency_seconds": 28.833,
+  "prompt_tokens": 479,
+  "completion_tokens": 512,
+  "cost_usd": 0.0001749,
+  "error": null,
+  "raw_response": "## Thinking\n\nAlright, let's figure out the gross margin for Hartwell Consumer Brands in FY2022. First, I need to understand what gross margin is. It's basically the percentage of revenue that remains after accounting for the cost of goods sold. So, I'll need the revenue and the cost of revenue numbers from the data.\n\nLooking at the data, the total revenue for the year is $2,229.6 million. Got it. Now, the cost of revenue, which is also known as the cost of goods sold, is $1,071.1 million. Okay, "
+}

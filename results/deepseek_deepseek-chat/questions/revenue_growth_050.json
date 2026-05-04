@@ -1,0 +1,19 @@
+{
+  "question_id": "revenue_growth_050",
+  "category": "revenue_growth",
+  "difficulty": "medium",
+  "company": "Horizon Real Estate Trust",
+  "question": "What was the year-over-year revenue growth from FY2021 to FY2022?",
+  "ground_truth": "6.8%",
+  "ground_truth_numeric": 6.8,
+  "model_answer": "6.79%",
+  "model_answer_numeric": 6.79,
+  "is_correct": true,
+  "numeric_error": 0.01,
+  "latency_seconds": 6.008,
+  "prompt_tokens": 736,
+  "completion_tokens": 220,
+  "cost_usd": 0.00016464000000000002,
+  "error": null,
+  "raw_response": "To calculate the year-over-year revenue growth from FY2021 to FY2022, follow these steps:\n\n1. **Identify Total Revenue for FY2021 and FY2022**:\n   - FY2021 Total Revenue: $627.4 million  \n   - FY2022 Total Revenue: $670.0 million  \n\n2. **Calculate the Revenue Growth**:\n   \\[\n   \\text{Revenue Growth} = \\frac{\\text{FY2022 Revenue} - \\text{FY2021 Revenue}}{\\text{FY2021 Revenue}} \\times 100\n   \\]\n   \\[\n   \\text{Revenue Growth} = \\frac{670.0 - 627.4}{627.4} \\times 100\n   \\]\n   \\[\n   \\text{Revenue Gro"
+}

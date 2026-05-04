@@ -1,0 +1,19 @@
+{
+  "question_id": "revenue_growth_168",
+  "category": "revenue_growth",
+  "difficulty": "easy",
+  "company": "Ironclad Defense Systems",
+  "question": "What was the revenue growth rate from Q1 to Q2 in FY2023?",
+  "ground_truth": "13.4%",
+  "ground_truth_numeric": 13.4,
+  "model_answer": "13.39%assistant",
+  "model_answer_numeric": 13.39,
+  "is_correct": true,
+  "numeric_error": 0.01,
+  "latency_seconds": 29.33,
+  "prompt_tokens": 485,
+  "completion_tokens": 512,
+  "cost_usd": 0.00017791,
+  "error": null,
+  "raw_response": "## Thinking\n\nAlright, let's figure out the revenue growth rate from Q1 to Q2 in FY2023. First, I need to find out the revenue numbers for both quarters. Looking at the data, Q1 revenue is $562.9 million and Q2 revenue is $638.3 million. \n\nNow, I need to calculate the growth rate. The formula for revenue growth rate is pretty straightforward: it's the difference between the Q2 revenue and Q1 revenue, divided by the Q1 revenue, and then multiplied by 100 to get a percentage. \n\nSo, let's do the mat"
+}

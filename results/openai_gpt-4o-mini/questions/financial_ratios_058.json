@@ -1,0 +1,19 @@
+{
+  "question_id": "financial_ratios_058",
+  "category": "financial_ratios",
+  "difficulty": "easy",
+  "company": "Pacific Coast Energy Corp.",
+  "question": "What is the current ratio for FY2023?",
+  "ground_truth": "1.77",
+  "ground_truth_numeric": 1.77,
+  "model_answer": "1.77",
+  "model_answer_numeric": 1.77,
+  "is_correct": true,
+  "numeric_error": 0.0,
+  "latency_seconds": 3.231,
+  "prompt_tokens": 423,
+  "completion_tokens": 135,
+  "cost_usd": 0.00014445000000000001,
+  "error": null,
+  "raw_response": "To calculate the current ratio for Pacific Coast Energy Corp. (PCEC) for FY2023, we will use the following formula:\n\n**Current Ratio = Total Current Assets / Total Current Liabilities**\n\nFrom the provided balance sheet data:\n\n- **Total Current Assets** = $1,356.6 million\n- **Total Current Liabilities** = $765.5 million\n\nNow, we can plug these values into the formula:\n\n**Current Ratio = $1,356.6 million / $765.5 million**\n\nCalculating this gives:\n\n**Current Ratio = 1.77 (approximately)**\n\nThus, t"
+}

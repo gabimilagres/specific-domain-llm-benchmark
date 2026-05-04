@@ -1,0 +1,19 @@
+{
+  "question_id": "financial_ratios_095",
+  "category": "financial_ratios",
+  "difficulty": "medium",
+  "company": "Silverline Financial Group",
+  "question": "What is the Return on Equity (ROE) for FY2023?",
+  "ground_truth": "59.7%",
+  "ground_truth_numeric": 59.7,
+  "model_answer": "59.7%assistant",
+  "model_answer_numeric": 59.7,
+  "is_correct": true,
+  "numeric_error": 0.0,
+  "latency_seconds": 28.337,
+  "prompt_tokens": 751,
+  "completion_tokens": 512,
+  "cost_usd": 0.00017189,
+  "error": null,
+  "raw_response": "## Thinking\n\nAlright, let's figure out the Return on Equity (ROE) for Silverline Financial Group's FY2023. First, I need to understand what ROE actually is. It's a financial metric that tells us how effectively a company uses shareholders' equity to generate profit. Essentially, it's about seeing how much profit the company makes from the money that belongs to the owners.\n\nOkay, now let's gather the numbers we need. From the data, I see that the Net Income for the year is $240.4 million. That's "
+}

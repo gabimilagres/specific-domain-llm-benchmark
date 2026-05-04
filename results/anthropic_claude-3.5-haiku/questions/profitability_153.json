@@ -1,0 +1,19 @@
+{
+  "question_id": "profitability_153",
+  "category": "profitability",
+  "difficulty": "easy",
+  "company": "Hartwell Consumer Brands",
+  "question": "What was the gross margin for FY2023?",
+  "ground_truth": "51.2%",
+  "ground_truth_numeric": 51.2,
+  "model_answer": "51.22%",
+  "model_answer_numeric": 51.22,
+  "is_correct": true,
+  "numeric_error": 0.02,
+  "latency_seconds": 3.052,
+  "prompt_tokens": 490,
+  "completion_tokens": 183,
+  "cost_usd": 0.001124,
+  "error": null,
+  "raw_response": "Let's solve this step by step:\n\n1. Gross Margin is calculated by dividing Gross Profit by Revenue\n\n2. From the income statement:\n   - Total Revenue for FY2023: $2,305.2 million\n   - Total Gross Profit for FY2023: $1,179.8 million\n\n3. Gross Margin calculation:\n   Gross Margin = (Gross Profit ÷ Revenue) × 100%\n   = ($1,179.8 million ÷ $2,305.2 million) × 100%\n   = 0.5122 × 100%\n   = 51.22%\n\n4. Rounding to two decimal places: 51.22%\n\nANSWER: 51.22%"
+}

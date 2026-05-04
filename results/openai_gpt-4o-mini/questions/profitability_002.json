@@ -1,0 +1,19 @@
+{
+  "question_id": "profitability_002",
+  "category": "profitability",
+  "difficulty": "medium",
+  "company": "Starboard Logistics Inc.",
+  "question": "What was the operating margin for FY2023?",
+  "ground_truth": "11.9%",
+  "ground_truth_numeric": 11.9,
+  "model_answer": "11.9%",
+  "model_answer_numeric": 11.9,
+  "is_correct": true,
+  "numeric_error": 0.0,
+  "latency_seconds": 2.965,
+  "prompt_tokens": 447,
+  "completion_tokens": 198,
+  "cost_usd": 0.00018585,
+  "error": null,
+  "raw_response": "To calculate the operating margin for FY2023, we need to use the formula for operating margin:\n\n\\[\n\\text{Operating Margin} = \\frac{\\text{Operating Income}}{\\text{Revenue}}\n\\]\n\nFrom the income statement provided, we have the following values for FY2023:\n\n- **Operating Income**: $422.2 million\n- **Revenue**: $3,551.9 million\n\nNow, we can plug these values into the formula:\n\n\\[\n\\text{Operating Margin} = \\frac{422.2}{3,551.9}\n\\]\n\nCalculating this gives:\n\n\\[\n\\text{Operating Margin} = 0.119\n\\]\n\nTo exp"
+}

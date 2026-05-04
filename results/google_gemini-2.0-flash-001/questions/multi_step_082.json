@@ -1,0 +1,19 @@
+{
+  "question_id": "multi_step_082",
+  "category": "multi_step",
+  "difficulty": "hard",
+  "company": "Hartwell Consumer Brands",
+  "question": "If Q4 revenue continues to grow at the same year-over-year rate observed between FY2022 and FY2023, what would the projected Q4 FY2024 revenue be?",
+  "ground_truth": "$666.5 million",
+  "ground_truth_numeric": 666.5,
+  "model_answer": "$666.54 million",
+  "model_answer_numeric": 666.54,
+  "is_correct": true,
+  "numeric_error": 0.04,
+  "latency_seconds": 2.733,
+  "prompt_tokens": 937,
+  "completion_tokens": 346,
+  "cost_usd": 0.0002321,
+  "error": null,
+  "raw_response": "Here's the breakdown to project Q4 FY2024 revenue:\n\n1.  **Identify Q4 Revenue for FY2022 and FY2023:**\n    *   Q4 FY2022 Revenue: $618.2 million\n    *   Q4 FY2023 Revenue: $641.9 million\n\n2.  **Calculate the Year-over-Year Growth Rate:**\n    *   Growth = (Q4 FY2023 Revenue - Q4 FY2022 Revenue) / Q4 FY2022 Revenue\n    *   Growth = ($641.9 - $618.2) / $618.2\n    *   Growth = $23.7 / $618.2\n    *   Growth = 0.038337\n    *   Growth Rate = 3.83%\n\n3.  **Project Q4 FY2024 Revenue:**\n    *   Projected Q"
+}

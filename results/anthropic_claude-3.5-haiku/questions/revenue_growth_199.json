@@ -1,0 +1,19 @@
+{
+  "question_id": "revenue_growth_199",
+  "category": "revenue_growth",
+  "difficulty": "easy",
+  "company": "Starboard Logistics Inc.",
+  "question": "What was the revenue growth rate from Q1 to Q2 in FY2023?",
+  "ground_truth": "5.0%",
+  "ground_truth_numeric": 5.0,
+  "model_answer": "5.0%",
+  "model_answer_numeric": 5.0,
+  "is_correct": true,
+  "numeric_error": 0.0,
+  "latency_seconds": 3.69,
+  "prompt_tokens": 497,
+  "completion_tokens": 165,
+  "cost_usd": 0.0010576000000000001,
+  "error": null,
+  "raw_response": "Let's solve this step by step:\n\n1. Q1 Revenue: $817.5 million\n2. Q2 Revenue: $858.0 million\n\n3. Calculate revenue growth:\n   - Absolute revenue increase: $858.0 - $817.5 = $40.5 million\n   - Revenue growth rate calculation: ($40.5 million / $817.5 million) x 100\n\n4. Precise calculation:\n   ($40.5 / $817.5) x 100 = 0.0495 x 100 = 4.95%\n\n5. Rounding to nearest tenth of a percent: 5.0%\n\nANSWER: 5.0%"
+}

@@ -1,0 +1,19 @@
+{
+  "question_id": "revenue_growth_166",
+  "category": "revenue_growth",
+  "difficulty": "easy",
+  "company": "Redwood Retail Partners",
+  "question": "What was the revenue growth rate from Q1 to Q2 in FY2021?",
+  "ground_truth": "8.3%",
+  "ground_truth_numeric": 8.3,
+  "model_answer": "8.28%assistant",
+  "model_answer_numeric": 8.28,
+  "is_correct": true,
+  "numeric_error": 0.02,
+  "latency_seconds": 29.372,
+  "prompt_tokens": 481,
+  "completion_tokens": 512,
+  "cost_usd": 0.00017817,
+  "error": null,
+  "raw_response": "## Thinking\n\nAlright, let's figure out the revenue growth rate from Q1 to Q2 in FY2021. First, I need to find out the revenue numbers for both quarters. Looking at the data, Q1 revenue is $290.1 million and Q2 revenue is $314.1 million. \n\nNow, I need to calculate the growth rate. The formula for revenue growth rate is the difference between the Q2 revenue and Q1 revenue, divided by the Q1 revenue, and then multiplied by 100 to get a percentage. \n\nLet's do the math: the difference between Q2 and "
+}

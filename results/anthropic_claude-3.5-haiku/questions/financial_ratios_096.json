@@ -1,0 +1,19 @@
+{
+  "question_id": "financial_ratios_096",
+  "category": "financial_ratios",
+  "difficulty": "easy",
+  "company": "Cascade Pharmaceuticals",
+  "question": "What is the current ratio for FY2023?",
+  "ground_truth": "2.52",
+  "ground_truth_numeric": 2.52,
+  "model_answer": "2.52",
+  "model_answer_numeric": 2.52,
+  "is_correct": true,
+  "numeric_error": 0.0,
+  "latency_seconds": 3.114,
+  "prompt_tokens": 460,
+  "completion_tokens": 171,
+  "cost_usd": 0.001052,
+  "error": null,
+  "raw_response": "Let's solve this step by step:\n\n1. Current Ratio Formula:\n   Current Ratio = Total Current Assets ÷ Total Current Liabilities\n\n2. Identify the values:\n   - Total Current Assets: $469.1 million\n   - Total Current Liabilities: $186.2 million\n\n3. Calculate the Current Ratio:\n   $469.1 million ÷ $186.2 million = 2.52\n\n4. Verify the calculation:\n   2.52 indicates that for every $1 of current liabilities, the company has $2.52 in current assets.\n\n5. This suggests strong short-term liquidity and abilit"
+}

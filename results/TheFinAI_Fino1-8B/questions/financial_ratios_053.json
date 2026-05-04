@@ -1,0 +1,19 @@
+{
+  "question_id": "financial_ratios_053",
+  "category": "financial_ratios",
+  "difficulty": "easy",
+  "company": "Summit Mining Corporation",
+  "question": "What is the current ratio for FY2023?",
+  "ground_truth": "2.10",
+  "ground_truth_numeric": 2.1,
+  "model_answer": "2.094assistant",
+  "model_answer_numeric": 2.094,
+  "is_correct": true,
+  "numeric_error": 0.006,
+  "latency_seconds": 28.102,
+  "prompt_tokens": 449,
+  "completion_tokens": 512,
+  "cost_usd": 0.00017046,
+  "error": null,
+  "raw_response": "## Thinking\n\nAlright, let's figure out the current ratio for Summit Mining Corporation's FY2023. First, I need to understand what the current ratio actually tells us. It's basically a measure of a company's ability to cover its short-term obligations using its short-term assets. So, it's like checking how easily a company can pay its bills and other short-term debts. \n\nNow, to calculate this, I need to look at two main things: current assets and current liabilities. Current assets include things"
+}

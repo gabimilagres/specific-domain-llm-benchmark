@@ -1,0 +1,19 @@
+{
+  "question_id": "financial_ratios_169",
+  "category": "financial_ratios",
+  "difficulty": "easy",
+  "company": "Redwood Retail Partners",
+  "question": "What is the debt-to-equity ratio for FY2023?",
+  "ground_truth": "1.40",
+  "ground_truth_numeric": 1.4,
+  "model_answer": "1.40",
+  "model_answer_numeric": 1.4,
+  "is_correct": true,
+  "numeric_error": 0.0,
+  "latency_seconds": 2.627,
+  "prompt_tokens": 415,
+  "completion_tokens": 171,
+  "cost_usd": 0.00016485,
+  "error": null,
+  "raw_response": "To calculate the debt-to-equity ratio, we need to use the following formula:\n\n\\[\n\\text{Debt-to-Equity Ratio} = \\frac{\\text{Total Liabilities}}{\\text{Total Equity}}\n\\]\n\nFrom the provided financial data:\n\n- Total Liabilities = $930.1 million\n- Total Equity = $665.4 million\n\nNow, we can substitute these values into the formula:\n\n\\[\n\\text{Debt-to-Equity Ratio} = \\frac{930.1}{665.4}\n\\]\n\nCalculating this gives:\n\n\\[\n\\text{Debt-to-Equity Ratio} \\approx 1.396\n\\]\n\nThus, the debt-to-equity ratio for FY2023"
+}

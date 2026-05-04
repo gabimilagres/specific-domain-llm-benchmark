@@ -1,0 +1,19 @@
+{
+  "question_id": "profitability_149",
+  "category": "profitability",
+  "difficulty": "easy",
+  "company": "Nexus Communications Corp.",
+  "question": "What was the gross margin for FY2022?",
+  "ground_truth": "57.3%",
+  "ground_truth_numeric": 57.3,
+  "model_answer": "57.25%",
+  "model_answer_numeric": 57.25,
+  "is_correct": true,
+  "numeric_error": 0.05,
+  "latency_seconds": 2.874,
+  "prompt_tokens": 548,
+  "completion_tokens": 144,
+  "cost_usd": 0.00011240000000000001,
+  "error": null,
+  "raw_response": "Here's the calculation of the gross margin for Nexus Communications Corp. (NXCC) in FY2022:\n\nGross Margin = (Gross Profit / Revenue) * 100\n\nFrom the provided data:\nGross Profit (FY Total) = $2,512.9 million\nRevenue (FY Total) = $4,388.8 million\n\nGross Margin = ($2,512.9 / $4,388.8) * 100\nGross Margin = 0.5725 * 100\nGross Margin = 57.25%\n\nANSWER: 57.25%\n"
+}

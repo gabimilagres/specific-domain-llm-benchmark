@@ -1,0 +1,19 @@
+{
+  "question_id": "financial_ratios_138",
+  "category": "financial_ratios",
+  "difficulty": "easy",
+  "company": "Bluewater Maritime Holdings",
+  "question": "What is the debt-to-equity ratio for FY2023?",
+  "ground_truth": "0.79",
+  "ground_truth_numeric": 0.79,
+  "model_answer": "0.79",
+  "model_answer_numeric": 0.79,
+  "is_correct": true,
+  "numeric_error": 0.0,
+  "latency_seconds": 1.975,
+  "prompt_tokens": 467,
+  "completion_tokens": 180,
+  "cost_usd": 0.00011870000000000001,
+  "error": null,
+  "raw_response": "Here's the calculation of the debt-to-equity ratio for Bluewater Maritime Holdings (BWMH) for FY2023:\n\n1.  **Identify Total Liabilities:** From the balance sheet, total liabilities are $1,381.9 million.\n2.  **Identify Total Equity:** From the balance sheet, total equity is $1,751.9 million.\n3.  **Calculate Debt-to-Equity Ratio:** Divide total liabilities by total equity.\n\nDebt-to-Equity Ratio = Total Liabilities / Total Equity\nDebt-to-Equity Ratio = $1,381.9 million / $1,751.9 million\nDebt-to-Eq"
+}

@@ -1,0 +1,19 @@
+{
+  "question_id": "cash_flow_097",
+  "category": "cash_flow",
+  "difficulty": "medium",
+  "company": "Meridian Technologies Inc.",
+  "question": "What is the free cash flow for FY2023?",
+  "ground_truth": "$382.9 million",
+  "ground_truth_numeric": 382.9,
+  "model_answer": "$382.9 million",
+  "model_answer_numeric": 382.9,
+  "is_correct": true,
+  "numeric_error": 0.0,
+  "latency_seconds": 5.683,
+  "prompt_tokens": 343,
+  "completion_tokens": 130,
+  "cost_usd": 2.838e-05,
+  "error": null,
+  "raw_response": "To calculate the free cash flow for FY2023, we need to follow these steps:\n\n1. Calculate the operating cash flow.\n   The operating cash flow is already given in the data: $539.2 million.\n\n2. Calculate the capital expenditures.\n   The capital expenditures are given in the investing activities section: ($156.3) million.\n\n3. Calculate the free cash flow.\n   Free cash flow = Operating Cash Flow - Capital Expenditures\n   Free cash flow = $539.2 million - ($156.3) million\n   Free cash flow = $382.9 mi"
+}

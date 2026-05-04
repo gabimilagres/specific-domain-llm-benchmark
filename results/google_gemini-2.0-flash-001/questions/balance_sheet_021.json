@@ -1,0 +1,19 @@
+{
+  "question_id": "balance_sheet_021",
+  "category": "balance_sheet",
+  "difficulty": "easy",
+  "company": "Starboard Logistics Inc.",
+  "question": "What is the working capital for FY2023?",
+  "ground_truth": "$715.5 million",
+  "ground_truth_numeric": 715.5,
+  "model_answer": "Here's the calculation of working capital for Starboard Logistics Inc. (STLG",
+  "model_answer_numeric": null,
+  "is_correct": false,
+  "numeric_error": null,
+  "latency_seconds": 4.233,
+  "prompt_tokens": 468,
+  "completion_tokens": 17,
+  "cost_usd": 5.360000000000001e-05,
+  "error": null,
+  "raw_response": "Here's the calculation of working capital for Starboard Logistics Inc. (STLG"
+}

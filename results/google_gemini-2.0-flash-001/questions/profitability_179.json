@@ -1,0 +1,19 @@
+{
+  "question_id": "profitability_179",
+  "category": "profitability",
+  "difficulty": "easy",
+  "company": "Starboard Logistics Inc.",
+  "question": "What was the gross margin for FY2022?",
+  "ground_truth": "29.2%",
+  "ground_truth_numeric": 29.2,
+  "model_answer": "29.19%",
+  "model_answer_numeric": 29.19,
+  "is_correct": true,
+  "numeric_error": 0.01,
+  "latency_seconds": 1.745,
+  "prompt_tokens": 520,
+  "completion_tokens": 141,
+  "cost_usd": 0.0001084,
+  "error": null,
+  "raw_response": "Here's the calculation of the gross margin for Starboard Logistics Inc. (STLG) for FY2022:\n\nGross Margin = (Gross Profit / Revenue) * 100\n\nFrom the provided data:\nGross Profit (FY Total) = $960.5 million\nRevenue (FY Total) = $3,290.6 million\n\nGross Margin = ($960.5 / $3,290.6) * 100\nGross Margin = 0.2919 * 100\nGross Margin = 29.19%\n\nANSWER: 29.19%\n"
+}

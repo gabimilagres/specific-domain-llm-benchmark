@@ -1,0 +1,19 @@
+{
+  "question_id": "revenue_growth_131",
+  "category": "revenue_growth",
+  "difficulty": "medium",
+  "company": "Starboard Logistics Inc.",
+  "question": "What was the year-over-year revenue growth from FY2022 to FY2023?",
+  "ground_truth": "7.9%",
+  "ground_truth_numeric": 7.9,
+  "model_answer": "$261.3 million",
+  "model_answer_numeric": 261.3,
+  "is_correct": false,
+  "numeric_error": 253.4,
+  "latency_seconds": 2.886,
+  "prompt_tokens": 760,
+  "completion_tokens": 239,
+  "cost_usd": 5.9940000000000005e-05,
+  "error": null,
+  "raw_response": "To calculate the year-over-year revenue growth from FY2022 to FY2023, we need to find the difference in revenue between the two years and then divide it by the revenue of FY2022.\n\nStep 1: Find the revenue of FY2022 and FY2023.\nFY2022 Revenue: $3,290.6 million\nFY2023 Revenue: $3,551.9 million\n\nStep 2: Find the difference in revenue between FY2023 and FY2022.\nDifference in Revenue = FY2023 Revenue - FY2022 Revenue\n= $3,551.9 million - $3,290.6 million\n= $261.3 million\n\nStep 3: Calculate the year-o"
+}

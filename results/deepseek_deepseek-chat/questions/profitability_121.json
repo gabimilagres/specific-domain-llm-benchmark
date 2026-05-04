@@ -1,0 +1,19 @@
+{
+  "question_id": "profitability_121",
+  "category": "profitability",
+  "difficulty": "easy",
+  "company": "Redwood Retail Partners",
+  "question": "What was the gross margin for FY2023?",
+  "ground_truth": "48.4%",
+  "ground_truth_numeric": 48.4,
+  "model_answer": "48.35%",
+  "model_answer_numeric": 48.35,
+  "is_correct": true,
+  "numeric_error": 0.05,
+  "latency_seconds": 5.372,
+  "prompt_tokens": 435,
+  "completion_tokens": 197,
+  "cost_usd": 0.00011606,
+  "error": null,
+  "raw_response": "To calculate the gross margin for FY2023, we'll follow these steps:\n\n1. **Identify Gross Profit and Revenue for FY2023**:\n   - Gross Profit (FY Total) = $790.6 million  \n   - Revenue (FY Total) = $1,635.0 million  \n\n2. **Gross Margin Formula**:\n   \\[\n   \\text{Gross Margin} = \\left( \\frac{\\text{Gross Profit}}{\\text{Revenue}} \\right) \\times 100\n   \\]\n\n3. **Plug in the Numbers**:\n   \\[\n   \\text{Gross Margin} = \\left( \\frac{790.6}{1,635.0} \\right) \\times 100\n   \\]\n\n4. **Calculate**:\n   \\[\n   \\text{G"
+}

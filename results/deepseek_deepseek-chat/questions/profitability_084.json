@@ -1,0 +1,19 @@
+{
+  "question_id": "profitability_084",
+  "category": "profitability",
+  "difficulty": "easy",
+  "company": "Bluewater Maritime Holdings",
+  "question": "What was the gross margin for FY2022?",
+  "ground_truth": "34.2%",
+  "ground_truth_numeric": 34.2,
+  "model_answer": "34.17%",
+  "model_answer_numeric": 34.17,
+  "is_correct": true,
+  "numeric_error": 0.03,
+  "latency_seconds": 9.291,
+  "prompt_tokens": 437,
+  "completion_tokens": 160,
+  "cost_usd": 0.00010598000000000001,
+  "error": null,
+  "raw_response": "To calculate the gross margin for FY2022, we need to use the following formula:\n\n\\[ \\text{Gross Margin} = \\frac{\\text{Gross Profit}}{\\text{Revenue}} \\]\n\nFrom the financial data provided:\n\n- **Gross Profit for FY2022**: $913.7 million  \n- **Revenue for FY2022**: $2,674.5 million  \n\nNow, plug these values into the formula:\n\n\\[ \\text{Gross Margin} = \\frac{913.7}{2,674.5} \\]\n\n\\[ \\text{Gross Margin} = 0.3417 \\]\n\nTo express this as a percentage, multiply by 100:\n\n\\[ \\text{Gross Margin} = 34.17\\% \\]\n\nA"
+}

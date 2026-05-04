@@ -1,0 +1,19 @@
+{
+  "question_id": "revenue_growth_145",
+  "category": "revenue_growth",
+  "difficulty": "easy",
+  "company": "Silverline Financial Group",
+  "question": "What was the revenue growth rate from Q1 to Q2 in FY2023?",
+  "ground_truth": "-0.0%",
+  "ground_truth_numeric": -0.0,
+  "model_answer": "-0.0352%assistant",
+  "model_answer_numeric": -0.0352,
+  "is_correct": true,
+  "numeric_error": 0.0352,
+  "latency_seconds": 28.877,
+  "prompt_tokens": 481,
+  "completion_tokens": 512,
+  "cost_usd": 0.00017517,
+  "error": null,
+  "raw_response": "## Thinking\n\nAlright, let's figure out the revenue growth rate from Q1 to Q2 in FY2023. First, I need to find the revenue numbers for both quarters. Looking at the data, Q1 revenue is $283.5 million and Q2 revenue is $283.4 million. Hmm, they're almost identical, but not quite.\n\nNow, to calculate the growth rate, I need to use the formula: ((Q2 Revenue - Q1 Revenue) / Q1 Revenue) * 100. So, let's plug in the numbers: ((283.4 - 283.5) / 283.5) * 100.\n\nOkay, let's do the subtraction first. 283.4 m"
+}

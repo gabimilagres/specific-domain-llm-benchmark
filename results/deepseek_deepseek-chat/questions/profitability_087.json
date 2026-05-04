@@ -1,0 +1,19 @@
+{
+  "question_id": "profitability_087",
+  "category": "profitability",
+  "difficulty": "easy",
+  "company": "Silverline Financial Group",
+  "question": "What was the gross margin for FY2023?",
+  "ground_truth": "72.0%",
+  "ground_truth_numeric": 72.0,
+  "model_answer": "71.99%",
+  "model_answer_numeric": 71.99,
+  "is_correct": true,
+  "numeric_error": 0.01,
+  "latency_seconds": 11.847,
+  "prompt_tokens": 435,
+  "completion_tokens": 161,
+  "cost_usd": 0.00010598000000000001,
+  "error": null,
+  "raw_response": "To calculate the **gross margin** for FY2023, we use the formula:\n\n\\[\n\\text{Gross Margin} = \\frac{\\text{Gross Profit}}{\\text{Revenue}} \\times 100\n\\]\n\nFrom the financial data:\n- **Gross Profit** for FY2023 = $832.0 million  \n- **Revenue** for FY2023 = $1,155.7 million  \n\nNow, plug these values into the formula:\n\n\\[\n\\text{Gross Margin} = \\frac{832.0}{1,155.7} \\times 100\n\\]\n\n\\[\n\\text{Gross Margin} = 0.7199 \\times 100\n\\]\n\n\\[\n\\text{Gross Margin} = 71.99\\%\n\\]\n\nANSWER: 71.99%"
+}

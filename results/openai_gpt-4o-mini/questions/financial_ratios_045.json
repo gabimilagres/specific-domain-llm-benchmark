@@ -1,0 +1,19 @@
+{
+  "question_id": "financial_ratios_045",
+  "category": "financial_ratios",
+  "difficulty": "easy",
+  "company": "Horizon Real Estate Trust",
+  "question": "What is the debt-to-equity ratio for FY2023?",
+  "ground_truth": "0.53",
+  "ground_truth_numeric": 0.53,
+  "model_answer": "0.526",
+  "model_answer_numeric": 0.526,
+  "is_correct": true,
+  "numeric_error": 0.004,
+  "latency_seconds": 2.448,
+  "prompt_tokens": 414,
+  "completion_tokens": 178,
+  "cost_usd": 0.00016889999999999999,
+  "error": null,
+  "raw_response": "To calculate the debt-to-equity ratio, we need to use the following formula:\n\n\\[\n\\text{Debt-to-Equity Ratio} = \\frac{\\text{Total Liabilities}}{\\text{Total Equity}}\n\\]\n\nFrom the provided financial data, we have:\n\n- Total Liabilities = $308.9 million\n- Total Equity = $585.8 million\n\nNow, we can substitute these values into the formula:\n\n\\[\n\\text{Debt-to-Equity Ratio} = \\frac{308.9}{585.8}\n\\]\n\nCalculating this gives:\n\n\\[\n\\text{Debt-to-Equity Ratio} \\approx 0.526\n\\]\n\nThus, the debt-to-equity ratio f"
+}

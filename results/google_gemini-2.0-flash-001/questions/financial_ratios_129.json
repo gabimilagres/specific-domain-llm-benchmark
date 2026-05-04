@@ -1,0 +1,19 @@
+{
+  "question_id": "financial_ratios_129",
+  "category": "financial_ratios",
+  "difficulty": "easy",
+  "company": "Meridian Technologies Inc.",
+  "question": "What is the current ratio for FY2023?",
+  "ground_truth": "1.97",
+  "ground_truth_numeric": 1.97,
+  "model_answer": "1.97",
+  "model_answer_numeric": 1.97,
+  "is_correct": true,
+  "numeric_error": 0.0,
+  "latency_seconds": 3.506,
+  "prompt_tokens": 449,
+  "completion_tokens": 83,
+  "cost_usd": 7.81e-05,
+  "error": null,
+  "raw_response": "The current ratio is calculated by dividing total current assets by total current liabilities.\n\nTotal Current Assets = $494.9 million\nTotal Current Liabilities = $251.5 million\n\nCurrent Ratio = $494.9 / $251.5 = 1.96779324055666\n\nANSWER: 1.97\n"
+}

@@ -1,0 +1,19 @@
+{
+  "question_id": "profitability_091",
+  "category": "profitability",
+  "difficulty": "easy",
+  "company": "Horizon Real Estate Trust",
+  "question": "What was the gross margin for FY2023?",
+  "ground_truth": "61.8%",
+  "ground_truth_numeric": 61.8,
+  "model_answer": "61.8%",
+  "model_answer_numeric": 61.8,
+  "is_correct": true,
+  "numeric_error": 0.0,
+  "latency_seconds": 9.464,
+  "prompt_tokens": 433,
+  "completion_tokens": 157,
+  "cost_usd": 0.00010458,
+  "error": null,
+  "raw_response": "To calculate the gross margin for FY2023, we need to use the following formula:\n\n\\[\n\\text{Gross Margin} = \\frac{\\text{Gross Profit}}{\\text{Revenue}} \\times 100\n\\]\n\nFrom the financial data provided:\n- **Gross Profit for FY2023** = $458.7 million\n- **Revenue for FY2023** = $742.2 million\n\nNow, plug these values into the formula:\n\n\\[\n\\text{Gross Margin} = \\frac{458.7}{742.2} \\times 100\n\\]\n\n\\[\n\\text{Gross Margin} = 0.618 \\times 100\n\\]\n\n\\[\n\\text{Gross Margin} = 61.8\\%\n\\]\n\nANSWER: 61.8%"
+}

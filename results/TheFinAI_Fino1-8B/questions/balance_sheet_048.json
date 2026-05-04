@@ -1,0 +1,19 @@
+{
+  "question_id": "balance_sheet_048",
+  "category": "balance_sheet",
+  "difficulty": "easy",
+  "company": "Cascade Pharmaceuticals",
+  "question": "What is the working capital for FY2023?",
+  "ground_truth": "$282.9 million",
+  "ground_truth_numeric": 282.9,
+  "model_answer": "$282.9 million.assistant",
+  "model_answer_numeric": 282.9,
+  "is_correct": true,
+  "numeric_error": 0.0,
+  "latency_seconds": 28.781,
+  "prompt_tokens": 445,
+  "completion_tokens": 512,
+  "cost_usd": 0.00017458,
+  "error": null,
+  "raw_response": "## Thinking\n\nAlright, let's figure out the working capital for Cascade Pharmaceuticals for the year FY2023. First, I need to understand what working capital really is. It's basically the difference between a company's current assets and current liabilities. So, I'll need to find those figures first.\n\nOkay, let's see what the current assets are. The data shows Cash & Equivalents at $141.2 million, Accounts Receivable at $202.2 million, Inventory at $91.9 million, and Other Current Assets at $33.7"
+}

@@ -1,0 +1,19 @@
+{
+  "question_id": "multi_step_122",
+  "category": "multi_step",
+  "difficulty": "hard",
+  "company": "Summit Mining Corporation",
+  "question": "If Q4 revenue continues to grow at the same year-over-year rate observed between FY2022 and FY2023, what would the projected Q4 FY2024 revenue be?",
+  "ground_truth": "$636.9 million",
+  "ground_truth_numeric": 636.9,
+  "model_answer": "$636.9 million",
+  "model_answer_numeric": 636.9,
+  "is_correct": true,
+  "numeric_error": 0.0,
+  "latency_seconds": 3.681,
+  "prompt_tokens": 835,
+  "completion_tokens": 257,
+  "cost_usd": 0.001696,
+  "error": null,
+  "raw_response": "Let's solve this step by step:\n\n1. Identify Q4 revenue for FY2022 and FY2023:\n   - FY2022 Q4 Revenue: $483.3 million\n   - FY2023 Q4 Revenue: $554.8 million\n\n2. Calculate the year-over-year growth rate for Q4:\n   - Absolute increase: $554.8 million - $483.3 million = $71.5 million\n   - Percentage growth: ($71.5 million / $483.3 million) × 100 = 14.8%\n\n3. Project Q4 FY2024 revenue by applying the 14.8% growth rate:\n   - FY2023 Q4 Revenue: $554.8 million\n   - Growth amount: $554.8 million × 0.148 ="
+}

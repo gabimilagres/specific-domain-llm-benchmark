@@ -1,0 +1,19 @@
+{
+  "question_id": "profitability_124",
+  "category": "profitability",
+  "difficulty": "easy",
+  "company": "Summit Mining Corporation",
+  "question": "What was the gross margin for FY2023?",
+  "ground_truth": "38.9%",
+  "ground_truth_numeric": 38.9,
+  "model_answer": "38.94%",
+  "model_answer_numeric": 38.94,
+  "is_correct": true,
+  "numeric_error": 0.04,
+  "latency_seconds": 3.263,
+  "prompt_tokens": 481,
+  "completion_tokens": 185,
+  "cost_usd": 0.0011248,
+  "error": null,
+  "raw_response": "Let's solve this step by step:\n\n1. Gross Margin Formula:\n   Gross Margin = (Gross Profit ÷ Revenue) × 100%\n\n2. Identify the values from the income statement:\n   - Total Revenue for FY2023: $2,309.8 million\n   - Total Gross Profit for FY2023: $899.5 million\n\n3. Calculate Gross Margin:\n   Gross Margin = ($899.5 million ÷ $2,309.8 million) × 100%\n               = 0.3894 × 100%\n               = 38.94%\n\n4. Rounding to two decimal places:\n   Gross Margin = 38.94%\n\nANSWER: 38.94%"
+}

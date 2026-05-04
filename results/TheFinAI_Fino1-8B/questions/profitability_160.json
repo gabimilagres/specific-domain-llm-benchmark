@@ -1,0 +1,19 @@
+{
+  "question_id": "profitability_160",
+  "category": "profitability",
+  "difficulty": "easy",
+  "company": "Hartwell Consumer Brands",
+  "question": "What was the gross margin for FY2021?",
+  "ground_truth": "52.0%",
+  "ground_truth_numeric": 52.0,
+  "model_answer": "52.09%assistant",
+  "model_answer_numeric": 52.09,
+  "is_correct": true,
+  "numeric_error": 0.09,
+  "latency_seconds": 29.445,
+  "prompt_tokens": 479,
+  "completion_tokens": 512,
+  "cost_usd": 0.00017861,
+  "error": null,
+  "raw_response": "## Thinking\n\nAlright, let's figure out the gross margin for Hartwell Consumer Brands in FY2021. First, I need to understand what gross margin actually is. It's basically the percentage of revenue that remains after accounting for the cost of goods sold. So, to calculate it, I'll take the gross profit and divide it by the revenue, then multiply by 100 to get a percentage.\n\nNow, let's find the numbers I need. The gross profit for the entire year is $1,087.7 million, and the total revenue is $2,091"
+}

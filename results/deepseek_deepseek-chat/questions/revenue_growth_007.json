@@ -1,0 +1,19 @@
+{
+  "question_id": "revenue_growth_007",
+  "category": "revenue_growth",
+  "difficulty": "medium",
+  "company": "Pinnacle Healthcare Systems",
+  "question": "What was the year-over-year revenue growth from FY2021 to FY2022?",
+  "ground_truth": "10.1%",
+  "ground_truth_numeric": 10.1,
+  "model_answer": "10.08%",
+  "model_answer_numeric": 10.08,
+  "is_correct": true,
+  "numeric_error": 0.02,
+  "latency_seconds": 19.629,
+  "prompt_tokens": 742,
+  "completion_tokens": 289,
+  "cost_usd": 0.00018480000000000002,
+  "error": null,
+  "raw_response": "To calculate the year-over-year revenue growth from FY2021 to FY2022, follow these steps:\n\n1. **Identify the total revenue for FY2021 and FY2022:**\n   - FY2021 Total Revenue: $1,813.0 million  \n   - FY2022 Total Revenue: $1,995.7 million  \n\n2. **Calculate the difference in revenue between FY2022 and FY2021:**\n   \\[\n   \\text{Revenue Difference} = \\text{FY2022 Revenue} - \\text{FY2021 Revenue}\n   \\]\n   \\[\n   \\text{Revenue Difference} = \\$1,995.7 \\text{ million} - \\$1,813.0 \\text{ million} = \\$182.7"
+}

@@ -1,0 +1,19 @@
+{
+  "question_id": "financial_ratios_092",
+  "category": "financial_ratios",
+  "difficulty": "easy",
+  "company": "Nexus Communications Corp.",
+  "question": "What is the debt-to-equity ratio for FY2023?",
+  "ground_truth": "0.79",
+  "ground_truth_numeric": 0.79,
+  "model_answer": "0.44",
+  "model_answer_numeric": 0.44,
+  "is_correct": false,
+  "numeric_error": 0.35,
+  "latency_seconds": 3.759,
+  "prompt_tokens": 475,
+  "completion_tokens": 210,
+  "cost_usd": 0.0012200000000000002,
+  "error": null,
+  "raw_response": "Let's solve this step by step:\n\n1. Calculate Total Debt:\n   - Short-Term Debt: $127.3 million\n   - Long-Term Debt: $921.9 million\n   - Total Debt = $127.3 + $921.9 = $1,049.2 million\n\n2. Identify Total Equity:\n   - Total Equity: $2,382.0 million\n\n3. Calculate Debt-to-Equity Ratio:\n   - Debt-to-Equity Ratio = Total Debt ÷ Total Equity\n   - $1,049.2 million ÷ $2,382.0 million = 0.44\n\n4. Verify the calculation:\n   - The ratio is less than 1, indicating the company has more equity than debt\n   - Thi"
+}

@@ -1,0 +1,19 @@
+{
+  "question_id": "revenue_growth_013",
+  "category": "revenue_growth",
+  "difficulty": "easy",
+  "company": "Hartwell Consumer Brands",
+  "question": "What was the revenue growth rate from Q1 to Q2 in FY2023?",
+  "ground_truth": "-1.2%",
+  "ground_truth_numeric": -1.2,
+  "model_answer": "-1.18%",
+  "model_answer_numeric": -1.18,
+  "is_correct": true,
+  "numeric_error": 0.02,
+  "latency_seconds": 6.898,
+  "prompt_tokens": 534,
+  "completion_tokens": 133,
+  "cost_usd": 0.00010660000000000002,
+  "error": null,
+  "raw_response": "Here's the calculation of the revenue growth rate from Q1 to Q2 in FY2023:\n\n1.  Identify the revenue for Q1: $551.1 million\n2.  Identify the revenue for Q2: $544.6 million\n3.  Calculate the change in revenue: $544.6 - $551.1 = -$6.5 million\n4.  Calculate the revenue growth rate: (-$6.5 / $551.1) * 100 = -1.18%\n\nANSWER: -1.18%\n"
+}

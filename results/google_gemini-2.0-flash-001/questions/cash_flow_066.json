@@ -1,0 +1,19 @@
+{
+  "question_id": "cash_flow_066",
+  "category": "cash_flow",
+  "difficulty": "medium",
+  "company": "Silverline Financial Group",
+  "question": "What is the free cash flow for FY2023?",
+  "ground_truth": "$248.6 million",
+  "ground_truth_numeric": 248.6,
+  "model_answer": "Here's the calculation of free cash flow (FCF) for Silverline Financial Group (SLFG",
+  "model_answer_numeric": null,
+  "is_correct": false,
+  "numeric_error": null,
+  "latency_seconds": 2.693,
+  "prompt_tokens": 354,
+  "completion_tokens": 21,
+  "cost_usd": 4.38e-05,
+  "error": null,
+  "raw_response": "Here's the calculation of free cash flow (FCF) for Silverline Financial Group (SLFG"
+}

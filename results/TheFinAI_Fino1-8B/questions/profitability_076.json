@@ -1,0 +1,19 @@
+{
+  "question_id": "profitability_076",
+  "category": "profitability",
+  "difficulty": "easy",
+  "company": "Meridian Technologies Inc.",
+  "question": "What was the gross margin for FY2022?",
+  "ground_truth": "68.3%",
+  "ground_truth_numeric": 68.3,
+  "model_answer": "68.25%assistant",
+  "model_answer_numeric": 68.25,
+  "is_correct": true,
+  "numeric_error": 0.05,
+  "latency_seconds": 28.983,
+  "prompt_tokens": 474,
+  "completion_tokens": 512,
+  "cost_usd": 0.00017581,
+  "error": null,
+  "raw_response": "## Thinking\n\nAlright, let's figure out the gross margin for Meridian Technologies Inc. for the year FY2022. First, I need to understand what gross margin actually is. It's basically the percentage of revenue that remains after accounting for the cost of goods sold, right? So, to get this, I'll need the revenue and the cost of revenue numbers from the income statement.\n\nLooking at the data, the total revenue for the year is $1,431.2 million. Got it. Now, the cost of revenue, which is also known a"
+}

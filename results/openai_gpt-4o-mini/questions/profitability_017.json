@@ -1,0 +1,19 @@
+{
+  "question_id": "profitability_017",
+  "category": "profitability",
+  "difficulty": "medium",
+  "company": "Horizon Real Estate Trust",
+  "question": "What was the operating margin for FY2023?",
+  "ground_truth": "32.0%",
+  "ground_truth_numeric": 32.0,
+  "model_answer": "31.95%",
+  "model_answer_numeric": 31.95,
+  "is_correct": true,
+  "numeric_error": 0.05,
+  "latency_seconds": 2.824,
+  "prompt_tokens": 441,
+  "completion_tokens": 204,
+  "cost_usd": 0.00018855,
+  "error": null,
+  "raw_response": "To calculate the operating margin for Horizon Real Estate Trust (HRET) for FY2023, we will use the following formula:\n\n\\[\n\\text{Operating Margin} = \\frac{\\text{Operating Income}}{\\text{Revenue}}\n\\]\n\nFrom the income statement provided, we have:\n\n- **Operating Income** for FY2023: $237.4 million\n- **Revenue** for FY2023: $742.2 million\n\nNow, we can plug these values into the formula:\n\n\\[\n\\text{Operating Margin} = \\frac{237.4}{742.2}\n\\]\n\nCalculating the above:\n\n\\[\n\\text{Operating Margin} = 0.3195\n\\"
+}

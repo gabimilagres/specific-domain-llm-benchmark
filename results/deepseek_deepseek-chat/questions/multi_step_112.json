@@ -1,0 +1,19 @@
+{
+  "question_id": "multi_step_112",
+  "category": "multi_step",
+  "difficulty": "hard",
+  "company": "Cascade Pharmaceuticals",
+  "question": "If Q4 revenue continues to grow at the same year-over-year rate observed between FY2022 and FY2023, what would the projected Q4 FY2024 revenue be?",
+  "ground_truth": "$387.0 million",
+  "ground_truth_numeric": 387.0,
+  "model_answer": "$387.0 million",
+  "model_answer_numeric": 387.0,
+  "is_correct": true,
+  "numeric_error": 0.0,
+  "latency_seconds": 10.182,
+  "prompt_tokens": 753,
+  "completion_tokens": 356,
+  "cost_usd": 0.00020510000000000003,
+  "error": null,
+  "raw_response": "To determine the projected Q4 FY2024 revenue for Cascade Pharmaceuticals (CSPH), we will follow these steps:\n\n### Step 1: Calculate the Year-over-Year (YoY) Growth Rate for Q4 Revenue from FY2022 to FY2023\n- **Q4 FY2022 Revenue**: $240.7 million  \n- **Q4 FY2023 Revenue**: $305.2 million  \n\nThe YoY growth rate is calculated as:\n\\[\n\\text{Growth Rate} = \\left( \\frac{\\text{Q4 FY2023 Revenue} - \\text{Q4 FY2022 Revenue}}{\\text{Q4 FY2022 Revenue}} \\right) \\times 100\n\\]\n\\[\n\\text{Growth Rate} = \\left( \\f"
+}

@@ -1,0 +1,19 @@
+{
+  "question_id": "cash_flow_057",
+  "category": "cash_flow",
+  "difficulty": "medium",
+  "company": "Nexus Communications Corp.",
+  "question": "What is the free cash flow for FY2023?",
+  "ground_truth": "$849.3 million",
+  "ground_truth_numeric": 849.3,
+  "model_answer": "$849.3 million",
+  "model_answer_numeric": 849.3,
+  "is_correct": true,
+  "numeric_error": 0.0,
+  "latency_seconds": 3.768,
+  "prompt_tokens": 378,
+  "completion_tokens": 180,
+  "cost_usd": 0.0010224000000000001,
+  "error": null,
+  "raw_response": "Let's calculate the Free Cash Flow (FCF) step by step:\n\n1. Free Cash Flow is typically calculated as:\n   Operating Cash Flow - Capital Expenditures\n\n2. From the Cash Flow Statement:\n   - Operating Cash Flow: $1,154.6 million\n   - Capital Expenditures: ($305.3) million\n\n3. FCF Calculation:\n   $1,154.6 million - $305.3 million = $849.3 million\n\n4. Verification:\n   - Operating Cash Flow ✓\n   - Capital Expenditures subtracted ✓\n   - No other adjustments needed\n\n5. Final Check:\n   The calculation rep"
+}

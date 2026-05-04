@@ -1,0 +1,19 @@
+{
+  "question_id": "financial_ratios_169",
+  "category": "financial_ratios",
+  "difficulty": "easy",
+  "company": "Redwood Retail Partners",
+  "question": "What is the debt-to-equity ratio for FY2023?",
+  "ground_truth": "1.40",
+  "ground_truth_numeric": 1.4,
+  "model_answer": "0.923",
+  "model_answer_numeric": 0.923,
+  "is_correct": false,
+  "numeric_error": 0.477,
+  "latency_seconds": 2.67,
+  "prompt_tokens": 424,
+  "completion_tokens": 169,
+  "cost_usd": 3.5579999999999995e-05,
+  "error": null,
+  "raw_response": "To calculate the debt-to-equity ratio, we need to first calculate the total debt and total equity.\n\n**Total Debt:**\nTotal debt includes both short-term debt and long-term debt.\nShort-term debt: $71.1 million\nLong-term debt: $545.8 million\nTotal debt: $71.1 + $545.8 = $616.9 million\n\n**Total Equity:**\nTotal equity is already given in the balance sheet.\nTotal equity: $665.4 million\n\n**Debt-to-Equity Ratio:**\nThe debt-to-equity ratio is calculated by dividing the total debt by the total equity.\nDeb"
+}

@@ -1,0 +1,19 @@
+{
+  "question_id": "profitability_178",
+  "category": "profitability",
+  "difficulty": "easy",
+  "company": "Greenfield Agricultural Inc.",
+  "question": "What was the gross margin for FY2022?",
+  "ground_truth": "36.5%",
+  "ground_truth_numeric": 36.5,
+  "model_answer": "36.43%assistant",
+  "model_answer_numeric": 36.43,
+  "is_correct": true,
+  "numeric_error": 0.07,
+  "latency_seconds": 28.633,
+  "prompt_tokens": 476,
+  "completion_tokens": 512,
+  "cost_usd": 0.00017369,
+  "error": null,
+  "raw_response": "## Thinking\n\nAlright, let's figure out the gross margin for Greenfield Agricultural Inc. for the year 2022. First, I need to understand what gross margin actually is. It's basically the percentage of revenue that remains after accounting for the cost of goods sold. So, to find it, I'll need the revenue and the cost of goods sold.\n\nLooking at the data, the total revenue for the year is $1,698.3 million. That's a pretty big number! Now, the cost of revenue, which is the same as the cost of goods s"
+}

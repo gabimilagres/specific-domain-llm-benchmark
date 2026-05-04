@@ -1,0 +1,19 @@
+{
+  "question_id": "profitability_149",
+  "category": "profitability",
+  "difficulty": "easy",
+  "company": "Nexus Communications Corp.",
+  "question": "What was the gross margin for FY2022?",
+  "ground_truth": "57.3%",
+  "ground_truth_numeric": 57.3,
+  "model_answer": "57.25%",
+  "model_answer_numeric": 57.25,
+  "is_correct": true,
+  "numeric_error": 0.05,
+  "latency_seconds": 5.428,
+  "prompt_tokens": 448,
+  "completion_tokens": 168,
+  "cost_usd": 0.00010976,
+  "error": null,
+  "raw_response": "To calculate the gross margin for FY2022, we'll follow these steps:\n\n1. **Gross Margin Formula**:  \n   Gross Margin = (Gross Profit / Revenue) × 100  \n\n2. **Extract the FY2022 Totals from the Data**:  \n   - Gross Profit (FY Total) = $2,512.9 million  \n   - Revenue (FY Total) = $4,388.8 million  \n\n3. **Plug the Values into the Formula**:  \n   Gross Margin = ($2,512.9 / $4,388.8) × 100  \n\n4. **Perform the Calculation**:  \n   Gross Margin = (0.5725) × 100 = 57.25%  \n\nThus, the gross margin for FY20"
+}

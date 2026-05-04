@@ -1,0 +1,19 @@
+{
+  "question_id": "profitability_143",
+  "category": "profitability",
+  "difficulty": "easy",
+  "company": "Hartwell Consumer Brands",
+  "question": "What was the gross margin for FY2022?",
+  "ground_truth": "52.0%",
+  "ground_truth_numeric": 52.0,
+  "model_answer": "$1,158.4 million",
+  "model_answer_numeric": 1158.4,
+  "is_correct": false,
+  "numeric_error": 1106.4,
+  "latency_seconds": 4.251,
+  "prompt_tokens": 453,
+  "completion_tokens": 292,
+  "cost_usd": 4.47e-05,
+  "error": null,
+  "raw_response": "To calculate the gross margin for FY2022, we need to follow these steps:\n\n1. Calculate the gross profit for FY2022.\n2. Calculate the revenue for FY2022.\n3. Calculate the gross margin percentage.\n\nStep 1: Calculate the gross profit for FY2022.\n\nGross Profit = $263.4 (Q1) + $277.6 (Q2) + $295.9 (Q3) + $321.5 (Q4)\nGross Profit = $1,158.4 million\n\nStep 2: Calculate the revenue for FY2022.\n\nRevenue = $505.9 (Q1) + $544.3 (Q2) + $561.2 (Q3) + $618.2 (Q4)\nRevenue = $2,229.6 million\n\nStep 3: Calculate t"
+}

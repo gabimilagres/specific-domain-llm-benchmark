@@ -1,0 +1,19 @@
+{
+  "question_id": "balance_sheet_098",
+  "category": "balance_sheet",
+  "difficulty": "easy",
+  "company": "Greenfield Agricultural Inc.",
+  "question": "What is the working capital for FY2023?",
+  "ground_truth": "$213.0 million",
+  "ground_truth_numeric": 213.0,
+  "model_answer": "$213.0 million",
+  "model_answer_numeric": 213.0,
+  "is_correct": true,
+  "numeric_error": 0.0,
+  "latency_seconds": 10.07,
+  "prompt_tokens": 406,
+  "completion_tokens": 141,
+  "cost_usd": 9.632e-05,
+  "error": null,
+  "raw_response": "To calculate the **working capital** for FY2023, we use the formula:\n\n**Working Capital = Total Current Assets - Total Current Liabilities**\n\n### Step 1: Identify Total Current Assets\nFrom the balance sheet:\n- Total Current Assets = $563.4 million\n\n### Step 2: Identify Total Current Liabilities\nFrom the balance sheet:\n- Total Current Liabilities = $350.4 million\n\n### Step 3: Calculate Working Capital\nWorking Capital = Total Current Assets - Total Current Liabilities  \nWorking Capital = $563.4 mi"
+}

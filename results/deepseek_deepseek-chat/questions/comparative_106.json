@@ -1,0 +1,19 @@
+{
+  "question_id": "comparative_106",
+  "category": "comparative",
+  "difficulty": "easy",
+  "company": "Redwood Retail Partners",
+  "question": "Which segment had the highest total revenue in FY2023, and what was the amount?",
+  "ground_truth": "Brick & Mortar Stores: $850.5 million",
+  "ground_truth_numeric": 850.5,
+  "model_answer": "Brick & Mortar Stores, $850.5 million",
+  "model_answer_numeric": 850.5,
+  "is_correct": true,
+  "numeric_error": 0.0,
+  "latency_seconds": 11.006,
+  "prompt_tokens": 287,
+  "completion_tokens": 373,
+  "cost_usd": 0.00014462,
+  "error": null,
+  "raw_response": "Let's analyze the data step by step to determine which segment had the highest total revenue in FY2023 and the corresponding amount.\n\n### Step 1: Review the Revenue by Segment\nThe table provides the quarterly and annual revenue for each segment of Redwood Retail Partners (RWRP) in FY2023. The segments are:\n1. Brick & Mortar Stores\n2. E-Commerce\n3. Private Label\n\n### Step 2: Extract the FY Total for Each Segment\nThe FY Total column already sums the quarterly revenues for each segment:\n- Brick & M"
+}

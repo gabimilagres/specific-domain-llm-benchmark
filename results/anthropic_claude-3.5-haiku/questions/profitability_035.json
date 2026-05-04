@@ -1,0 +1,19 @@
+{
+  "question_id": "profitability_035",
+  "category": "profitability",
+  "difficulty": "easy",
+  "company": "Nexus Communications Corp.",
+  "question": "What was the gross margin for FY2023?",
+  "ground_truth": "57.8%",
+  "ground_truth_numeric": 57.8,
+  "model_answer": "57.84%",
+  "model_answer_numeric": 57.84,
+  "is_correct": true,
+  "numeric_error": 0.04,
+  "latency_seconds": 3.381,
+  "prompt_tokens": 498,
+  "completion_tokens": 184,
+  "cost_usd": 0.0011344,
+  "error": null,
+  "raw_response": "Let's solve this step by step:\n\n1. Gross Margin is calculated by dividing Gross Profit by Total Revenue\n\n2. From the income statement:\n   - Total Revenue for FY2023: $4,492.5 million\n   - Gross Profit for FY2023: $2,598.4 million\n\n3. Gross Margin calculation:\n   Gross Margin = (Gross Profit ÷ Total Revenue) × 100%\n   = ($2,598.4 million ÷ $4,492.5 million) × 100%\n   = 0.5784 × 100%\n   = 57.84%\n\n4. Rounding to two decimal places: 57.84%\n\nANSWER: 57.84%"
+}

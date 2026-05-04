@@ -1,0 +1,19 @@
+{
+  "question_id": "profitability_137",
+  "category": "profitability",
+  "difficulty": "easy",
+  "company": "Atlas Industrial Holdings",
+  "question": "What was the gross margin for FY2022?",
+  "ground_truth": "38.1%",
+  "ground_truth_numeric": 38.1,
+  "model_answer": "38.19%assistant",
+  "model_answer_numeric": 38.19,
+  "is_correct": true,
+  "numeric_error": 0.09,
+  "latency_seconds": 28.812,
+  "prompt_tokens": 479,
+  "completion_tokens": 512,
+  "cost_usd": 0.00017477,
+  "error": null,
+  "raw_response": "## Thinking\n\nAlright, let's figure out the gross margin for FY2022. First, I need to understand what gross margin actually is. It's basically the percentage of revenue that remains after accounting for the cost of goods sold, right? So, to get it, I'll have to divide the gross profit by the total revenue and then multiply by 100 to convert it into a percentage.\n\nNow, let's see what numbers I have. The gross profit for the entire year is $1,121.6 million, and the total revenue is $2,946.5 million"
+}

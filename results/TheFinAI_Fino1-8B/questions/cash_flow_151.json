@@ -1,0 +1,19 @@
+{
+  "question_id": "cash_flow_151",
+  "category": "cash_flow",
+  "difficulty": "medium",
+  "company": "Hartwell Consumer Brands",
+  "question": "What is the free cash flow for FY2023?",
+  "ground_truth": "$366.2 million",
+  "ground_truth_numeric": 366.2,
+  "model_answer": "$205.0 million.assistant",
+  "model_answer_numeric": 205.0,
+  "is_correct": false,
+  "numeric_error": 161.2,
+  "latency_seconds": 28.361,
+  "prompt_tokens": 369,
+  "completion_tokens": 512,
+  "cost_usd": 0.00017204,
+  "error": null,
+  "raw_response": "## Thinking\n\nAlright, let's figure out the free cash flow for Hartwell Consumer Brands in FY2023. First, I need to understand what free cash flow really means. It's essentially the cash left after the company pays for its operational and investment activities. So, I'll start by looking at the cash flow from operating activities, which is $523.5 million. That's a pretty solid starting point.\n\nNow, let's see what's going out. The company spent $157.3 million on capital expenditures. That's a signi"
+}

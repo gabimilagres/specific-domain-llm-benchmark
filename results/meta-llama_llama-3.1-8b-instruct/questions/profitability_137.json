@@ -1,0 +1,19 @@
+{
+  "question_id": "profitability_137",
+  "category": "profitability",
+  "difficulty": "easy",
+  "company": "Atlas Industrial Holdings",
+  "question": "What was the gross margin for FY2022?",
+  "ground_truth": "38.1%",
+  "ground_truth_numeric": 38.1,
+  "model_answer": "38.1%",
+  "model_answer_numeric": 38.1,
+  "is_correct": true,
+  "numeric_error": 0.0,
+  "latency_seconds": 4.515,
+  "prompt_tokens": 453,
+  "completion_tokens": 289,
+  "cost_usd": 4.452e-05,
+  "error": null,
+  "raw_response": "To calculate the gross margin for FY2022, we need to follow these steps:\n\n1. Calculate the gross profit for FY2022.\n2. Calculate the cost of revenue for FY2022.\n3. Calculate the gross margin percentage.\n\nStep 1: Calculate the gross profit for FY2022.\n\nGross Profit = $256.0 (Q1) + $271.3 (Q2) + $308.9 (Q3) + $285.4 (Q4)\nGross Profit = $1,121.6 million\n\nStep 2: Calculate the cost of revenue for FY2022.\n\nCost of Revenue = $442.4 (Q1) + $436.1 (Q2) + $475.5 (Q3) + $470.8 (Q4)\nCost of Revenue = $1,82"
+}

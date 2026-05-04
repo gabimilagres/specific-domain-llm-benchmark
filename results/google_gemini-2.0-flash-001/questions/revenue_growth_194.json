@@ -1,0 +1,19 @@
+{
+  "question_id": "revenue_growth_194",
+  "category": "revenue_growth",
+  "difficulty": "medium",
+  "company": "Bluewater Maritime Holdings",
+  "question": "What was the year-over-year revenue growth from FY2022 to FY2023?",
+  "ground_truth": "5.3%",
+  "ground_truth_numeric": 5.3,
+  "model_answer": "5.33%",
+  "model_answer_numeric": 5.33,
+  "is_correct": true,
+  "numeric_error": 0.03,
+  "latency_seconds": 2.078,
+  "prompt_tokens": 904,
+  "completion_tokens": 224,
+  "cost_usd": 0.00018,
+  "error": null,
+  "raw_response": "Here's the breakdown of the revenue growth calculation:\n\n1.  **Identify FY2022 Revenue:** From the provided data, Bluewater Maritime Holdings' (BWMH) revenue for FY2022 was $2,674.5 million.\n\n2.  **Identify FY2023 Revenue:** From the provided data, BWMH's revenue for FY2023 was $2,817.0 million.\n\n3.  **Calculate the Revenue Increase:** Subtract FY2022 revenue from FY2023 revenue: $2,817.0 million - $2,674.5 million = $142.5 million.\n\n4.  **Calculate the Percentage Growth:** Divide the revenue in"
+}

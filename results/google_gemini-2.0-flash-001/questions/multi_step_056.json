@@ -1,0 +1,19 @@
+{
+  "question_id": "multi_step_056",
+  "category": "multi_step",
+  "difficulty": "hard",
+  "company": "Ironclad Defense Systems",
+  "question": "If Q4 revenue continues to grow at the same year-over-year rate observed between FY2022 and FY2023, what would the projected Q4 FY2024 revenue be?",
+  "ground_truth": "$776.5 million",
+  "ground_truth_numeric": 776.5,
+  "model_answer": "$776.5 million",
+  "model_answer_numeric": 776.5,
+  "is_correct": true,
+  "numeric_error": 0.0,
+  "latency_seconds": 2.658,
+  "prompt_tokens": 931,
+  "completion_tokens": 262,
+  "cost_usd": 0.00019790000000000004,
+  "error": null,
+  "raw_response": "Here's the breakdown to project Q4 FY2024 revenue:\n\n1. **Calculate the year-over-year growth rate in Q4 revenue:**\n   * Q4 FY2022 Revenue: $643.7 million\n   * Q4 FY2023 Revenue: $707.0 million\n   * Growth: ($707.0 - $643.7) / $643.7 = 0.09833773497\n   * Growth Rate: 9.83%\n\n2. **Apply the growth rate to Q4 FY2023 revenue to project Q4 FY2024 revenue:**\n   * Q4 FY2023 Revenue: $707.0 million\n   * Projected Q4 FY2024 Revenue: $707.0 * (1 + 0.09833773497) = $776.544123 million\n\n3. **Round the result"
+}

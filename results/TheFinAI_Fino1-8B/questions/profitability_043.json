@@ -1,0 +1,19 @@
+{
+  "question_id": "profitability_043",
+  "category": "profitability",
+  "difficulty": "easy",
+  "company": "Pinnacle Healthcare Systems",
+  "question": "What was the gross margin for FY2021?",
+  "ground_truth": "44.8%",
+  "ground_truth_numeric": 44.8,
+  "model_answer": "44.85%assistant",
+  "model_answer_numeric": 44.85,
+  "is_correct": true,
+  "numeric_error": 0.05,
+  "latency_seconds": 28.655,
+  "prompt_tokens": 473,
+  "completion_tokens": 512,
+  "cost_usd": 0.00017382,
+  "error": null,
+  "raw_response": "## Thinking\n\nAlright, let's figure out the gross margin for Pinnacle Healthcare Systems in FY2021. First, I need to understand what gross margin actually is. It's basically the percentage of revenue that remains after accounting for the cost of goods sold. So, to find it, I'll take the gross profit and divide it by the total revenue. Then, I'll multiply the result by 100 to get a percentage.\n\nOkay, let's see what numbers I have. The gross profit for the entire year is $813.1 million. And the tot"
+}

@@ -1,0 +1,19 @@
+{
+  "question_id": "cash_flow_062",
+  "category": "cash_flow",
+  "difficulty": "medium",
+  "company": "Pinnacle Healthcare Systems",
+  "question": "What is the free cash flow for FY2023?",
+  "ground_truth": "$367.8 million",
+  "ground_truth_numeric": 367.8,
+  "model_answer": "$285 millionassistant",
+  "model_answer_numeric": 285.0,
+  "is_correct": false,
+  "numeric_error": 82.8,
+  "latency_seconds": 28.881,
+  "prompt_tokens": 367,
+  "completion_tokens": 512,
+  "cost_usd": 0.00017519,
+  "error": null,
+  "raw_response": "## Thinking\n\nAlright, let's figure out the free cash flow for Pinnacle Healthcare Systems in FY2023. First, I need to understand what free cash flow really means. It's essentially the cash available after considering both operational and investment activities. So, I'll start by looking at the operating cash flow, which is $468.7 million. That's the cash generated from the company's core business operations.\n\nNext, I need to consider the investing activities. Here, they've spent $100.9 million on"
+}

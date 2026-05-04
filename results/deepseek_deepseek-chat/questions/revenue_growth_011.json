@@ -1,0 +1,19 @@
+{
+  "question_id": "revenue_growth_011",
+  "category": "revenue_growth",
+  "difficulty": "easy",
+  "company": "Bluewater Maritime Holdings",
+  "question": "What was the revenue growth rate from Q1 to Q2 in FY2021?",
+  "ground_truth": "4.1%",
+  "ground_truth_numeric": 4.1,
+  "model_answer": "4.1%",
+  "model_answer_numeric": 4.1,
+  "is_correct": true,
+  "numeric_error": 0.0,
+  "latency_seconds": 6.801,
+  "prompt_tokens": 444,
+  "completion_tokens": 233,
+  "cost_usd": 0.0001274,
+  "error": null,
+  "raw_response": "To calculate the revenue growth rate from Q1 to Q2 in FY2021, follow these steps:\n\n1. Identify the revenue for Q1 and Q2:\n   - Q1 Revenue = $629.8 million  \n   - Q2 Revenue = $655.6 million  \n\n2. Calculate the absolute change in revenue from Q1 to Q2:  \n   \\[\n   \\text{Change in Revenue} = \\text{Q2 Revenue} - \\text{Q1 Revenue} = 655.6 - 629.8 = 25.8 \\text{ million}\n   \\]\n\n3. Calculate the growth rate as a percentage of Q1 Revenue:  \n   \\[\n   \\text{Growth Rate} = \\left( \\frac{\\text{Change in Reven"
+}

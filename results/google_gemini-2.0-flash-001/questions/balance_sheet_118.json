@@ -1,0 +1,19 @@
+{
+  "question_id": "balance_sheet_118",
+  "category": "balance_sheet",
+  "difficulty": "easy",
+  "company": "Atlas Industrial Holdings",
+  "question": "What is the working capital for FY2023?",
+  "ground_truth": "$608.3 million",
+  "ground_truth_numeric": 608.3,
+  "model_answer": "$608.3 million",
+  "model_answer_numeric": 608.3,
+  "is_correct": true,
+  "numeric_error": 0.0,
+  "latency_seconds": 1.256,
+  "prompt_tokens": 462,
+  "completion_tokens": 108,
+  "cost_usd": 8.94e-05,
+  "error": null,
+  "raw_response": "Here's the calculation of working capital for Atlas Industrial Holdings (ATLH) for FY2023:\n\nWorking Capital = Total Current Assets - Total Current Liabilities\n\nFrom the provided balance sheet data:\nTotal Current Assets = $1,135.2 million\nTotal Current Liabilities = $526.9 million\n\nWorking Capital = $1,135.2 million - $526.9 million = $608.3 million\n\nANSWER: $608.3 million\n"
+}

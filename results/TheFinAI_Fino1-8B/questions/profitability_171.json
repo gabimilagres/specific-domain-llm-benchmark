@@ -1,0 +1,19 @@
+{
+  "question_id": "profitability_171",
+  "category": "profitability",
+  "difficulty": "easy",
+  "company": "Silverline Financial Group",
+  "question": "What was the gross margin for FY2021?",
+  "ground_truth": "72.4%",
+  "ground_truth_numeric": 72.4,
+  "model_answer": "72.47%assistant",
+  "model_answer_numeric": 72.47,
+  "is_correct": true,
+  "numeric_error": 0.07,
+  "latency_seconds": 28.67,
+  "prompt_tokens": 472,
+  "completion_tokens": 512,
+  "cost_usd": 0.00017391,
+  "error": null,
+  "raw_response": "## Thinking\n\nAlright, let's figure out the gross margin for Silverline Financial Group's FY2021. First, I need to understand what gross margin is. It's basically the percentage of revenue that remains after accounting for the cost of goods sold, right? So, I'll need the revenue and the cost of revenue for this calculation.\n\nLooking at the data, the total revenue for the year is $947.9 million. Got it. Now, the cost of revenue, which is also known as the cost of goods sold, is $261.6 million. Oka"
+}

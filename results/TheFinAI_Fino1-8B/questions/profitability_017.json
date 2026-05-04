@@ -1,0 +1,19 @@
+{
+  "question_id": "profitability_017",
+  "category": "profitability",
+  "difficulty": "medium",
+  "company": "Horizon Real Estate Trust",
+  "question": "What was the operating margin for FY2023?",
+  "ground_truth": "32.0%",
+  "ground_truth_numeric": 32.0,
+  "model_answer": "31.95%assistant",
+  "model_answer_numeric": 31.95,
+  "is_correct": true,
+  "numeric_error": 0.05,
+  "latency_seconds": 28.064,
+  "prompt_tokens": 472,
+  "completion_tokens": 512,
+  "cost_usd": 0.00017023,
+  "error": null,
+  "raw_response": "## Thinking\n\nAlright, let's figure out the operating margin for Horizon Real Estate Trust's FY2023. First, I need to understand what operating margin is. It's basically a measure of how much money a company makes from its operations after covering the costs, but before accounting for interest and taxes. So, I'll need the operating income and revenue for this calculation.\n\nOkay, let's find those numbers in the data. The operating income for the year is $237.4 million, and the total revenue is $74"
+}

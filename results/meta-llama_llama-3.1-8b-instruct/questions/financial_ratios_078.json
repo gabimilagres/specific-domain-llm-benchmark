@@ -1,0 +1,19 @@
+{
+  "question_id": "financial_ratios_078",
+  "category": "financial_ratios",
+  "difficulty": "medium",
+  "company": "Bluewater Maritime Holdings",
+  "question": "What is the Return on Equity (ROE) for FY2023?",
+  "ground_truth": "14.1%",
+  "ground_truth_numeric": 14.1,
+  "model_answer": "14.17%",
+  "model_answer_numeric": 14.17,
+  "is_correct": true,
+  "numeric_error": 0.07,
+  "latency_seconds": 6.974,
+  "prompt_tokens": 736,
+  "completion_tokens": 182,
+  "cost_usd": 5.5079999999999994e-05,
+  "error": null,
+  "raw_response": "To calculate the Return on Equity (ROE) for FY2023, we need to follow these steps:\n\n1. Calculate Net Income for FY2023: \n   Net Income = $247.8 million (given in the income statement)\n\n2. Calculate Total Equity for FY2023:\n   Total Equity = Retained Earnings + Common Stock & APIC\n   Total Equity = $1,235.9 million + $516.0 million\n   Total Equity = $1,751.9 million\n\n3. Calculate ROE:\n   ROE = Net Income / Total Equity\n   ROE = $247.8 million / $1,751.9 million\n   ROE = 0.1417 or 14.17%\n\nTherefor"
+}

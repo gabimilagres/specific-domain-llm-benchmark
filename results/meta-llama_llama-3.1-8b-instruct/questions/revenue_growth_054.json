@@ -1,0 +1,19 @@
+{
+  "question_id": "revenue_growth_054",
+  "category": "revenue_growth",
+  "difficulty": "easy",
+  "company": "Cascade Pharmaceuticals",
+  "question": "What was the revenue growth rate from Q1 to Q2 in FY2021?",
+  "ground_truth": "7.7%",
+  "ground_truth_numeric": 7.7,
+  "model_answer": "7.65%",
+  "model_answer_numeric": 7.65,
+  "is_correct": true,
+  "numeric_error": 0.05,
+  "latency_seconds": 0.736,
+  "prompt_tokens": 476,
+  "completion_tokens": 199,
+  "cost_usd": 4.0499999999999995e-05,
+  "error": null,
+  "raw_response": "To find the revenue growth rate from Q1 to Q2 in FY2021, we need to calculate the percentage change in revenue between these two quarters.\n\nStep 1: Identify the revenue values for Q1 and Q2.\n- Q1 Revenue: $184.1 million\n- Q2 Revenue: $198.2 million\n\nStep 2: Calculate the difference in revenue between Q2 and Q1.\n- Revenue Difference: $198.2 million - $184.1 million = $14.1 million\n\nStep 3: Calculate the percentage change in revenue from Q1 to Q2.\n- Percentage Change = (Revenue Difference / Q1 Rev"
+}

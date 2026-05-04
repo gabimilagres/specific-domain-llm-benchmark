@@ -1,0 +1,19 @@
+{
+  "question_id": "financial_ratios_138",
+  "category": "financial_ratios",
+  "difficulty": "easy",
+  "company": "Bluewater Maritime Holdings",
+  "question": "What is the debt-to-equity ratio for FY2023?",
+  "ground_truth": "0.79",
+  "ground_truth_numeric": 0.79,
+  "model_answer": "78.8%assistant",
+  "model_answer_numeric": 78.8,
+  "is_correct": false,
+  "numeric_error": 78.01,
+  "latency_seconds": 29.101,
+  "prompt_tokens": 458,
+  "completion_tokens": 512,
+  "cost_usd": 0.00017652,
+  "error": null,
+  "raw_response": "## Thinking\n\nAlright, let's figure out the debt-to-equity ratio for Bluewater Maritime Holdings in FY2023. First, I need to understand what this ratio actually tells us. It's basically a measure of how much the company is financed by debt compared to equity. So, we'll take the total liabilities and divide them by the total equity.\n\nNow, let's gather the numbers we need. From the balance sheet, the total liabilities are $1,381.9 million. That's the sum of all the liabilities like accounts payable"
+}

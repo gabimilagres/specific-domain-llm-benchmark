@@ -1,0 +1,19 @@
+{
+  "question_id": "revenue_growth_025",
+  "category": "revenue_growth",
+  "difficulty": "medium",
+  "company": "Meridian Technologies Inc.",
+  "question": "What was the year-over-year revenue growth from FY2021 to FY2022?",
+  "ground_truth": "18.7%",
+  "ground_truth_numeric": 18.7,
+  "model_answer": "18.73%assistant",
+  "model_answer_numeric": 18.73,
+  "is_correct": true,
+  "numeric_error": 0.03,
+  "latency_seconds": 28.917,
+  "prompt_tokens": 780,
+  "completion_tokens": 512,
+  "cost_usd": 0.00017541,
+  "error": null,
+  "raw_response": "## Thinking\n\nAlright, let's figure out the year-over-year revenue growth from FY2021 to FY2022 for Meridian Technologies Inc. First, I need to find the revenue numbers for both years. Looking at the data, the revenue for FY2021 is $1,205.5 million. Now, let's see what the revenue for FY2022 is—it's $1,431.2 million. \n\nOkay, so I have both numbers. Now, I need to calculate the growth. To do that, I'll use the formula for revenue growth, which is the difference between the new revenue and the old "
+}

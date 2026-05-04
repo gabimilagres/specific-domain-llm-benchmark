@@ -1,0 +1,19 @@
+{
+  "question_id": "balance_sheet_185",
+  "category": "balance_sheet",
+  "difficulty": "easy",
+  "company": "Silverline Financial Group",
+  "question": "What is the working capital for FY2023?",
+  "ground_truth": "$230.2 million",
+  "ground_truth_numeric": 230.2,
+  "model_answer": "$230.2 million",
+  "model_answer_numeric": 230.2,
+  "is_correct": true,
+  "numeric_error": 0.0,
+  "latency_seconds": 3.58,
+  "prompt_tokens": 460,
+  "completion_tokens": 237,
+  "cost_usd": 0.001316,
+  "error": null,
+  "raw_response": "Let's solve this step by step:\n\n1. Working Capital Formula:\n   Working Capital = Current Assets - Current Liabilities\n\n2. Identify Current Assets:\n   Total Current Assets = $451.7 million\n\n3. Identify Current Liabilities:\n   Total Current Liabilities = $221.5 million\n\n4. Calculate Working Capital:\n   $451.7 million - $221.5 million = $230.2 million\n\n5. Verify the calculation:\n   Current Assets: Cash & Equivalents ($112.3M) + Accounts Receivable ($201.6M) + Inventory ($99.3M) + Other Current Asse"
+}

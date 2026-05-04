@@ -1,0 +1,19 @@
+{
+  "question_id": "profitability_084",
+  "category": "profitability",
+  "difficulty": "easy",
+  "company": "Bluewater Maritime Holdings",
+  "question": "What was the gross margin for FY2022?",
+  "ground_truth": "34.2%",
+  "ground_truth_numeric": 34.2,
+  "model_answer": "34.17%assistant",
+  "model_answer_numeric": 34.17,
+  "is_correct": true,
+  "numeric_error": 0.03,
+  "latency_seconds": 27.659,
+  "prompt_tokens": 476,
+  "completion_tokens": 512,
+  "cost_usd": 0.00016778,
+  "error": null,
+  "raw_response": "## Thinking\n\nAlright, let's figure out the gross margin for Bluewater Maritime Holdings for the entire year 2022. First, I need to understand what gross margin is. It's basically the percentage of revenue that remains after accounting for the cost of goods sold. So, I'll need the revenue and the cost of revenue for this calculation.\n\nLooking at the data, the total revenue for the year is $2,674.5 million. That's a pretty big number! Now, the cost of revenue, which is also known as the cost of go"
+}

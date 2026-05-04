@@ -1,0 +1,19 @@
+{
+  "question_id": "revenue_growth_139",
+  "category": "revenue_growth",
+  "difficulty": "easy",
+  "company": "Nexus Communications Corp.",
+  "question": "What was the revenue growth rate from Q1 to Q2 in FY2022?",
+  "ground_truth": "3.1%",
+  "ground_truth_numeric": 3.1,
+  "model_answer": "3.1%",
+  "model_answer_numeric": 3.1,
+  "is_correct": true,
+  "numeric_error": 0.0,
+  "latency_seconds": 5.322,
+  "prompt_tokens": 455,
+  "completion_tokens": 192,
+  "cost_usd": 0.00011746,
+  "error": null,
+  "raw_response": "To calculate the revenue growth rate from Q1 to Q2 in FY2022, follow these steps:\n\n1. **Identify Q1 and Q2 Revenue:**\n   - Q1 Revenue = $1,050.0 million  \n   - Q2 Revenue = $1,082.9 million  \n\n2. **Calculate the Revenue Increase:**\n   - Revenue Increase = Q2 Revenue - Q1 Revenue  \n   - Revenue Increase = $1,082.9 - $1,050.0 = $32.9 million  \n\n3. **Calculate the Growth Rate:**\n   - Growth Rate = (Revenue Increase / Q1 Revenue) * 100  \n   - Growth Rate = ($32.9 / $1,050.0) * 100 ≈ 3.1333%  \n\n4. **"
+}

@@ -1,0 +1,19 @@
+{
+  "question_id": "profitability_017",
+  "category": "profitability",
+  "difficulty": "medium",
+  "company": "Horizon Real Estate Trust",
+  "question": "What was the operating margin for FY2023?",
+  "ground_truth": "32.0%",
+  "ground_truth_numeric": 32.0,
+  "model_answer": "32.03%",
+  "model_answer_numeric": 32.03,
+  "is_correct": true,
+  "numeric_error": 0.03,
+  "latency_seconds": 2.707,
+  "prompt_tokens": 446,
+  "completion_tokens": 172,
+  "cost_usd": 3.708e-05,
+  "error": null,
+  "raw_response": "To calculate the operating margin for FY2023, we need to follow these steps:\n\n1. Calculate the operating income for FY2023.\n2. Calculate the revenue for FY2023.\n3. Calculate the operating margin by dividing the operating income by the revenue and multiplying by 100.\n\nFrom the given data, we have:\n\nOperating Income (FY2023) = $237.4 million\nRevenue (FY2023) = $742.2 million\n\nNow, let's calculate the operating margin:\n\nOperating Margin = (Operating Income / Revenue) * 100\n= ($237.4 million / $742."
+}

@@ -1,0 +1,19 @@
+{
+  "question_id": "profitability_153",
+  "category": "profitability",
+  "difficulty": "easy",
+  "company": "Hartwell Consumer Brands",
+  "question": "What was the gross margin for FY2023?",
+  "ground_truth": "51.2%",
+  "ground_truth_numeric": 51.2,
+  "model_answer": "Gross Margin Value = $",
+  "model_answer_numeric": null,
+  "is_correct": false,
+  "numeric_error": null,
+  "latency_seconds": 0.993,
+  "prompt_tokens": 478,
+  "completion_tokens": 512,
+  "cost_usd": 5.9399999999999994e-05,
+  "error": null,
+  "raw_response": "To calculate the gross margin for FY2023, we need to follow these steps:\n\n1. Calculate the gross profit for FY2023.\n2. Calculate the revenue for FY2023.\n3. Calculate the gross margin percentage.\n\nStep 1: Calculate the gross profit for FY2023.\n\nGross Profit = $279.7 million (Q1) + $274.8 million (Q2) + $293.5 million (Q3) + $331.8 million (Q4)\nGross Profit = $1,179.8 million\n\nStep 2: Calculate the revenue for FY2023.\n\nRevenue = $551.1 million (Q1) + $544.6 million (Q2) + $567.6 million (Q3) + $64"
+}

@@ -1,0 +1,19 @@
+{
+  "question_id": "revenue_growth_008",
+  "category": "revenue_growth",
+  "difficulty": "easy",
+  "company": "Bluewater Maritime Holdings",
+  "question": "What was the revenue growth rate from Q1 to Q2 in FY2023?",
+  "ground_truth": "3.4%",
+  "ground_truth_numeric": 3.4,
+  "model_answer": "3.41%",
+  "model_answer_numeric": 3.41,
+  "is_correct": true,
+  "numeric_error": 0.01,
+  "latency_seconds": 3.798,
+  "prompt_tokens": 457,
+  "completion_tokens": 200,
+  "cost_usd": 3.942e-05,
+  "error": null,
+  "raw_response": "To find the revenue growth rate from Q1 to Q2 in FY2023, we need to calculate the percentage change in revenue between these two quarters.\n\nStep 1: Identify the revenue figures for Q1 and Q2.\nQ1 Revenue = $678.4 million\nQ2 Revenue = $701.6 million\n\nStep 2: Calculate the difference in revenue between Q2 and Q1.\nRevenue Difference = Q2 Revenue - Q1 Revenue\n= $701.6 million - $678.4 million\n= $23.2 million\n\nStep 3: Calculate the percentage change in revenue from Q1 to Q2.\nRevenue Growth Rate = (Rev"
+}

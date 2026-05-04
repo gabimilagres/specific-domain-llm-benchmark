@@ -1,0 +1,19 @@
+{
+  "question_id": "profitability_010",
+  "category": "profitability",
+  "difficulty": "easy",
+  "company": "Cascade Pharmaceuticals",
+  "question": "What was the gross margin for FY2021?",
+  "ground_truth": "74.3%",
+  "ground_truth_numeric": 74.3,
+  "model_answer": "74.33%",
+  "model_answer_numeric": 74.33,
+  "is_correct": true,
+  "numeric_error": 0.03,
+  "latency_seconds": 9.502,
+  "prompt_tokens": 431,
+  "completion_tokens": 167,
+  "cost_usd": 0.0001071,
+  "error": null,
+  "raw_response": "To calculate the **gross margin** for FY2021, we need to use the following formula:\n\n\\[\n\\text{Gross Margin} = \\frac{\\text{Gross Profit}}{\\text{Revenue}} \\times 100\n\\]\n\n### Step-by-Step Calculation:\n1. **Gross Profit** for FY2021: $582.0 million  \n2. **Revenue** for FY2021: $783.0 million  \n\nNow, plug these values into the formula:\n\n\\[\n\\text{Gross Margin} = \\frac{582.0}{783.0} \\times 100\n\\]\n\n\\[\n\\text{Gross Margin} = 0.7433 \\times 100\n\\]\n\n\\[\n\\text{Gross Margin} = 74.33\\%\n\\]\n\n### Final Answer:\nANSW"
+}

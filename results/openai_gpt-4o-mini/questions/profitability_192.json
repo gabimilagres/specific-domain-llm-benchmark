@@ -1,0 +1,19 @@
+{
+  "question_id": "profitability_192",
+  "category": "profitability",
+  "difficulty": "easy",
+  "company": "Redwood Retail Partners",
+  "question": "What was the gross margin for FY2021?",
+  "ground_truth": "48.5%",
+  "ground_truth_numeric": 48.5,
+  "model_answer": "48.4%",
+  "model_answer_numeric": 48.4,
+  "is_correct": true,
+  "numeric_error": 0.1,
+  "latency_seconds": 2.764,
+  "prompt_tokens": 442,
+  "completion_tokens": 213,
+  "cost_usd": 0.0001941,
+  "error": null,
+  "raw_response": "To calculate the gross margin for Redwood Retail Partners (RWRP) for FY2021, we will use the following formula:\n\n**Gross Margin = (Gross Profit / Revenue) × 100**\n\n1. **Identify Gross Profit and Revenue:**\n   - Gross Profit for FY2021: $705.3 million\n   - Revenue for FY2021: $1,453.5 million\n\n2. **Plug the values into the formula:**\n   \\[\n   \\text{Gross Margin} = \\left( \\frac{705.3}{1453.5} \\right) \\times 100\n   \\]\n\n3. **Calculate the ratio:**\n   \\[\n   \\frac{705.3}{1453.5} \\approx 0.484\n   \\]\n\n4"
+}

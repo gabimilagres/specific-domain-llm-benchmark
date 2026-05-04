@@ -1,0 +1,19 @@
+{
+  "question_id": "revenue_growth_036",
+  "category": "revenue_growth",
+  "difficulty": "easy",
+  "company": "Horizon Real Estate Trust",
+  "question": "What was the revenue growth rate from Q1 to Q2 in FY2022?",
+  "ground_truth": "-1.1%",
+  "ground_truth_numeric": -1.1,
+  "model_answer": "-1.136%",
+  "model_answer_numeric": -1.136,
+  "is_correct": true,
+  "numeric_error": 0.036,
+  "latency_seconds": 3.396,
+  "prompt_tokens": 453,
+  "completion_tokens": 215,
+  "cost_usd": 4.008e-05,
+  "error": null,
+  "raw_response": "To find the revenue growth rate from Q1 to Q2 in FY2022, we need to calculate the percentage change in revenue between these two quarters.\n\nStep 1: Identify the revenue values for Q1 and Q2.\n- Q1 Revenue: $167.3 million\n- Q2 Revenue: $165.4 million\n\nStep 2: Calculate the difference in revenue between Q2 and Q1.\n- Difference = Q2 Revenue - Q1 Revenue\n- Difference = $165.4 million - $167.3 million\n- Difference = -$1.9 million\n\nStep 3: Calculate the percentage change in revenue from Q1 to Q2.\n- Per"
+}

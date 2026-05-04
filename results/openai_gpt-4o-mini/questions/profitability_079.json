@@ -1,0 +1,19 @@
+{
+  "question_id": "profitability_079",
+  "category": "profitability",
+  "difficulty": "easy",
+  "company": "Ironclad Defense Systems",
+  "question": "What was the gross margin for FY2021?",
+  "ground_truth": "43.7%",
+  "ground_truth_numeric": 43.7,
+  "model_answer": "43.6%",
+  "model_answer_numeric": 43.6,
+  "is_correct": true,
+  "numeric_error": 0.1,
+  "latency_seconds": 3.854,
+  "prompt_tokens": 445,
+  "completion_tokens": 214,
+  "cost_usd": 0.00019515,
+  "error": null,
+  "raw_response": "To calculate the gross margin for Ironclad Defense Systems (ICDS) for FY2021, we will use the following formula:\n\n**Gross Margin = (Gross Profit / Revenue) × 100**\n\n1. **Identify Gross Profit and Revenue:**\n   - Gross Profit for FY2021: $958.8 million\n   - Revenue for FY2021: $2,196.0 million\n\n2. **Plug the values into the formula:**\n   \\[\n   \\text{Gross Margin} = \\left( \\frac{958.8}{2196.0} \\right) \\times 100\n   \\]\n\n3. **Calculate the ratio:**\n   \\[\n   \\frac{958.8}{2196.0} \\approx 0.436\n   \\]\n\n"
+}

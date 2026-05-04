@@ -1,0 +1,19 @@
+{
+  "question_id": "profitability_052",
+  "category": "profitability",
+  "difficulty": "easy",
+  "company": "Bluewater Maritime Holdings",
+  "question": "What was the gross margin for FY2023?",
+  "ground_truth": "32.4%",
+  "ground_truth_numeric": 32.4,
+  "model_answer": "32.47%assistant",
+  "model_answer_numeric": 32.47,
+  "is_correct": true,
+  "numeric_error": 0.07,
+  "latency_seconds": 28.865,
+  "prompt_tokens": 476,
+  "completion_tokens": 512,
+  "cost_usd": 0.00017509,
+  "error": null,
+  "raw_response": "## Thinking\n\nAlright, let's figure out the gross margin for Bluewater Maritime Holdings for the entire year of FY2023. First, I need to understand what gross margin is. It's basically the percentage of revenue that remains after accounting for the cost of goods sold. So, to find it, I'll divide the gross profit by the total revenue and then multiply by 100 to get a percentage.\n\nNow, let's see what numbers I have. The gross profit for the year is $913.2 million, and the total revenue is $2,817.0 "
+}

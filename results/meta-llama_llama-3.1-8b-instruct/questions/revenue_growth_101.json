@@ -1,0 +1,19 @@
+{
+  "question_id": "revenue_growth_101",
+  "category": "revenue_growth",
+  "difficulty": "medium",
+  "company": "Nexus Communications Corp.",
+  "question": "What was the year-over-year revenue growth from FY2022 to FY2023?",
+  "ground_truth": "2.4%",
+  "ground_truth_numeric": 2.4,
+  "model_answer": "$103.7 million",
+  "model_answer_numeric": 103.7,
+  "is_correct": false,
+  "numeric_error": 101.3,
+  "latency_seconds": 9.521,
+  "prompt_tokens": 782,
+  "completion_tokens": 243,
+  "cost_usd": 6.15e-05,
+  "error": null,
+  "raw_response": "To calculate the year-over-year revenue growth from FY2022 to FY2023, we need to find the difference in revenue between the two years and then divide it by the revenue of FY2022.\n\nStep 1: Find the revenue of FY2022 and FY2023.\nFY2022 Revenue = $4,388.8 million\nFY2023 Revenue = $4,492.5 million\n\nStep 2: Find the difference in revenue between FY2023 and FY2022.\nDifference = FY2023 Revenue - FY2022 Revenue\n= $4,492.5 million - $4,388.8 million\n= $103.7 million\n\nStep 3: Calculate the year-over-year "
+}

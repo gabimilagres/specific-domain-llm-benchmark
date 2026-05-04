@@ -1,0 +1,19 @@
+{
+  "question_id": "cash_flow_042",
+  "category": "cash_flow",
+  "difficulty": "medium",
+  "company": "Ironclad Defense Systems",
+  "question": "What is the free cash flow for FY2023?",
+  "ground_truth": "$383.1 million",
+  "ground_truth_numeric": 383.1,
+  "model_answer": "$383.1 million",
+  "model_answer_numeric": 383.1,
+  "is_correct": true,
+  "numeric_error": 0.0,
+  "latency_seconds": 2.127,
+  "prompt_tokens": 336,
+  "completion_tokens": 163,
+  "cost_usd": 0.0001482,
+  "error": null,
+  "raw_response": "To calculate the Free Cash Flow (FCF) for Ironclad Defense Systems (ICDS) for FY2023, we will use the following formula:\n\n\\[ \\text{Free Cash Flow} = \\text{Operating Cash Flow} - \\text{Capital Expenditures} \\]\n\nFrom the provided cash flow statement, we have:\n\n- Operating Cash Flow: $551.7 million\n- Capital Expenditures: ($168.6 million)\n\nNow, we can substitute these values into the formula:\n\n\\[ \\text{Free Cash Flow} = 551.7 - 168.6 \\]\n\nCalculating this gives:\n\n\\[ \\text{Free Cash Flow} = 383.1 \\]\n"
+}

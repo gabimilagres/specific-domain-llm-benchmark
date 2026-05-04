@@ -1,0 +1,19 @@
+{
+  "question_id": "revenue_growth_094",
+  "category": "revenue_growth",
+  "difficulty": "medium",
+  "company": "Summit Mining Corporation",
+  "question": "What was the year-over-year revenue growth from FY2021 to FY2022?",
+  "ground_truth": "12.7%",
+  "ground_truth_numeric": 12.7,
+  "model_answer": "12.7%",
+  "model_answer_numeric": 12.7,
+  "is_correct": true,
+  "numeric_error": 0.0,
+  "latency_seconds": 2.714,
+  "prompt_tokens": 895,
+  "completion_tokens": 190,
+  "cost_usd": 0.0001655,
+  "error": null,
+  "raw_response": "Here's the breakdown of the revenue growth calculation:\n\n1. **Identify FY2021 Revenue:** From the provided data, FY2021 Revenue for SMMC was $1,881.6 million.\n\n2. **Identify FY2022 Revenue:** From the provided data, FY2022 Revenue for SMMC was $2,120.5 million.\n\n3. **Calculate the Change in Revenue:** $2,120.5 million (FY2022) - $1,881.6 million (FY2021) = $238.9 million.\n\n4. **Calculate the Percentage Change (Growth Rate):** ($238.9 million / $1,881.6 million) * 100 = 12.7%\n\nANSWER: 12.7%\n"
+}

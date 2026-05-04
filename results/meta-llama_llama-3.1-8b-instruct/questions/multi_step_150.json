@@ -1,0 +1,19 @@
+{
+  "question_id": "multi_step_150",
+  "category": "multi_step",
+  "difficulty": "hard",
+  "company": "Nexus Communications Corp.",
+  "question": "If Q4 revenue continues to grow at the same year-over-year rate observed between FY2022 and FY2023, what would the projected Q4 FY2024 revenue be?",
+  "ground_truth": "$1185.2 million",
+  "ground_truth_numeric": 1185.2,
+  "model_answer": "$1,183.51 million",
+  "model_answer_numeric": 1183.51,
+  "is_correct": true,
+  "numeric_error": 1.69,
+  "latency_seconds": 8.201,
+  "prompt_tokens": 801,
+  "completion_tokens": 301,
+  "cost_usd": 6.612e-05,
+  "error": null,
+  "raw_response": "To find the projected Q4 FY2024 revenue, we need to analyze the year-over-year growth rate of Q4 revenue between FY2022 and FY2023.\n\nStep 1: Calculate the year-over-year growth rate of Q4 revenue between FY2022 and FY2023.\n\nQ4 FY2022 revenue = $1,141.0 million\nQ4 FY2023 revenue = $1,162.9 million\n\nYear-over-year growth rate = ((Q4 FY2023 revenue - Q4 FY2022 revenue) / Q4 FY2022 revenue) * 100\n= (($1,162.9 - $1,141.0) / $1,141.0) * 100\n= ($21.9 / $1,141.0) * 100\n= 1.92%\n\nStep 2: Apply the year-ov"
+}

@@ -1,0 +1,19 @@
+{
+  "question_id": "financial_ratios_014",
+  "category": "financial_ratios",
+  "difficulty": "easy",
+  "company": "Bluewater Maritime Holdings",
+  "question": "What is the current ratio for FY2023?",
+  "ground_truth": "2.01",
+  "ground_truth_numeric": 2.01,
+  "model_answer": "2.01",
+  "model_answer_numeric": 2.01,
+  "is_correct": true,
+  "numeric_error": 0.0,
+  "latency_seconds": 1.655,
+  "prompt_tokens": 463,
+  "completion_tokens": 145,
+  "cost_usd": 0.00010430000000000001,
+  "error": null,
+  "raw_response": "Here's the calculation of the current ratio for Bluewater Maritime Holdings (BWMH) for FY2023:\n\n1.  **Identify Current Assets:** From the balance sheet, Total Current Assets = $875.3 million.\n\n2.  **Identify Current Liabilities:** From the balance sheet, Total Current Liabilities = $435.0 million.\n\n3.  **Calculate Current Ratio:** Current Ratio = Total Current Assets / Total Current Liabilities\n    Current Ratio = $875.3 million / $435.0 million = 2.012183908045977\n\nANSWER: 2.01\n"
+}

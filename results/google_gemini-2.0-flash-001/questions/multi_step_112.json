@@ -1,0 +1,19 @@
+{
+  "question_id": "multi_step_112",
+  "category": "multi_step",
+  "difficulty": "hard",
+  "company": "Cascade Pharmaceuticals",
+  "question": "If Q4 revenue continues to grow at the same year-over-year rate observed between FY2022 and FY2023, what would the projected Q4 FY2024 revenue be?",
+  "ground_truth": "$387.0 million",
+  "ground_truth_numeric": 387.0,
+  "model_answer": "$388.0 million",
+  "model_answer_numeric": 388.0,
+  "is_correct": true,
+  "numeric_error": 1.0,
+  "latency_seconds": 3.639,
+  "prompt_tokens": 892,
+  "completion_tokens": 349,
+  "cost_usd": 0.0002288,
+  "error": null,
+  "raw_response": "Here's the breakdown to project Q4 FY2024 revenue:\n\n1.  **Identify Q4 Revenue for FY2022 and FY2023:**\n    *   Q4 FY2022 Revenue: $240.7 million\n    *   Q4 FY2023 Revenue: $305.2 million\n\n2.  **Calculate the Year-over-Year Growth Rate:**\n    *   Growth = (Q4 FY2023 Revenue - Q4 FY2022 Revenue) / Q4 FY2022 Revenue\n    *   Growth = ($305.2 - $240.7) / $240.7\n    *   Growth = $64.5 / $240.7\n    *   Growth = 0.26797673452\n    *   Growth Rate = 26.80%\n\n3.  **Project Q4 FY2024 Revenue:**\n    *   Proje"
+}

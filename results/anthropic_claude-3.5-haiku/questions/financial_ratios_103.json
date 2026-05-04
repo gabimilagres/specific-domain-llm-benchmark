@@ -1,0 +1,19 @@
+{
+  "question_id": "financial_ratios_103",
+  "category": "financial_ratios",
+  "difficulty": "easy",
+  "company": "Ironclad Defense Systems",
+  "question": "What is the current ratio for FY2023?",
+  "ground_truth": "1.95",
+  "ground_truth_numeric": 1.95,
+  "model_answer": "1.95",
+  "model_answer_numeric": 1.95,
+  "is_correct": true,
+  "numeric_error": 0.0,
+  "latency_seconds": 3.135,
+  "prompt_tokens": 467,
+  "completion_tokens": 190,
+  "cost_usd": 0.0011336,
+  "error": null,
+  "raw_response": "Let's solve this step by step:\n\n1. Current Ratio Formula:\n   Current Ratio = Total Current Assets ÷ Total Current Liabilities\n\n2. Identify the values:\n   - Total Current Assets: $1,072.1 million\n   - Total Current Liabilities: $550.7 million\n\n3. Calculate the Current Ratio:\n   $1,072.1 million ÷ $550.7 million = 1.95\n\n4. Verify the calculation:\n   1,072.1 / 550.7 = 1.95 (rounded to two decimal places)\n\n5. The current ratio indicates that for every $1 of current liabilities, the company has $1.95"
+}

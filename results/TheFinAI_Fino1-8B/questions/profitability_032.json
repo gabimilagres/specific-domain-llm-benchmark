@@ -1,0 +1,19 @@
+{
+  "question_id": "profitability_032",
+  "category": "profitability",
+  "difficulty": "medium",
+  "company": "Silverline Financial Group",
+  "question": "What was the operating margin for FY2023?",
+  "ground_truth": "28.1%",
+  "ground_truth_numeric": 28.1,
+  "model_answer": "28.13%assistant",
+  "model_answer_numeric": 28.13,
+  "is_correct": true,
+  "numeric_error": 0.03,
+  "latency_seconds": 29.028,
+  "prompt_tokens": 474,
+  "completion_tokens": 512,
+  "cost_usd": 0.00017608,
+  "error": null,
+  "raw_response": "## Thinking\n\nAlright, let's figure out the operating margin for Silverline Financial Group's FY2023. First, I need to understand what operating margin is. It's basically a measure of how much money a company makes from its operations after covering the costs, but before accounting for interest and taxes. So, it's calculated by dividing the operating income by the revenue and then multiplying by 100 to get a percentage.\n\nNow, let's find the numbers we need. The operating income for the entire yea"
+}

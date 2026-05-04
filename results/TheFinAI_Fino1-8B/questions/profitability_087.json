@@ -1,0 +1,19 @@
+{
+  "question_id": "profitability_087",
+  "category": "profitability",
+  "difficulty": "easy",
+  "company": "Silverline Financial Group",
+  "question": "What was the gross margin for FY2023?",
+  "ground_truth": "72.0%",
+  "ground_truth_numeric": 72.0,
+  "model_answer": "71.99%assistant",
+  "model_answer_numeric": 71.99,
+  "is_correct": true,
+  "numeric_error": 0.01,
+  "latency_seconds": 27.703,
+  "prompt_tokens": 474,
+  "completion_tokens": 512,
+  "cost_usd": 0.00016804,
+  "error": null,
+  "raw_response": "## Thinking\n\nAlright, let's figure out the gross margin for Silverline Financial Group's FY2023. First, I need to understand what gross margin actually is. It's basically the percentage of revenue that remains after accounting for the cost of goods sold, right? So, to get this, I'll have to divide the gross profit by the revenue and then multiply by 100 to convert it into a percentage.\n\nNow, let's see what numbers I have. The gross profit for the entire year is $832.0 million, and the total reve"
+}

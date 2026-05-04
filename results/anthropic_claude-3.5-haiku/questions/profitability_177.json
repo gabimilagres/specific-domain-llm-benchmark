@@ -1,0 +1,19 @@
+{
+  "question_id": "profitability_177",
+  "category": "profitability",
+  "difficulty": "easy",
+  "company": "Ironclad Defense Systems",
+  "question": "What was the gross margin for FY2022?",
+  "ground_truth": "45.0%",
+  "ground_truth_numeric": 45.0,
+  "model_answer": "45.03%",
+  "model_answer_numeric": 45.03,
+  "is_correct": true,
+  "numeric_error": 0.03,
+  "latency_seconds": 3.875,
+  "prompt_tokens": 486,
+  "completion_tokens": 184,
+  "cost_usd": 0.0011248,
+  "error": null,
+  "raw_response": "Let's solve this step by step:\n\n1. Gross Margin is calculated by dividing Gross Profit by Revenue\n\n2. From the income statement:\n   - Total Revenue for FY2022: $2,341.6 million\n   - Total Gross Profit for FY2022: $1,054.5 million\n\n3. Gross Margin Calculation:\n   Gross Margin = (Gross Profit ÷ Revenue) × 100%\n   = ($1,054.5 million ÷ $2,341.6 million) × 100%\n   = 0.4503 × 100%\n   = 45.03%\n\n4. Rounding to two decimal places: 45.03%\n\nANSWER: 45.03%"
+}

@@ -1,0 +1,19 @@
+{
+  "question_id": "profitability_192",
+  "category": "profitability",
+  "difficulty": "easy",
+  "company": "Redwood Retail Partners",
+  "question": "What was the gross margin for FY2021?",
+  "ground_truth": "48.5%",
+  "ground_truth_numeric": 48.5,
+  "model_answer": "48.5%assistant",
+  "model_answer_numeric": 48.5,
+  "is_correct": true,
+  "numeric_error": 0.0,
+  "latency_seconds": 28.414,
+  "prompt_tokens": 474,
+  "completion_tokens": 512,
+  "cost_usd": 0.00017236,
+  "error": null,
+  "raw_response": "## Thinking\n\nAlright, let's figure out the gross margin for Redwood Retail Partners for the year 2021. First, I need to understand what gross margin actually is. It's basically the percentage of revenue that remains after accounting for the cost of goods sold, right? So, to get this, I'll need the revenue and the cost of revenue numbers.\n\nLooking at the data, the total revenue for the year is $1,453.5 million. Got it. Now, the total cost of revenue, which is the same as the cost of goods sold, i"
+}

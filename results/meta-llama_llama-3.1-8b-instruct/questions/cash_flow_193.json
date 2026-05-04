@@ -1,0 +1,19 @@
+{
+  "question_id": "cash_flow_193",
+  "category": "cash_flow",
+  "difficulty": "medium",
+  "company": "Pacific Coast Energy Corp.",
+  "question": "What is the free cash flow for FY2023?",
+  "ground_truth": "$546.8 million",
+  "ground_truth_numeric": 546.8,
+  "model_answer": "$314.5 million",
+  "model_answer_numeric": 314.5,
+  "is_correct": false,
+  "numeric_error": 232.3,
+  "latency_seconds": 6.636,
+  "prompt_tokens": 343,
+  "completion_tokens": 451,
+  "cost_usd": 4.764e-05,
+  "error": null,
+  "raw_response": "To calculate the free cash flow for FY2023, we need to analyze the data step by step.\n\n1. Operating Cash Flow (OCF) is calculated as follows:\n   OCF = Net Income + Depreciation & Amort. + Stock-Based Compensation + Changes in Working Capital\n   Given values:\n   Net Income = $539.5 million\n   Depreciation & Amort. = $157.6 million\n   Stock-Based Compensation = $61.6 million\n   Changes in Working Capital = $0.0 million\n   Therefore, OCF = $539.5 + $157.6 + $61.6 + $0.0 = $758.7 million\n\n2. Investi"
+}

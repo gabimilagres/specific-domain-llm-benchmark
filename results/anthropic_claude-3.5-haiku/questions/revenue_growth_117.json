@@ -1,0 +1,19 @@
+{
+  "question_id": "revenue_growth_117",
+  "category": "revenue_growth",
+  "difficulty": "easy",
+  "company": "Atlas Industrial Holdings",
+  "question": "What was the revenue growth rate from Q1 to Q2 in FY2021?",
+  "ground_truth": "8.1%",
+  "ground_truth_numeric": 8.1,
+  "model_answer": "8.13%",
+  "model_answer_numeric": 8.13,
+  "is_correct": true,
+  "numeric_error": 0.03,
+  "latency_seconds": 3.559,
+  "prompt_tokens": 494,
+  "completion_tokens": 178,
+  "cost_usd": 0.0011072,
+  "error": null,
+  "raw_response": "Let's solve this step by step:\n\n1. Q1 Revenue: $665.4 million\n2. Q2 Revenue: $719.5 million\n\n3. Calculate revenue growth:\n   - Absolute revenue increase = $719.5 - $665.4 = $54.1 million\n   - Revenue growth rate = (Revenue increase ÷ Original revenue) × 100\n   - ($54.1 million ÷ $665.4 million) × 100 = 8.13%\n\n4. Verify calculation:\n   - $665.4 million × 1.0813 = $719.5 million ✓\n\n5. Round to two decimal places: 8.13%\n\nANSWER: 8.13%"
+}

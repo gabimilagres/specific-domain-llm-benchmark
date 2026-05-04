@@ -1,0 +1,19 @@
+{
+  "question_id": "comparative_083",
+  "category": "comparative",
+  "difficulty": "easy",
+  "company": "Cascade Pharmaceuticals",
+  "question": "Which segment had the highest total revenue in FY2023, and what was the amount?",
+  "ground_truth": "Neurology: $587.8 million",
+  "ground_truth_numeric": 587.8,
+  "model_answer": "Neurology, $587.8 million",
+  "model_answer_numeric": 587.8,
+  "is_correct": true,
+  "numeric_error": 0.0,
+  "latency_seconds": 6.494,
+  "prompt_tokens": 280,
+  "completion_tokens": 208,
+  "cost_usd": 9.744000000000002e-05,
+  "error": null,
+  "raw_response": "To determine which segment had the highest total revenue in FY2023, let's analyze the data step by step:\n\n1. **Neurology Segment**:  \n   Total Revenue = $136.9 + $149.2 + $145.9 + $155.8 = **$587.8 million**\n\n2. **Autoimmune Segment**:  \n   Total Revenue = $99.5 + $101.7 + $101.9 + $106.4 = **$409.5 million**\n\n3. **Research Pipeline Segment**:  \n   Total Revenue = $44.3 + $42.4 + $43.2 + $43.1 = **$173.0 million**\n\n4. **Comparison**:  \n   - Neurology: $587.8 million  \n   - Autoimmune: $409.5 mil"
+}

@@ -1,0 +1,19 @@
+{
+  "question_id": "revenue_growth_055",
+  "category": "revenue_growth",
+  "difficulty": "easy",
+  "company": "Horizon Real Estate Trust",
+  "question": "What was the revenue growth rate from Q1 to Q2 in FY2023?",
+  "ground_truth": "7.1%",
+  "ground_truth_numeric": 7.1,
+  "model_answer": "7.09%",
+  "model_answer_numeric": 7.09,
+  "is_correct": true,
+  "numeric_error": 0.01,
+  "latency_seconds": 3.171,
+  "prompt_tokens": 453,
+  "completion_tokens": 211,
+  "cost_usd": 3.984e-05,
+  "error": null,
+  "raw_response": "To find the revenue growth rate from Q1 to Q2 in FY2023, we need to calculate the percentage change in revenue between these two quarters.\n\nStep 1: Identify the revenue figures for Q1 and Q2.\n- Q1 Revenue: $175.0 million\n- Q2 Revenue: $187.4 million\n\nStep 2: Calculate the difference in revenue between Q2 and Q1.\n- Difference = Q2 Revenue - Q1 Revenue\n- Difference = $187.4 million - $175.0 million\n- Difference = $12.4 million\n\nStep 3: Calculate the percentage change in revenue from Q1 to Q2.\n- Pe"
+}

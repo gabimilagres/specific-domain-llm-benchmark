@@ -1,0 +1,19 @@
+{
+  "question_id": "balance_sheet_080",
+  "category": "balance_sheet",
+  "difficulty": "easy",
+  "company": "Nexus Communications Corp.",
+  "question": "What is the working capital for FY2023?",
+  "ground_truth": "$812.5 million",
+  "ground_truth_numeric": 812.5,
+  "model_answer": "$812.5 million",
+  "model_answer_numeric": 812.5,
+  "is_correct": true,
+  "numeric_error": 0.0,
+  "latency_seconds": 3.98,
+  "prompt_tokens": 471,
+  "completion_tokens": 260,
+  "cost_usd": 0.0014168,
+  "error": null,
+  "raw_response": "Let's solve this step by step:\n\n1. Working Capital Definition:\n   Working Capital = Current Assets - Current Liabilities\n\n2. Identify Current Assets:\n   Total Current Assets = $1,571.7 million\n\n3. Identify Current Liabilities:\n   Total Current Liabilities = $759.2 million\n\n4. Calculate Working Capital:\n   $1,571.7 million - $759.2 million = $812.5 million\n\n5. Verify the calculation:\n   Current Assets: Cash & Equivalents ($434.7M) \n                   + Accounts Receivable ($593.7M)\n              "
+}

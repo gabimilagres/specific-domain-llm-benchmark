@@ -1,0 +1,19 @@
+{
+  "question_id": "profitability_165",
+  "category": "profitability",
+  "difficulty": "easy",
+  "company": "Ironclad Defense Systems",
+  "question": "What was the gross margin for FY2023?",
+  "ground_truth": "44.0%",
+  "ground_truth_numeric": 44.0,
+  "model_answer": "44.04%",
+  "model_answer_numeric": 44.04,
+  "is_correct": true,
+  "numeric_error": 0.04,
+  "latency_seconds": 1.605,
+  "prompt_tokens": 525,
+  "completion_tokens": 170,
+  "cost_usd": 0.0001205,
+  "error": null,
+  "raw_response": "Here's the calculation of the gross margin for Ironclad Defense Systems (ICDS) in FY2023:\n\n1.  Identify the relevant values from the income statement:\n    *   Revenue: $2,544.0 million\n    *   Gross Profit: $1,120.5 million\n\n2.  Calculate the gross margin:\n    *   Gross Margin = (Gross Profit / Revenue) * 100\n    *   Gross Margin = ($1,120.5 / $2,544.0) * 100\n    *   Gross Margin = 0.4404 * 100\n    *   Gross Margin = 44.04%\n\nANSWER: 44.04%\n"
+}

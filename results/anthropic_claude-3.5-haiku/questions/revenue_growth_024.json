@@ -1,0 +1,19 @@
+{
+  "question_id": "revenue_growth_024",
+  "category": "revenue_growth",
+  "difficulty": "easy",
+  "company": "Pacific Coast Energy Corp.",
+  "question": "What was the revenue growth rate from Q1 to Q2 in FY2021?",
+  "ground_truth": "-29.1%",
+  "ground_truth_numeric": -29.1,
+  "model_answer": "-29.1%",
+  "model_answer_numeric": -29.1,
+  "is_correct": true,
+  "numeric_error": 0.0,
+  "latency_seconds": 2.864,
+  "prompt_tokens": 496,
+  "completion_tokens": 179,
+  "cost_usd": 0.0011128,
+  "error": null,
+  "raw_response": "Let's solve this step by step:\n\n1. Q1 Revenue: $963.3 million\n2. Q2 Revenue: $682.7 million\n3. Calculate revenue growth rate:\n   - Formula: (Q2 Revenue - Q1 Revenue) / Q1 Revenue × 100%\n   - Calculation: ($682.7 - $963.3) / $963.3 × 100%\n   - Numerator: -$280.6\n   - Denominator: $963.3\n   - Result: -$280.6 / $963.3 × 100%\n   - Final calculation: -29.1%\n\nThe negative percentage indicates a revenue decline from Q1 to Q2.\n\nANSWER: -29.1%"
+}

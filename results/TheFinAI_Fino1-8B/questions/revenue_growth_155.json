@@ -1,0 +1,19 @@
+{
+  "question_id": "revenue_growth_155",
+  "category": "revenue_growth",
+  "difficulty": "easy",
+  "company": "Pinnacle Healthcare Systems",
+  "question": "What was the revenue growth rate from Q1 to Q2 in FY2023?",
+  "ground_truth": "4.6%",
+  "ground_truth_numeric": 4.6,
+  "model_answer": "4.60%assistant",
+  "model_answer_numeric": 4.6,
+  "is_correct": true,
+  "numeric_error": 0.0,
+  "latency_seconds": 29.072,
+  "prompt_tokens": 484,
+  "completion_tokens": 512,
+  "cost_usd": 0.00017635,
+  "error": null,
+  "raw_response": "## Thinking\n\nAlright, let's figure out the revenue growth rate from Q1 to Q2 in FY2023. First, I need to find out the revenue numbers for both quarters. Looking at the data, Q1 revenue is $533.6 million and Q2 revenue is $558.2 million. \n\nNow, I need to calculate the difference between these two revenues to see how much it increased. So, I'll subtract the Q1 revenue from the Q2 revenue: $558.2 million minus $533.6 million. That gives me $24.6 million. \n\nNext, I want to find out what percentage t"
+}

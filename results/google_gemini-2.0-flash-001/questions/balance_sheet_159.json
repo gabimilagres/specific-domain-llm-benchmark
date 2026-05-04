@@ -1,0 +1,19 @@
+{
+  "question_id": "balance_sheet_159",
+  "category": "balance_sheet",
+  "difficulty": "easy",
+  "company": "Pinnacle Healthcare Systems",
+  "question": "What is the working capital for FY2023?",
+  "ground_truth": "$424.6 million",
+  "ground_truth_numeric": 424.6,
+  "model_answer": "$424.6 million",
+  "model_answer_numeric": 424.6,
+  "is_correct": true,
+  "numeric_error": 0.0,
+  "latency_seconds": 1.461,
+  "prompt_tokens": 455,
+  "completion_tokens": 101,
+  "cost_usd": 8.59e-05,
+  "error": null,
+  "raw_response": "Here's the breakdown to calculate Pinnacle Healthcare Systems' working capital for FY2023:\n\nWorking Capital = Total Current Assets - Total Current Liabilities\n\nFrom the provided balance sheet data:\nTotal Current Assets = $835.3 million\nTotal Current Liabilities = $410.7 million\n\nWorking Capital = $835.3 million - $410.7 million = $424.6 million\n\nANSWER: $424.6 million\n"
+}

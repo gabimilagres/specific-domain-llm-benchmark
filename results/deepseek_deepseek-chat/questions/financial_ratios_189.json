@@ -1,0 +1,19 @@
+{
+  "question_id": "financial_ratios_189",
+  "category": "financial_ratios",
+  "difficulty": "medium",
+  "company": "Hartwell Consumer Brands",
+  "question": "What is the Return on Equity (ROE) for FY2023?",
+  "ground_truth": "22.6%",
+  "ground_truth_numeric": 22.6,
+  "model_answer": "0.23",
+  "model_answer_numeric": 0.23,
+  "is_correct": false,
+  "numeric_error": 22.37,
+  "latency_seconds": 8.329,
+  "prompt_tokens": 719,
+  "completion_tokens": 287,
+  "cost_usd": 0.00018102000000000003,
+  "error": null,
+  "raw_response": "To calculate the Return on Equity (ROE) for FY2023, we'll follow these steps:\n\n### Step 1: Identify Net Income\nFrom the income statement, the **Net Income for FY2023** is:\n\\[ \\text{Net Income} = \\$376.0 \\text{ million} \\]\n\n### Step 2: Identify Total Equity\nFrom the balance sheet, the **Total Equity for FY2023** is:\n\\[ \\text{Total Equity} = \\$1,664.1 \\text{ million} \\]\n\n### Step 3: Calculate ROE\nThe formula for ROE is:\n\\[ \\text{ROE} = \\frac{\\text{Net Income}}{\\text{Total Equity}} \\]\n\nPlugging in "
+}

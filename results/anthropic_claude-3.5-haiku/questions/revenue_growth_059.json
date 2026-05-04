@@ -1,0 +1,19 @@
+{
+  "question_id": "revenue_growth_059",
+  "category": "revenue_growth",
+  "difficulty": "medium",
+  "company": "Silverline Financial Group",
+  "question": "What was the year-over-year revenue growth from FY2022 to FY2023?",
+  "ground_truth": "11.5%",
+  "ground_truth_numeric": 11.5,
+  "model_answer": "11.6%",
+  "model_answer_numeric": 11.6,
+  "is_correct": true,
+  "numeric_error": 0.1,
+  "latency_seconds": 3.379,
+  "prompt_tokens": 816,
+  "completion_tokens": 199,
+  "cost_usd": 0.0014488,
+  "error": null,
+  "raw_response": "Let's solve this step by step:\n\n1. Identify total annual revenue for FY2022:\n   FY2022 Total Revenue = $1,036.1 million\n\n2. Identify total annual revenue for FY2023:\n   FY2023 Total Revenue = $1,155.7 million\n\n3. Calculate revenue growth:\n   Revenue Growth = (FY2023 Revenue - FY2022 Revenue) / FY2022 Revenue\n   = ($1,155.7 million - $1,036.1 million) / $1,036.1 million\n   = $119.6 million / $1,036.1 million\n   = 0.1155 or 11.55%\n\n4. Round to the nearest tenth of a percent:\n   11.6%\n\nANSWER: 11.6"
+}

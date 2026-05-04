@@ -1,0 +1,19 @@
+{
+  "question_id": "profitability_067",
+  "category": "profitability",
+  "difficulty": "medium",
+  "company": "Atlas Industrial Holdings",
+  "question": "What was the operating margin for FY2023?",
+  "ground_truth": "18.1%",
+  "ground_truth_numeric": 18.1,
+  "model_answer": "18.06%",
+  "model_answer_numeric": 18.06,
+  "is_correct": true,
+  "numeric_error": 0.04,
+  "latency_seconds": 9.61,
+  "prompt_tokens": 438,
+  "completion_tokens": 149,
+  "cost_usd": 0.00010304000000000002,
+  "error": null,
+  "raw_response": "To calculate the operating margin for FY2023, we need to use the following formula:\n\n**Operating Margin = (Operating Income / Revenue) × 100**\n\n### Step 1: Identify the relevant figures\nFrom the income statement:\n- **Operating Income (FY Total)**: $549.4 million  \n- **Revenue (FY Total)**: $3,041.2 million  \n\n### Step 2: Plug the numbers into the formula\nOperating Margin = ($549.4 / $3,041.2) × 100  \n\n### Step 3: Perform the calculation\nOperating Margin = (0.1806) × 100 = 18.06%  \n\n### Final Ans"
+}

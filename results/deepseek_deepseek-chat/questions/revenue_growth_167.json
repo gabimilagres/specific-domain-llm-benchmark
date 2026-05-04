@@ -1,0 +1,19 @@
+{
+  "question_id": "revenue_growth_167",
+  "category": "revenue_growth",
+  "difficulty": "easy",
+  "company": "Cascade Pharmaceuticals",
+  "question": "What was the revenue growth rate from Q1 to Q2 in FY2023?",
+  "ground_truth": "4.5%",
+  "ground_truth_numeric": 4.5,
+  "model_answer": "4.49%",
+  "model_answer_numeric": 4.49,
+  "is_correct": true,
+  "numeric_error": 0.01,
+  "latency_seconds": 8.756,
+  "prompt_tokens": 440,
+  "completion_tokens": 162,
+  "cost_usd": 0.00010696000000000002,
+  "error": null,
+  "raw_response": "To calculate the revenue growth rate from Q1 to Q2 in FY2023, follow these steps:\n\n1. **Identify Q1 and Q2 Revenue:**\n   - Q1 Revenue: $280.7 million  \n   - Q2 Revenue: $293.3 million  \n\n2. **Calculate the Revenue Growth:**  \n   Revenue Growth = Q2 Revenue - Q1 Revenue  \n   Revenue Growth = $293.3 million - $280.7 million = $12.6 million  \n\n3. **Calculate the Revenue Growth Rate:**  \n   Revenue Growth Rate = (Revenue Growth / Q1 Revenue) × 100  \n   Revenue Growth Rate = ($12.6 million / $280.7 m"
+}

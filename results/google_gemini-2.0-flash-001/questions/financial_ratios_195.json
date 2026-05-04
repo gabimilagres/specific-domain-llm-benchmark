@@ -1,0 +1,19 @@
+{
+  "question_id": "financial_ratios_195",
+  "category": "financial_ratios",
+  "difficulty": "easy",
+  "company": "Greenfield Agricultural Inc.",
+  "question": "What is the debt-to-equity ratio for FY2023?",
+  "ground_truth": "0.72",
+  "ground_truth_numeric": 0.72,
+  "model_answer": "0.72",
+  "model_answer_numeric": 0.72,
+  "is_correct": true,
+  "numeric_error": 0.0,
+  "latency_seconds": 1.574,
+  "prompt_tokens": 456,
+  "completion_tokens": 163,
+  "cost_usd": 0.00011080000000000001,
+  "error": null,
+  "raw_response": "Here's the calculation of the debt-to-equity ratio for Greenfield Agricultural Inc. (GFAG) for FY2023:\n\n1.  **Identify Total Liabilities:** From the balance sheet, total liabilities are $739.6 million.\n2.  **Identify Total Equity:** From the balance sheet, total equity is $1,020.7 million.\n3.  **Calculate Debt-to-Equity Ratio:** Divide total liabilities by total equity.\n\nDebt-to-Equity Ratio = Total Liabilities / Total Equity\nDebt-to-Equity Ratio = $739.6 million / $1,020.7 million\nDebt-to-Equit"
+}

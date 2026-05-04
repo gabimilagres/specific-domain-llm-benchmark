@@ -1,0 +1,19 @@
+{
+  "question_id": "profitability_099",
+  "category": "profitability",
+  "difficulty": "easy",
+  "company": "Meridian Technologies Inc.",
+  "question": "What was the gross margin for FY2023?",
+  "ground_truth": "68.2%",
+  "ground_truth_numeric": 68.2,
+  "model_answer": "68.24%",
+  "model_answer_numeric": 68.24,
+  "is_correct": true,
+  "numeric_error": 0.04,
+  "latency_seconds": 13.358,
+  "prompt_tokens": 437,
+  "completion_tokens": 174,
+  "cost_usd": 0.00010990000000000002,
+  "error": null,
+  "raw_response": "To calculate the gross margin for FY2023, we need to use the following formula:\n\n\\[ \\text{Gross Margin} = \\frac{\\text{Gross Profit}}{\\text{Revenue}} \\]\n\nFrom the financial data provided:\n- **Gross Profit for FY2023**: $1,141.2 million\n- **Revenue for FY2023**: $1,672.4 million\n\nNow, plug these values into the formula:\n\n\\[ \\text{Gross Margin} = \\frac{1,141.2}{1,672.4} \\]\n\n\\[ \\text{Gross Margin} = 0.6824 \\]\n\nTo express this as a percentage, multiply by 100:\n\n\\[ \\text{Gross Margin} = 0.6824 \\times "
+}

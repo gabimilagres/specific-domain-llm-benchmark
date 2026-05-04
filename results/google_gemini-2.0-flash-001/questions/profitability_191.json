@@ -1,0 +1,19 @@
+{
+  "question_id": "profitability_191",
+  "category": "profitability",
+  "difficulty": "easy",
+  "company": "Meridian Technologies Inc.",
+  "question": "What was the gross margin for FY2021?",
+  "ground_truth": "68.1%",
+  "ground_truth_numeric": 68.1,
+  "model_answer": "68.06%",
+  "model_answer_numeric": 68.06,
+  "is_correct": true,
+  "numeric_error": 0.04,
+  "latency_seconds": 1.582,
+  "prompt_tokens": 512,
+  "completion_tokens": 141,
+  "cost_usd": 0.00010760000000000001,
+  "error": null,
+  "raw_response": "Here's the calculation of the gross margin for Meridian Technologies Inc. (MRDN) for FY2021:\n\nGross Margin = (Gross Profit / Revenue) * 100\n\nFrom the provided income statement:\nGross Profit (FY Total) = $820.5 million\nRevenue (FY Total) = $1,205.5 million\n\nGross Margin = ($820.5 / $1,205.5) * 100\nGross Margin = 0.6806 * 100\nGross Margin = 68.06%\n\nANSWER: 68.06%\n"
+}

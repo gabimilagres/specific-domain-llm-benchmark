@@ -1,0 +1,19 @@
+{
+  "question_id": "financial_ratios_115",
+  "category": "financial_ratios",
+  "difficulty": "medium",
+  "company": "Pinnacle Healthcare Systems",
+  "question": "What is the Return on Equity (ROE) for FY2023?",
+  "ground_truth": "26.3%",
+  "ground_truth_numeric": 26.3,
+  "model_answer": "26.27%",
+  "model_answer_numeric": 26.27,
+  "is_correct": true,
+  "numeric_error": 0.03,
+  "latency_seconds": 3.885,
+  "prompt_tokens": 792,
+  "completion_tokens": 216,
+  "cost_usd": 0.0014976,
+  "error": null,
+  "raw_response": "Let's calculate the Return on Equity (ROE) step by step:\n\n1. Identify Net Income:\n   From the Income Statement, Net Income for FY2023 = $320.7 million\n\n2. Identify Total Shareholders' Equity:\n   From the Balance Sheet, Total Equity = $1,221.4 million\n\n3. Calculate Return on Equity (ROE):\n   ROE = Net Income ÷ Total Shareholders' Equity\n   ROE = $320.7 million ÷ $1,221.4 million\n   ROE = 0.2627 or 26.27%\n\n4. Verify calculation:\n   - Net Income is the numerator ✓\n   - Total Shareholders' Equity is"
+}

@@ -1,0 +1,19 @@
+{
+  "question_id": "revenue_growth_123",
+  "category": "revenue_growth",
+  "difficulty": "easy",
+  "company": "Starboard Logistics Inc.",
+  "question": "What was the revenue growth rate from Q1 to Q2 in FY2022?",
+  "ground_truth": "6.1%",
+  "ground_truth_numeric": 6.1,
+  "model_answer": "6.07%assistant",
+  "model_answer_numeric": 6.07,
+  "is_correct": true,
+  "numeric_error": 0.03,
+  "latency_seconds": 29.192,
+  "prompt_tokens": 483,
+  "completion_tokens": 512,
+  "cost_usd": 0.00017708,
+  "error": null,
+  "raw_response": "## Thinking\n\nAlright, let's figure out the revenue growth rate from Q1 to Q2 for Starboard Logistics Inc. in FY2022. First, I need to find the revenue numbers for these two quarters. Looking at the data, Q1 revenue is $749.6 million and Q2 revenue is $795.1 million. \n\nNow, I need to calculate the difference between these two revenues to see how much it grew. So, I'll subtract the Q1 revenue from the Q2 revenue: $795.1 million minus $749.6 million. Let me do the math... Okay, that gives me $45.5 "
+}

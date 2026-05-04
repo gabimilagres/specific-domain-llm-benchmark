@@ -1,0 +1,19 @@
+{
+  "question_id": "profitability_156",
+  "category": "profitability",
+  "difficulty": "easy",
+  "company": "Bluewater Maritime Holdings",
+  "question": "What was the gross margin for FY2021?",
+  "ground_truth": "33.4%",
+  "ground_truth_numeric": 33.4,
+  "model_answer": "Here's the calculation",
+  "model_answer_numeric": null,
+  "is_correct": false,
+  "numeric_error": null,
+  "latency_seconds": 1.48,
+  "prompt_tokens": 521,
+  "completion_tokens": 5,
+  "cost_usd": 5.41e-05,
+  "error": null,
+  "raw_response": "Here's the calculation"
+}

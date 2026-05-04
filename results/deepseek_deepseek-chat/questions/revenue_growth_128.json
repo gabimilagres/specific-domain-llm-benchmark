@@ -1,0 +1,19 @@
+{
+  "question_id": "revenue_growth_128",
+  "category": "revenue_growth",
+  "difficulty": "medium",
+  "company": "Cascade Pharmaceuticals",
+  "question": "What was the year-over-year revenue growth from FY2022 to FY2023?",
+  "ground_truth": "23.6%",
+  "ground_truth_numeric": 23.6,
+  "model_answer": "23.55%",
+  "model_answer_numeric": 23.55,
+  "is_correct": true,
+  "numeric_error": 0.05,
+  "latency_seconds": 18.258,
+  "prompt_tokens": 734,
+  "completion_tokens": 285,
+  "cost_usd": 0.00018256000000000001,
+  "error": null,
+  "raw_response": "To calculate the year-over-year revenue growth from FY2022 to FY2023, follow these steps:\n\n1. **Identify the total revenue for FY2022 and FY2023:**\n   - FY2022 Total Revenue: $947.1 million\n   - FY2023 Total Revenue: $1,170.2 million\n\n2. **Calculate the difference in revenue between FY2023 and FY2022:**\n   \\[\n   \\text{Revenue Difference} = \\text{FY2023 Revenue} - \\text{FY2022 Revenue}\n   \\]\n   \\[\n   \\text{Revenue Difference} = \\$1,170.2 \\text{ million} - \\$947.1 \\text{ million} = \\$223.1 \\text{ "
+}

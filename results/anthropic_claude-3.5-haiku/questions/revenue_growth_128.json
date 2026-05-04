@@ -1,0 +1,19 @@
+{
+  "question_id": "revenue_growth_128",
+  "category": "revenue_growth",
+  "difficulty": "medium",
+  "company": "Cascade Pharmaceuticals",
+  "question": "What was the year-over-year revenue growth from FY2022 to FY2023?",
+  "ground_truth": "23.6%",
+  "ground_truth_numeric": 23.6,
+  "model_answer": "23.56%",
+  "model_answer_numeric": 23.56,
+  "is_correct": true,
+  "numeric_error": 0.04,
+  "latency_seconds": 3.789,
+  "prompt_tokens": 814,
+  "completion_tokens": 228,
+  "cost_usd": 0.0015632,
+  "error": null,
+  "raw_response": "Let's solve this step by step:\n\n1. Identify total annual revenue for each fiscal year:\n- FY2022 total revenue: $947.1 million\n- FY2023 total revenue: $1,170.2 million\n\n2. Calculate the revenue growth:\n- Absolute dollar growth: $1,170.2 million - $947.1 million = $223.1 million\n- Percentage growth calculation:\n   ($1,170.2 million - $947.1 million) ÷ $947.1 million × 100 = 23.56%\n\n3. Verify the calculation:\n- ($1,170.2 ÷ $947.1 - 1) × 100 = 23.56%\n\n4. Round to two decimal places: 23.56%\n\nTherefor"
+}

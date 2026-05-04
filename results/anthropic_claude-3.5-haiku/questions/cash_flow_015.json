@@ -1,0 +1,19 @@
+{
+  "question_id": "cash_flow_015",
+  "category": "cash_flow",
+  "difficulty": "medium",
+  "company": "Starboard Logistics Inc.",
+  "question": "What is the free cash flow for FY2023?",
+  "ground_truth": "$205.5 million",
+  "ground_truth_numeric": 205.5,
+  "model_answer": "$205.5 million",
+  "model_answer_numeric": 205.5,
+  "is_correct": true,
+  "numeric_error": 0.0,
+  "latency_seconds": 3.525,
+  "prompt_tokens": 377,
+  "completion_tokens": 153,
+  "cost_usd": 0.0009136000000000001,
+  "error": null,
+  "raw_response": "Let's calculate the free cash flow step by step:\n\n1. Free Cash Flow (FCF) is typically calculated as:\n   Operating Cash Flow - Capital Expenditures\n\n2. From the cash flow statement:\n   - Operating Cash Flow: $553.1 million\n   - Capital Expenditures: ($347.6) million\n\n3. Calculation:\n   $553.1 million - $347.6 million = $205.5 million\n\n4. Verification:\n   - Includes core operating cash generation\n   - Subtracts investments in fixed assets\n   - Represents cash available after maintaining current b"
+}

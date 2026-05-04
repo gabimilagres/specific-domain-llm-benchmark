@@ -1,0 +1,19 @@
+{
+  "question_id": "profitability_198",
+  "category": "profitability",
+  "difficulty": "easy",
+  "company": "Greenfield Agricultural Inc.",
+  "question": "What was the gross margin for FY2023?",
+  "ground_truth": "35.2%",
+  "ground_truth_numeric": 35.2,
+  "model_answer": "35.27%assistant",
+  "model_answer_numeric": 35.27,
+  "is_correct": true,
+  "numeric_error": 0.07,
+  "latency_seconds": 27.914,
+  "prompt_tokens": 476,
+  "completion_tokens": 512,
+  "cost_usd": 0.00016932,
+  "error": null,
+  "raw_response": "## Thinking\n\nAlright, let's figure out the gross margin for Greenfield Agricultural Inc. for the fiscal year 2023. First, I need to understand what gross margin actually is. It's basically the percentage of revenue that remains after accounting for the cost of goods sold. So, to find it, I'll take the gross profit and divide it by the revenue, then multiply by 100 to get a percentage.\n\nNow, let's see what numbers I have. The gross profit for the year is $654.8 million, and the total revenue is $"
+}

@@ -1,0 +1,19 @@
+{
+  "question_id": "financial_ratios_169",
+  "category": "financial_ratios",
+  "difficulty": "easy",
+  "company": "Redwood Retail Partners",
+  "question": "What is the debt-to-equity ratio for FY2023?",
+  "ground_truth": "1.40",
+  "ground_truth_numeric": 1.4,
+  "model_answer": "1.40",
+  "model_answer_numeric": 1.4,
+  "is_correct": true,
+  "numeric_error": 0.0,
+  "latency_seconds": 1.59,
+  "prompt_tokens": 453,
+  "completion_tokens": 156,
+  "cost_usd": 0.00010770000000000002,
+  "error": null,
+  "raw_response": "Here's the calculation of the debt-to-equity ratio for Redwood Retail Partners (RWRP) for FY2023:\n\n1.  **Identify Total Debt:**\n    *   Total Liabilities = $930.1 million\n\n2.  **Identify Total Equity:**\n    *   Total Equity = $665.4 million\n\n3.  **Calculate Debt-to-Equity Ratio:**\n    *   Debt-to-Equity Ratio = Total Debt / Total Equity\n    *   Debt-to-Equity Ratio = $930.1 million / $665.4 million\n    *   Debt-to-Equity Ratio = 1.3977\n\nANSWER: 1.40\n"
+}

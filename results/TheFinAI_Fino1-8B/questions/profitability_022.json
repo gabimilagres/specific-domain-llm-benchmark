@@ -1,0 +1,19 @@
+{
+  "question_id": "profitability_022",
+  "category": "profitability",
+  "difficulty": "easy",
+  "company": "Atlas Industrial Holdings",
+  "question": "What was the gross margin for FY2021?",
+  "ground_truth": "36.9%",
+  "ground_truth_numeric": 36.9,
+  "model_answer": "36.9%assistant",
+  "model_answer_numeric": 36.9,
+  "is_correct": true,
+  "numeric_error": 0.0,
+  "latency_seconds": 28.665,
+  "prompt_tokens": 479,
+  "completion_tokens": 512,
+  "cost_usd": 0.00017388,
+  "error": null,
+  "raw_response": "## Thinking\n\nAlright, let's figure out the gross margin for FY2021. First, I need to understand what gross margin actually is. It's basically the percentage of revenue that remains after accounting for the cost of goods sold. So, to get this, I'll need the revenue and the cost of goods sold.\n\nLooking at the data, the total revenue for the year is $2,821.6 million. That's a pretty big number! Now, the cost of revenue, which is the same as the cost of goods sold, is $1,780.8 million. Got it.\n\nNext"
+}

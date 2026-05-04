@@ -1,0 +1,19 @@
+{
+  "question_id": "financial_ratios_090",
+  "category": "financial_ratios",
+  "difficulty": "medium",
+  "company": "Ironclad Defense Systems",
+  "question": "What is the Return on Equity (ROE) for FY2023?",
+  "ground_truth": "25.9%",
+  "ground_truth_numeric": 25.9,
+  "model_answer": "25.92%",
+  "model_answer_numeric": 25.92,
+  "is_correct": true,
+  "numeric_error": 0.02,
+  "latency_seconds": 13.518,
+  "prompt_tokens": 719,
+  "completion_tokens": 203,
+  "cost_usd": 0.00015750000000000003,
+  "error": null,
+  "raw_response": "To calculate the Return on Equity (ROE) for FY2023, we use the formula:\n\n\\[ \\text{ROE} = \\frac{\\text{Net Income}}{\\text{Total Equity}} \\]\n\n### Step 1: Identify Net Income\nFrom the Income Statement, the Net Income for FY2023 is **$373.6 million**.\n\n### Step 2: Identify Total Equity\nFrom the Balance Sheet, the Total Equity for FY2023 is **$1,441.2 million**.\n\n### Step 3: Calculate ROE\n\\[ \\text{ROE} = \\frac{\\$373.6 \\text{ million}}{\\$1,441.2 \\text{ million}} \\]\n\n\\[ \\text{ROE} = 0.2592 \\]\n\n### Step "
+}

@@ -1,0 +1,19 @@
+{
+  "question_id": "profitability_179",
+  "category": "profitability",
+  "difficulty": "easy",
+  "company": "Starboard Logistics Inc.",
+  "question": "What was the gross margin for FY2022?",
+  "ground_truth": "29.2%",
+  "ground_truth_numeric": 29.2,
+  "model_answer": "29.2%assistant",
+  "model_answer_numeric": 29.2,
+  "is_correct": true,
+  "numeric_error": 0.0,
+  "latency_seconds": 28.449,
+  "prompt_tokens": 476,
+  "completion_tokens": 512,
+  "cost_usd": 0.00017257,
+  "error": null,
+  "raw_response": "## Thinking\n\nAlright, let's figure out the gross margin for Starboard Logistics Inc. for the year FY2022. First, I need to understand what gross margin actually is. It's basically the percentage of revenue that remains after accounting for the cost of goods sold, right? So, to find it, I'll need the revenue and the cost of revenue numbers.\n\nLooking at the data, the total revenue for the year is $3,290.6 million. That's quite a bit of money! Now, the cost of revenue, which is also known as the co"
+}

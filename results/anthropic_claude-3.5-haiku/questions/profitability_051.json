@@ -1,0 +1,19 @@
+{
+  "question_id": "profitability_051",
+  "category": "profitability",
+  "difficulty": "medium",
+  "company": "Greenfield Agricultural Inc.",
+  "question": "What was the operating margin for FY2023?",
+  "ground_truth": "17.1%",
+  "ground_truth_numeric": 17.1,
+  "model_answer": "17.13%",
+  "model_answer_numeric": 17.13,
+  "is_correct": true,
+  "numeric_error": 0.03,
+  "latency_seconds": 3.9,
+  "prompt_tokens": 485,
+  "completion_tokens": 195,
+  "cost_usd": 0.001168,
+  "error": null,
+  "raw_response": "Let's solve this step by step:\n\n1. Operating Margin Formula:\nOperating Margin = (Operating Income ÷ Revenue) × 100%\n\n2. Identify Key Values from FY2023 Total:\n- Operating Income: $318.3 million\n- Revenue: $1,858.5 million\n\n3. Calculate Operating Margin:\n($318.3 million ÷ $1,858.5 million) × 100% = 0.1713 × 100% = 17.13%\n\n4. Verify Calculation:\n- Operating Income: $318.3 million ✓\n- Revenue: $1,858.5 million ✓\n- Percentage calculation checks out ✓\n\n5. Round to Two Decimal Places:\n17.13%\n\nANSWER: "
+}

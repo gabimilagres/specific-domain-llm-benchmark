@@ -1,0 +1,19 @@
+{
+  "question_id": "revenue_growth_176",
+  "category": "revenue_growth",
+  "difficulty": "medium",
+  "company": "Pacific Coast Energy Corp.",
+  "question": "What was the year-over-year revenue growth from FY2022 to FY2023?",
+  "ground_truth": "5.0%",
+  "ground_truth_numeric": 5.0,
+  "model_answer": "5.0%",
+  "model_answer_numeric": 5.0,
+  "is_correct": true,
+  "numeric_error": 0.0,
+  "latency_seconds": 3.242,
+  "prompt_tokens": 828,
+  "completion_tokens": 200,
+  "cost_usd": 0.0014624,
+  "error": null,
+  "raw_response": "Let's solve this step by step:\n\n1. Identify total annual revenue for FY2022:\n   FY2022 Total Revenue = $3,584.7 million\n\n2. Identify total annual revenue for FY2023:\n   FY2023 Total Revenue = $3,764.2 million\n\n3. Calculate the revenue growth:\n   Revenue Growth = (FY2023 Revenue - FY2022 Revenue) / FY2022 Revenue\n   = ($3,764.2 million - $3,584.7 million) / $3,584.7 million\n   = $179.5 million / $3,584.7 million\n   = 0.0501 or 5.01%\n\n4. Round to the nearest tenth of a percent:\n   5.0%\n\nANSWER: 5."
+}

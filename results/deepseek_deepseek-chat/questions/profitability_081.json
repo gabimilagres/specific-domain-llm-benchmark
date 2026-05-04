@@ -1,0 +1,19 @@
+{
+  "question_id": "profitability_081",
+  "category": "profitability",
+  "difficulty": "easy",
+  "company": "Starboard Logistics Inc.",
+  "question": "What was the gross margin for FY2021?",
+  "ground_truth": "30.1%",
+  "ground_truth_numeric": 30.1,
+  "model_answer": "30.08%",
+  "model_answer_numeric": 30.08,
+  "is_correct": true,
+  "numeric_error": 0.02,
+  "latency_seconds": 13.472,
+  "prompt_tokens": 437,
+  "completion_tokens": 183,
+  "cost_usd": 0.00011242000000000001,
+  "error": null,
+  "raw_response": "To calculate the gross margin for FY2021, follow these steps:\n\n1. **Identify the relevant figures:**\n   - **Revenue (FY Total):** $3,105.6 million  \n   - **Cost of Revenue (FY Total):** $2,171.5 million  \n\n2. **Calculate Gross Profit:**  \n   Gross Profit = Revenue - Cost of Revenue  \n   Gross Profit = $3,105.6 million - $2,171.5 million = $934.1 million  \n\n3. **Calculate Gross Margin:**  \n   Gross Margin = (Gross Profit / Revenue) × 100  \n   Gross Margin = ($934.1 million / $3,105.6 million) × 1"
+}

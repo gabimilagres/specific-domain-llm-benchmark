@@ -1,0 +1,19 @@
+{
+  "question_id": "multi_step_188",
+  "category": "multi_step",
+  "difficulty": "hard",
+  "company": "Starboard Logistics Inc.",
+  "question": "If Q4 revenue continues to grow at the same year-over-year rate observed between FY2022 and FY2023, what would the projected Q4 FY2024 revenue be?",
+  "ground_truth": "$1094.8 million",
+  "ground_truth_numeric": 1094.8,
+  "model_answer": "$1,094.7 million",
+  "model_answer_numeric": 1094.7,
+  "is_correct": true,
+  "numeric_error": 0.1,
+  "latency_seconds": 3.766,
+  "prompt_tokens": 847,
+  "completion_tokens": 239,
+  "cost_usd": 0.0016336,
+  "error": null,
+  "raw_response": "Let's solve this step by step:\n\n1. Identify Q4 revenue for FY2022 and FY2023:\n   - FY2022 Q4 Revenue: $909.2 million\n   - FY2023 Q4 Revenue: $997.7 million\n\n2. Calculate the year-over-year growth rate for Q4:\n   - Absolute increase: $997.7 - $909.2 = $88.5 million\n   - Percentage growth: ($88.5 million / $909.2 million) × 100 = 9.73%\n\n3. Project Q4 revenue for FY2024:\n   - FY2023 Q4 Revenue: $997.7 million\n   - Growth rate: 9.73%\n   - Projected FY2024 Q4 Revenue: $997.7 million × (1 + 0.0973) = "
+}

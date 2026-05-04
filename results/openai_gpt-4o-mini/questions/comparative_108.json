@@ -1,0 +1,19 @@
+{
+  "question_id": "comparative_108",
+  "category": "comparative",
+  "difficulty": "easy",
+  "company": "Summit Mining Corporation",
+  "question": "Which segment had the highest total revenue in FY2023, and what was the amount?",
+  "ground_truth": "Copper: $1145.8 million",
+  "ground_truth_numeric": 1145.8,
+  "model_answer": "$1,145.8 million",
+  "model_answer_numeric": 1145.8,
+  "is_correct": true,
+  "numeric_error": 0.0,
+  "latency_seconds": 4.961,
+  "prompt_tokens": 289,
+  "completion_tokens": 415,
+  "cost_usd": 0.00029235,
+  "error": null,
+  "raw_response": "To determine which segment had the highest total revenue in FY2023 for Summit Mining Corporation (SMMC), we will analyze the total revenue for each segment as provided in the data.\n\n1. **Copper Segment Revenue**:\n   - Q1: $286.8 million\n   - Q2: $290.5 million\n   - Q3: $297.2 million\n   - Q4: $271.3 million\n   - **Total for Copper**: \n     \\[\n     286.8 + 290.5 + 297.2 + 271.3 = 1,145.8 \\text{ million}\n     \\]\n\n2. **Lithium Segment Revenue**:\n   - Q1: $169.9 million\n   - Q2: $179.6 million\n   - "
+}

@@ -1,0 +1,19 @@
+{
+  "question_id": "profitability_116",
+  "category": "profitability",
+  "difficulty": "easy",
+  "company": "Cascade Pharmaceuticals",
+  "question": "What was the gross margin for FY2022?",
+  "ground_truth": "74.9%",
+  "ground_truth_numeric": 74.9,
+  "model_answer": "74.9%",
+  "model_answer_numeric": 74.9,
+  "is_correct": true,
+  "numeric_error": 0.0,
+  "latency_seconds": 3.979,
+  "prompt_tokens": 444,
+  "completion_tokens": 263,
+  "cost_usd": 4.242e-05,
+  "error": null,
+  "raw_response": "To calculate the gross margin for FY2022, we need to follow these steps:\n\n1. Calculate the gross profit for FY2022.\n2. Calculate the revenue for FY2022.\n3. Calculate the gross margin percentage.\n\nStep 1: Calculate the gross profit for FY2022.\nGross Profit = $174.2 (Q1) + $179.5 (Q2) + $176.8 (Q3) + $179.3 (Q4)\nGross Profit = $709.8\n\nStep 2: Calculate the revenue for FY2022.\nRevenue = $232.6 (Q1) + $239.7 (Q2) + $234.1 (Q3) + $240.7 (Q4)\nRevenue = $947.1\n\nStep 3: Calculate the gross margin percen"
+}

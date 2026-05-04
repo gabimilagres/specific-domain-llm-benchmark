@@ -1,0 +1,19 @@
+{
+  "question_id": "revenue_growth_034",
+  "category": "revenue_growth",
+  "difficulty": "easy",
+  "company": "Greenfield Agricultural Inc.",
+  "question": "What was the revenue growth rate from Q1 to Q2 in FY2021?",
+  "ground_truth": "71.7%",
+  "ground_truth_numeric": 71.7,
+  "model_answer": "71.65%",
+  "model_answer_numeric": 71.65,
+  "is_correct": true,
+  "numeric_error": 0.05,
+  "latency_seconds": 13.109,
+  "prompt_tokens": 444,
+  "completion_tokens": 219,
+  "cost_usd": 0.00012348,
+  "error": null,
+  "raw_response": "To calculate the revenue growth rate from Q1 to Q2 in FY2021, follow these steps:\n\n1. Identify the revenue for Q1 and Q2:\n   - Q1 Revenue: $282.9 million\n   - Q2 Revenue: $485.6 million\n\n2. Calculate the difference in revenue between Q2 and Q1:\n   \\[\n   \\text{Revenue Difference} = \\text{Q2 Revenue} - \\text{Q1 Revenue} = 485.6 - 282.9 = 202.7 \\text{ million}\n   \\]\n\n3. Calculate the revenue growth rate using the formula:\n   \\[\n   \\text{Growth Rate} = \\left( \\frac{\\text{Revenue Difference}}{\\text{Q"
+}

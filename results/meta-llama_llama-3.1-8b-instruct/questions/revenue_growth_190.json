@@ -1,0 +1,19 @@
+{
+  "question_id": "revenue_growth_190",
+  "category": "revenue_growth",
+  "difficulty": "medium",
+  "company": "Bluewater Maritime Holdings",
+  "question": "What was the year-over-year revenue growth from FY2021 to FY2022?",
+  "ground_truth": "2.4%",
+  "ground_truth_numeric": 2.4,
+  "model_answer": "$63.8 million",
+  "model_answer_numeric": 63.8,
+  "is_correct": false,
+  "numeric_error": 61.4,
+  "latency_seconds": 3.957,
+  "prompt_tokens": 758,
+  "completion_tokens": 245,
+  "cost_usd": 6.0179999999999996e-05,
+  "error": null,
+  "raw_response": "To calculate the year-over-year revenue growth from FY2021 to FY2022, we need to find the difference in revenue between the two years and then divide it by the revenue of FY2021.\n\nStep 1: Find the revenue of FY2021 and FY2022.\nFY2021 Revenue = $2,610.7 million\nFY2022 Revenue = $2,674.5 million\n\nStep 2: Find the difference in revenue between FY2022 and FY2021.\nDifference in Revenue = FY2022 Revenue - FY2021 Revenue\n= $2,674.5 million - $2,610.7 million\n= $63.8 million\n\nStep 3: Calculate the year-"
+}

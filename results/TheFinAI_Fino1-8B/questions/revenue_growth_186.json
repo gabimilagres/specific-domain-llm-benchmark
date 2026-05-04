@@ -1,0 +1,19 @@
+{
+  "question_id": "revenue_growth_186",
+  "category": "revenue_growth",
+  "difficulty": "easy",
+  "company": "Horizon Real Estate Trust",
+  "question": "What was the revenue growth rate from Q1 to Q2 in FY2021?",
+  "ground_truth": "1.2%",
+  "ground_truth_numeric": 1.2,
+  "model_answer": "1.25%.",
+  "model_answer_numeric": 1.25,
+  "is_correct": true,
+  "numeric_error": 0.05,
+  "latency_seconds": 29.437,
+  "prompt_tokens": 479,
+  "completion_tokens": 512,
+  "cost_usd": 0.00017856,
+  "error": null,
+  "raw_response": "## Thinking\n\nAlright, let's figure out the revenue growth rate from Q1 to Q2 in FY2021. First, I need to find the revenue numbers for both quarters. Looking at the data, Q1 revenue is $152.6 million and Q2 revenue is $154.5 million. \n\nNow, I need to calculate the difference between these two revenues to see how much it grew. So, I'll subtract the Q1 revenue from the Q2 revenue: $154.5 million minus $152.6 million. That gives me $1.9 million. \n\nNext, I'll calculate the growth rate. I know I need "
+}

@@ -1,0 +1,19 @@
+{
+  "question_id": "comparative_006",
+  "category": "comparative",
+  "difficulty": "easy",
+  "company": "Meridian Technologies Inc.",
+  "question": "Which segment had the highest total revenue in FY2023, and what was the amount?",
+  "ground_truth": "Cloud Platform: $928.6 million",
+  "ground_truth_numeric": 928.6,
+  "model_answer": "$928.6 million",
+  "model_answer_numeric": 928.6,
+  "is_correct": true,
+  "numeric_error": 0.0,
+  "latency_seconds": 3.157,
+  "prompt_tokens": 293,
+  "completion_tokens": 180,
+  "cost_usd": 2.8379999999999996e-05,
+  "error": null,
+  "raw_response": "To determine which segment had the highest total revenue in FY2023, let's analyze the data step by step:\n\n1. Identify the total revenue for each segment:\n   - Cloud Platform: $928.6 million\n   - Data Analytics: $511.5 million\n   - Professional Services: $232.3 million\n\n2. Compare the total revenue for each segment to find the highest amount:\n   - Cloud Platform: $928.6 million\n   - Data Analytics: $511.5 million\n   - Professional Services: $232.3 million\n\n3. Determine the segment with the highes"
+}

@@ -1,0 +1,19 @@
+{
+  "question_id": "comparative_077",
+  "category": "comparative",
+  "difficulty": "easy",
+  "company": "Silverline Financial Group",
+  "question": "Which segment had the highest total revenue in FY2023, and what was the amount?",
+  "ground_truth": "Wealth Management: $463.5 million",
+  "ground_truth_numeric": 463.5,
+  "model_answer": "Wealth Management, $463.5 million",
+  "model_answer_numeric": 463.5,
+  "is_correct": true,
+  "numeric_error": 0.0,
+  "latency_seconds": 7.28,
+  "prompt_tokens": 283,
+  "completion_tokens": 278,
+  "cost_usd": 0.00011746,
+  "error": null,
+  "raw_response": "To determine which segment had the highest total revenue in FY2023, let's analyze the data step by step:\n\n1. **Wealth Management**:  \n   Total Revenue = $110.7 (Q1) + $113.9 (Q2) + $114.3 (Q3) + $124.6 (Q4) = **$463.5 million** (as given in the table).\n\n2. **Commercial Lending**:  \n   Total Revenue = $112.6 (Q1) + $114.6 (Q2) + $113.0 (Q3) + $119.9 (Q4) = **$460.1 million** (as given in the table).\n\n3. **Insurance**:  \n   Total Revenue = $60.3 (Q1) + $54.8 (Q2) + $58.2 (Q3) + $58.8 (Q4) = **$232"
+}

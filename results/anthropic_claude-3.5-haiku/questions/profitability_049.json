@@ -1,0 +1,19 @@
+{
+  "question_id": "profitability_049",
+  "category": "profitability",
+  "difficulty": "easy",
+  "company": "Pacific Coast Energy Corp.",
+  "question": "What was the gross margin for FY2021?",
+  "ground_truth": "41.3%",
+  "ground_truth_numeric": 41.3,
+  "model_answer": "41.29%",
+  "model_answer_numeric": 41.29,
+  "is_correct": true,
+  "numeric_error": 0.01,
+  "latency_seconds": 3.21,
+  "prompt_tokens": 487,
+  "completion_tokens": 183,
+  "cost_usd": 0.0011216,
+  "error": null,
+  "raw_response": "Let's solve this step by step:\n\n1. Gross Margin is calculated by dividing Gross Profit by Revenue\n\n2. From the data:\n   - Total Revenue for FY2021: $3,417.4 million\n   - Total Gross Profit for FY2021: $1,411.1 million\n\n3. Gross Margin Calculation:\n   Gross Margin = (Gross Profit ÷ Revenue) × 100%\n   = ($1,411.1 million ÷ $3,417.4 million) × 100%\n   = 0.4129 × 100%\n   = 41.29%\n\n4. Rounding to two decimal places: 41.29%\n\nANSWER: 41.29%"
+}

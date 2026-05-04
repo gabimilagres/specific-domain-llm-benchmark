@@ -1,0 +1,19 @@
+{
+  "question_id": "cash_flow_066",
+  "category": "cash_flow",
+  "difficulty": "medium",
+  "company": "Silverline Financial Group",
+  "question": "What is the free cash flow for FY2023?",
+  "ground_truth": "$248.6 million",
+  "ground_truth_numeric": 248.6,
+  "model_answer": "$248.6 million",
+  "model_answer_numeric": 248.6,
+  "is_correct": true,
+  "numeric_error": 0.0,
+  "latency_seconds": 3.429,
+  "prompt_tokens": 336,
+  "completion_tokens": 217,
+  "cost_usd": 0.0001806,
+  "error": null,
+  "raw_response": "To calculate the free cash flow (FCF) for Silverline Financial Group (SLFG) for FY2023, we will follow these steps:\n\n1. **Identify Operating Cash Flow**: This is provided in the cash flow statement.\n   - Operating Cash Flow = $310.1 million\n\n2. **Identify Capital Expenditures**: This is also provided in the cash flow statement.\n   - Capital Expenditures = ($61.5 million)\n\n3. **Calculate Free Cash Flow**: The formula for free cash flow is:\n   \\[\n   \\text{Free Cash Flow} = \\text{Operating Cash Flo"
+}

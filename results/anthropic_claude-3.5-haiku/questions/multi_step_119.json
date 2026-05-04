@@ -1,0 +1,19 @@
+{
+  "question_id": "multi_step_119",
+  "category": "multi_step",
+  "difficulty": "hard",
+  "company": "Atlas Industrial Holdings",
+  "question": "If Q4 revenue continues to grow at the same year-over-year rate observed between FY2022 and FY2023, what would the projected Q4 FY2024 revenue be?",
+  "ground_truth": "$717.8 million",
+  "ground_truth_numeric": 717.8,
+  "model_answer": "$717.5 million",
+  "model_answer_numeric": 717.5,
+  "is_correct": true,
+  "numeric_error": 0.3,
+  "latency_seconds": 3.607,
+  "prompt_tokens": 843,
+  "completion_tokens": 232,
+  "cost_usd": 0.0016024000000000001,
+  "error": null,
+  "raw_response": "Let's solve this step by step:\n\n1. Identify Q4 revenue for FY2022:\n   Q4 FY2022 Revenue = $756.3 million\n\n2. Identify Q4 revenue for FY2023:\n   Q4 FY2023 Revenue = $736.8 million\n\n3. Calculate the year-over-year revenue change:\n   Revenue Change = $736.8 million - $756.3 million = -$19.5 million\n   Percentage Change = (-$19.5 million / $756.3 million) × 100 = -2.58%\n\n4. Project Q4 FY2024 revenue by applying the same percentage change:\n   Projected Q4 FY2024 Revenue = $736.8 million × (1 - 0.0258"
+}

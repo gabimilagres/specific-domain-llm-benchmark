@@ -1,0 +1,19 @@
+{
+  "question_id": "profitability_041",
+  "category": "profitability",
+  "difficulty": "medium",
+  "company": "Bluewater Maritime Holdings",
+  "question": "What was the operating margin for FY2023?",
+  "ground_truth": "13.3%",
+  "ground_truth_numeric": 13.3,
+  "model_answer": "13.29%assistant",
+  "model_answer_numeric": 13.29,
+  "is_correct": true,
+  "numeric_error": 0.01,
+  "latency_seconds": 28.175,
+  "prompt_tokens": 476,
+  "completion_tokens": 512,
+  "cost_usd": 0.00017091,
+  "error": null,
+  "raw_response": "## Thinking\n\nAlright, let's figure out the operating margin for Bluewater Maritime Holdings for the entire year FY2023. First, I need to understand what operating margin is. It's basically the percentage of revenue that remains after covering operating costs, but before accounting for interest and taxes. So, I'll need the operating income and revenue for this calculation.\n\nOkay, let's find those numbers. The operating income for the year is $373.9 million, and the total revenue is $2,817.0 milli"
+}

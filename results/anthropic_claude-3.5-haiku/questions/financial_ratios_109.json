@@ -1,0 +1,19 @@
+{
+  "question_id": "financial_ratios_109",
+  "category": "financial_ratios",
+  "difficulty": "easy",
+  "company": "Pinnacle Healthcare Systems",
+  "question": "What is the current ratio for FY2023?",
+  "ground_truth": "2.03",
+  "ground_truth_numeric": 2.03,
+  "model_answer": "2.03",
+  "model_answer_numeric": 2.03,
+  "is_correct": true,
+  "numeric_error": 0.0,
+  "latency_seconds": 2.934,
+  "prompt_tokens": 462,
+  "completion_tokens": 164,
+  "cost_usd": 0.0010256,
+  "error": null,
+  "raw_response": "Let's solve this step by step:\n\n1. Current Ratio Formula:\n   Current Ratio = Total Current Assets ÷ Total Current Liabilities\n\n2. Identify the values from the balance sheet:\n   - Total Current Assets: $835.3 million\n   - Total Current Liabilities: $410.7 million\n\n3. Calculate the Current Ratio:\n   $835.3 million ÷ $410.7 million = 2.03\n\n4. Verify the calculation:\n   2.03 indicates that for every $1 of current liabilities, the company has $2.03 in current assets, which suggests strong short-term "
+}

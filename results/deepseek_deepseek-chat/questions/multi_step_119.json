@@ -1,0 +1,19 @@
+{
+  "question_id": "multi_step_119",
+  "category": "multi_step",
+  "difficulty": "hard",
+  "company": "Atlas Industrial Holdings",
+  "question": "If Q4 revenue continues to grow at the same year-over-year rate observed between FY2022 and FY2023, what would the projected Q4 FY2024 revenue be?",
+  "ground_truth": "$717.8 million",
+  "ground_truth_numeric": 717.8,
+  "model_answer": "$717.8 million",
+  "model_answer_numeric": 717.8,
+  "is_correct": true,
+  "numeric_error": 0.0,
+  "latency_seconds": 11.216,
+  "prompt_tokens": 765,
+  "completion_tokens": 415,
+  "cost_usd": 0.00022330000000000003,
+  "error": null,
+  "raw_response": "To project the Q4 FY2024 revenue, we'll follow these steps:\n\n### Step 1: Calculate the Year-over-Year (YoY) Growth Rate for Q4 Revenue\nFirst, we compare Q4 FY2023 revenue to Q4 FY2022 revenue to find the growth rate.\n\n- Q4 FY2022 Revenue: $756.3 million  \n- Q4 FY2023 Revenue: $736.8 million  \n\nThe growth rate is calculated as:  \n\\[ \\text{Growth Rate} = \\left( \\frac{\\text{Q4 FY2023 Revenue} - \\text{Q4 FY2022 Revenue}}{\\text{Q4 FY2022 Revenue}} \\right) \\times 100 \\]  \n\\[ \\text{Growth Rate} = \\left"
+}

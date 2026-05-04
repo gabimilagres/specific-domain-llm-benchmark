@@ -1,0 +1,19 @@
+{
+  "question_id": "financial_ratios_020",
+  "category": "financial_ratios",
+  "difficulty": "medium",
+  "company": "Starboard Logistics Inc.",
+  "question": "What is the Return on Equity (ROE) for FY2023?",
+  "ground_truth": "12.1%",
+  "ground_truth_numeric": 12.1,
+  "model_answer": "12.1%",
+  "model_answer_numeric": 12.1,
+  "is_correct": true,
+  "numeric_error": 0.0,
+  "latency_seconds": 4.38,
+  "prompt_tokens": 732,
+  "completion_tokens": 237,
+  "cost_usd": 0.000252,
+  "error": null,
+  "raw_response": "To calculate the Return on Equity (ROE) for Starboard Logistics Inc. (STLG) for FY2023, we will use the following formula:\n\n\\[\n\\text{ROE} = \\frac{\\text{Net Income}}{\\text{Total Equity}}\n\\]\n\nFrom the provided financial data:\n\n- **Net Income** for FY2023: $281.2 million\n- **Total Equity** for FY2023: $2,324.4 million\n\nNow, we can substitute these values into the ROE formula:\n\n\\[\n\\text{ROE} = \\frac{281.2}{2324.4}\n\\]\n\nCalculating the above expression:\n\n\\[\n\\text{ROE} = 0.1209\n\\]\n\nTo express this as a"
+}

@@ -1,0 +1,19 @@
+{
+  "question_id": "profitability_180",
+  "category": "profitability",
+  "difficulty": "easy",
+  "company": "Horizon Real Estate Trust",
+  "question": "What was the gross margin for FY2022?",
+  "ground_truth": "61.9%",
+  "ground_truth_numeric": 61.9,
+  "model_answer": "$415.0 million",
+  "model_answer_numeric": 415.0,
+  "is_correct": false,
+  "numeric_error": 353.1,
+  "latency_seconds": 4.818,
+  "prompt_tokens": 446,
+  "completion_tokens": 305,
+  "cost_usd": 4.506e-05,
+  "error": null,
+  "raw_response": "To calculate the gross margin for FY2022, we need to follow these steps:\n\n1. Calculate the gross profit for FY2022.\n2. Calculate the cost of revenue for FY2022.\n3. Calculate the gross margin percentage.\n\nStep 1: Calculate the gross profit for FY2022.\nGross Profit = $102.8 + $105.3 + $101.2 + $105.7 = $415.0 million\n\nStep 2: Calculate the cost of revenue for FY2022.\nCost of Revenue = $64.5 + $60.1 + $63.8 + $66.6 = $255.0 million\n\nStep 3: Calculate the gross margin percentage.\nGross Margin = (Gro"
+}

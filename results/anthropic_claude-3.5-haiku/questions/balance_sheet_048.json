@@ -1,0 +1,19 @@
+{
+  "question_id": "balance_sheet_048",
+  "category": "balance_sheet",
+  "difficulty": "easy",
+  "company": "Cascade Pharmaceuticals",
+  "question": "What is the working capital for FY2023?",
+  "ground_truth": "$282.9 million",
+  "ground_truth_numeric": 282.9,
+  "model_answer": "$282.9 million",
+  "model_answer_numeric": 282.9,
+  "is_correct": true,
+  "numeric_error": 0.0,
+  "latency_seconds": 3.877,
+  "prompt_tokens": 460,
+  "completion_tokens": 237,
+  "cost_usd": 0.001316,
+  "error": null,
+  "raw_response": "Let's solve this step by step:\n\n1. Working Capital Formula:\n   Working Capital = Current Assets - Current Liabilities\n\n2. Identify Current Assets:\n   Total Current Assets = $469.1 million\n\n3. Identify Current Liabilities:\n   Total Current Liabilities = $186.2 million\n\n4. Calculate Working Capital:\n   $469.1 million - $186.2 million = $282.9 million\n\n5. Verify the calculation:\n   Current Assets: Cash & Equivalents ($141.2m) + Accounts Receivable ($202.2m) + Inventory ($91.9m) + Other Current Asse"
+}

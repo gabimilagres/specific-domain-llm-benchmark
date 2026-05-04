@@ -1,0 +1,19 @@
+{
+  "question_id": "multi_step_181",
+  "category": "multi_step",
+  "difficulty": "hard",
+  "company": "Pinnacle Healthcare Systems",
+  "question": "If Q4 revenue continues to grow at the same year-over-year rate observed between FY2022 and FY2023, what would the projected Q4 FY2024 revenue be?",
+  "ground_truth": "$633.2 million",
+  "ground_truth_numeric": 633.2,
+  "model_answer": "$633.5 million",
+  "model_answer_numeric": 633.5,
+  "is_correct": true,
+  "numeric_error": 0.3,
+  "latency_seconds": 8.926,
+  "prompt_tokens": 771,
+  "completion_tokens": 421,
+  "cost_usd": 0.00036825,
+  "error": null,
+  "raw_response": "To project the Q4 FY2024 revenue based on the year-over-year growth rate from FY2022 to FY2023, we will follow these steps:\n\n1. **Identify Q4 Revenue for FY2022 and FY2023:**\n   - Q4 FY2022 Revenue: $521.8 million\n   - Q4 FY2023 Revenue: $574.8 million\n\n2. **Calculate the Year-over-Year Growth Rate:**\n   The growth rate can be calculated using the formula:\n   \\[\n   \\text{Growth Rate} = \\frac{\\text{FY2023 Q4 Revenue} - \\text{FY2022 Q4 Revenue}}{\\text{FY2022 Q4 Revenue}} \\times 100\n   \\]\n\n   Plugg"
+}

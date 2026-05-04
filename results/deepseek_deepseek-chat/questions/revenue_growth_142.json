@@ -1,0 +1,19 @@
+{
+  "question_id": "revenue_growth_142",
+  "category": "revenue_growth",
+  "difficulty": "easy",
+  "company": "Nexus Communications Corp.",
+  "question": "What was the revenue growth rate from Q1 to Q2 in FY2021?",
+  "ground_truth": "4.2%",
+  "ground_truth_numeric": 4.2,
+  "model_answer": "4.20%",
+  "model_answer_numeric": 4.2,
+  "is_correct": true,
+  "numeric_error": 0.0,
+  "latency_seconds": 4.705,
+  "prompt_tokens": 455,
+  "completion_tokens": 167,
+  "cost_usd": 0.00011046000000000001,
+  "error": null,
+  "raw_response": "To calculate the revenue growth rate from Q1 to Q2 in FY2021, follow these steps:\n\n1. **Identify Q1 and Q2 Revenue:**\n   - Q1 Revenue = $1,018.5 million  \n   - Q2 Revenue = $1,061.3 million  \n\n2. **Calculate the Change in Revenue (Q2 - Q1):**  \n   Change = $1,061.3 million - $1,018.5 million = $42.8 million  \n\n3. **Calculate the Growth Rate:**  \n   Growth Rate = (Change / Q1 Revenue) × 100  \n   Growth Rate = ($42.8 million / $1,018.5 million) × 100  \n   Growth Rate ≈ 4.20%  \n\nANSWER: 4.20%"
+}

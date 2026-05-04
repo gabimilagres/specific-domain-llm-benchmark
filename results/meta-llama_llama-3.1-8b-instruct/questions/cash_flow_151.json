@@ -1,0 +1,19 @@
+{
+  "question_id": "cash_flow_151",
+  "category": "cash_flow",
+  "difficulty": "medium",
+  "company": "Hartwell Consumer Brands",
+  "question": "What is the free cash flow for FY2023?",
+  "ground_truth": "$366.2 million",
+  "ground_truth_numeric": 366.2,
+  "model_answer": "$366.2 million",
+  "model_answer_numeric": 366.2,
+  "is_correct": true,
+  "numeric_error": 0.0,
+  "latency_seconds": 3.857,
+  "prompt_tokens": 343,
+  "completion_tokens": 125,
+  "cost_usd": 2.808e-05,
+  "error": null,
+  "raw_response": "To calculate the free cash flow for FY2023, we need to analyze the data step by step.\n\n**Step 1: Identify the relevant cash flow components**\n\nFor free cash flow, we need to consider the operating cash flow and the capital expenditures.\n\n**Step 2: Calculate the free cash flow**\n\nFree Cash Flow (FCF) = Operating Cash Flow - Capital Expenditures\n= $523.5 million - ($157.3 million)\n= $366.2 million\n\nTherefore, the free cash flow for FY2023 is $366.2 million.\n\nANSWER: $366.2 million"
+}

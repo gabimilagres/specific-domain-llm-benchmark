@@ -1,0 +1,19 @@
+{
+  "question_id": "profitability_156",
+  "category": "profitability",
+  "difficulty": "easy",
+  "company": "Bluewater Maritime Holdings",
+  "question": "What was the gross margin for FY2021?",
+  "ground_truth": "33.4%",
+  "ground_truth_numeric": 33.4,
+  "model_answer": "33.38%",
+  "model_answer_numeric": 33.38,
+  "is_correct": true,
+  "numeric_error": 0.02,
+  "latency_seconds": 10.793,
+  "prompt_tokens": 437,
+  "completion_tokens": 181,
+  "cost_usd": 0.00011186000000000002,
+  "error": null,
+  "raw_response": "To calculate the gross margin for FY2021, we'll use the following formula:\n\n\\[ \\text{Gross Margin} = \\left( \\frac{\\text{Gross Profit}}{\\text{Revenue}} \\right) \\times 100 \\]\n\nFrom the financial data:\n- **Gross Profit (FY Total)**: $871.6 million  \n- **Revenue (FY Total)**: $2,610.7 million  \n\nNow, plug these values into the formula:\n\n\\[ \\text{Gross Margin} = \\left( \\frac{871.6}{2,610.7} \\right) \\times 100 \\]\n\n\\[ \\text{Gross Margin} = 0.3338 \\times 100 \\]\n\n\\[ \\text{Gross Margin} = 33.38\\% \\]\n\nThus"
+}

@@ -1,0 +1,19 @@
+{
+  "question_id": "balance_sheet_080",
+  "category": "balance_sheet",
+  "difficulty": "easy",
+  "company": "Nexus Communications Corp.",
+  "question": "What is the working capital for FY2023?",
+  "ground_truth": "$812.5 million",
+  "ground_truth_numeric": 812.5,
+  "model_answer": "$812.5 millionassistant",
+  "model_answer_numeric": 812.5,
+  "is_correct": true,
+  "numeric_error": 0.0,
+  "latency_seconds": 27.754,
+  "prompt_tokens": 457,
+  "completion_tokens": 512,
+  "cost_usd": 0.00016835,
+  "error": null,
+  "raw_response": "## Thinking\n\nAlright, let's figure out the working capital for Nexus Communications Corp. for the year FY2023. Working capital is essentially the difference between current assets and current liabilities. So, first, I need to identify what those figures are from the balance sheet.\n\nLooking at the balance sheet, I see that the total current assets are $1,571.7 million. That includes cash and equivalents, accounts receivable, inventory, and other current assets. Now, let's check out the total curr"
+}

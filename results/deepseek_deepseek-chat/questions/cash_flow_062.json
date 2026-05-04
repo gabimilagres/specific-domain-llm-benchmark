@@ -1,0 +1,19 @@
+{
+  "question_id": "cash_flow_062",
+  "category": "cash_flow",
+  "difficulty": "medium",
+  "company": "Pinnacle Healthcare Systems",
+  "question": "What is the free cash flow for FY2023?",
+  "ground_truth": "$367.8 million",
+  "ground_truth_numeric": 367.8,
+  "model_answer": "$367.8 million",
+  "model_answer_numeric": 367.8,
+  "is_correct": true,
+  "numeric_error": 0.0,
+  "latency_seconds": 7.07,
+  "prompt_tokens": 326,
+  "completion_tokens": 112,
+  "cost_usd": 7.700000000000001e-05,
+  "error": null,
+  "raw_response": "To calculate the Free Cash Flow (FCF) for FY2023, we use the following formula:\n\n**Free Cash Flow = Operating Cash Flow - Capital Expenditures**\n\nFrom the provided data:\n- **Operating Cash Flow** = $468.7 million\n- **Capital Expenditures** = ($100.9) million\n\nNow, plug these values into the formula:\n\n**Free Cash Flow = $468.7 million - $100.9 million**\n\n**Free Cash Flow = $367.8 million**\n\nANSWER: $367.8 million"
+}

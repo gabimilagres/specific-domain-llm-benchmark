@@ -1,0 +1,19 @@
+{
+  "question_id": "profitability_164",
+  "category": "profitability",
+  "difficulty": "easy",
+  "company": "Cascade Pharmaceuticals",
+  "question": "What was the gross margin for FY2023?",
+  "ground_truth": "75.0%",
+  "ground_truth_numeric": 75.0,
+  "model_answer": "74.85%assistant",
+  "model_answer_numeric": 74.85,
+  "is_correct": true,
+  "numeric_error": 0.15,
+  "latency_seconds": 28.786,
+  "prompt_tokens": 472,
+  "completion_tokens": 512,
+  "cost_usd": 0.00017461,
+  "error": null,
+  "raw_response": "## Thinking\n\nAlright, let's figure out the gross margin for Cascade Pharmaceuticals for the entire year 2023. First, I need to understand what gross margin actually is. It's basically the percentage of revenue that remains after accounting for the cost of goods sold. So, to get this, I'll need the revenue and the cost of revenue numbers.\n\nLooking at the data, the total revenue for the year is $1,170.2 million. That's a pretty big number! Now, the cost of revenue, which is also known as the cost "
+}

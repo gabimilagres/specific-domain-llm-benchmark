@@ -1,0 +1,19 @@
+{
+  "question_id": "profitability_116",
+  "category": "profitability",
+  "difficulty": "easy",
+  "company": "Cascade Pharmaceuticals",
+  "question": "What was the gross margin for FY2022?",
+  "ground_truth": "74.9%",
+  "ground_truth_numeric": 74.9,
+  "model_answer": "74.8%assistant",
+  "model_answer_numeric": 74.8,
+  "is_correct": true,
+  "numeric_error": 0.1,
+  "latency_seconds": 28.496,
+  "prompt_tokens": 470,
+  "completion_tokens": 512,
+  "cost_usd": 0.00017285,
+  "error": null,
+  "raw_response": "## Thinking\n\nAlright, let's figure out the gross margin for Cascade Pharmaceuticals for the entire year 2022. First, I need to understand what gross margin actually is. It's basically the percentage of revenue that remains after accounting for the cost of goods sold. So, to get this, I'll need the revenue and the cost of revenue numbers.\n\nLooking at the data, the total revenue for the year is $947.1 million. That's a pretty big number! Now, the cost of revenue, which is also known as the cost of"
+}

@@ -1,0 +1,19 @@
+{
+  "question_id": "profitability_165",
+  "category": "profitability",
+  "difficulty": "easy",
+  "company": "Ironclad Defense Systems",
+  "question": "What was the gross margin for FY2023?",
+  "ground_truth": "44.0%",
+  "ground_truth_numeric": 44.0,
+  "model_answer": "44.05%",
+  "model_answer_numeric": 44.05,
+  "is_correct": true,
+  "numeric_error": 0.05,
+  "latency_seconds": 14.237,
+  "prompt_tokens": 439,
+  "completion_tokens": 176,
+  "cost_usd": 0.00011074000000000001,
+  "error": null,
+  "raw_response": "To calculate the gross margin for FY2023, we need to use the following formula:\n\n\\[ \\text{Gross Margin} = \\frac{\\text{Gross Profit}}{\\text{Revenue}} \\]\n\nFrom the financial data provided:\n- Gross Profit for FY2023 = $1,120.5 million\n- Revenue for FY2023 = $2,544.0 million\n\nNow, plug these values into the formula:\n\n\\[ \\text{Gross Margin} = \\frac{1,120.5}{2,544.0} \\]\n\nPerform the division:\n\n\\[ \\text{Gross Margin} = 0.4405 \\]\n\nTo express this as a percentage, multiply by 100:\n\n\\[ \\text{Gross Margin}"
+}

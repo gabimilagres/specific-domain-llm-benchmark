@@ -1,0 +1,19 @@
+{
+  "question_id": "profitability_019",
+  "category": "profitability",
+  "difficulty": "medium",
+  "company": "Hartwell Consumer Brands",
+  "question": "What was the operating margin for FY2023?",
+  "ground_truth": "22.5%",
+  "ground_truth_numeric": 22.5,
+  "model_answer": "22.47%",
+  "model_answer_numeric": 22.47,
+  "is_correct": true,
+  "numeric_error": 0.03,
+  "latency_seconds": 11.418,
+  "prompt_tokens": 439,
+  "completion_tokens": 208,
+  "cost_usd": 0.00011970000000000002,
+  "error": null,
+  "raw_response": "To calculate the operating margin for FY2023, follow these steps:\n\n1. **Identify Operating Income**:  \n   From the income statement, the operating income for FY2023 is **$518.1 million**.\n\n2. **Identify Revenue**:  \n   From the income statement, the total revenue for FY2023 is **$2,305.2 million**.\n\n3. **Calculate Operating Margin**:  \n   Operating margin is calculated as:  \n   \\[\n   \\text{Operating Margin} = \\frac{\\text{Operating Income}}{\\text{Revenue}}\n   \\]  \n   Substituting the values:  \n  "
+}

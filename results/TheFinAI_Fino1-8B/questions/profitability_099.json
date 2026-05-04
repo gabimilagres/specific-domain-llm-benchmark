@@ -1,0 +1,19 @@
+{
+  "question_id": "profitability_099",
+  "category": "profitability",
+  "difficulty": "easy",
+  "company": "Meridian Technologies Inc.",
+  "question": "What was the gross margin for FY2023?",
+  "ground_truth": "68.2%",
+  "ground_truth_numeric": 68.2,
+  "model_answer": "68.25%assistant",
+  "model_answer_numeric": 68.25,
+  "is_correct": true,
+  "numeric_error": 0.05,
+  "latency_seconds": 27.785,
+  "prompt_tokens": 476,
+  "completion_tokens": 512,
+  "cost_usd": 0.00016854,
+  "error": null,
+  "raw_response": "## Thinking\n\nAlright, let's figure out the gross margin for Meridian Technologies Inc. for the year FY2023. First, I need to understand what gross margin actually is. It's basically the percentage of revenue that remains after accounting for the cost of goods sold. So, to get this, I'll need the revenue and the cost of revenue numbers.\n\nLooking at the data, the total revenue for the year is $1,672.4 million. That's a pretty big number! Now, the cost of revenue, which is also known as the cost of"
+}

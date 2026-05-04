@@ -1,0 +1,19 @@
+{
+  "question_id": "financial_ratios_095",
+  "category": "financial_ratios",
+  "difficulty": "medium",
+  "company": "Silverline Financial Group",
+  "question": "What is the Return on Equity (ROE) for FY2023?",
+  "ground_truth": "59.7%",
+  "ground_truth_numeric": 59.7,
+  "model_answer": "59.70%",
+  "model_answer_numeric": 59.7,
+  "is_correct": true,
+  "numeric_error": 0.0,
+  "latency_seconds": 3.601,
+  "prompt_tokens": 788,
+  "completion_tokens": 207,
+  "cost_usd": 0.0014584,
+  "error": null,
+  "raw_response": "Let's calculate the Return on Equity (ROE) step by step:\n\n1. Identify Net Income:\n   From the Income Statement, Net Income for FY2023 = $240.4 million\n\n2. Identify Total Shareholders' Equity:\n   From the Balance Sheet, Total Equity = $402.6 million\n\n3. Calculate ROE:\n   ROE = Net Income ÷ Total Shareholders' Equity\n   ROE = $240.4 million ÷ $402.6 million\n   ROE = 0.5970 or 59.70%\n\n4. Verify calculation:\n   - Net Income is the numerator ✓\n   - Total Shareholders' Equity is the denominator ✓\n   -"
+}

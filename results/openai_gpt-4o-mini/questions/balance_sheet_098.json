@@ -1,0 +1,19 @@
+{
+  "question_id": "balance_sheet_098",
+  "category": "balance_sheet",
+  "difficulty": "easy",
+  "company": "Greenfield Agricultural Inc.",
+  "question": "What is the working capital for FY2023?",
+  "ground_truth": "$213.0 million",
+  "ground_truth_numeric": 213.0,
+  "model_answer": "$213.0 million",
+  "model_answer_numeric": 213.0,
+  "is_correct": true,
+  "numeric_error": 0.0,
+  "latency_seconds": 1.846,
+  "prompt_tokens": 415,
+  "completion_tokens": 127,
+  "cost_usd": 0.00013845,
+  "error": null,
+  "raw_response": "To calculate the working capital for Greenfield Agricultural Inc. (GFAG) for FY2023, we will use the formula:\n\n**Working Capital = Total Current Assets - Total Current Liabilities**\n\nFrom the provided balance sheet data:\n\n- Total Current Assets = $563.4 million\n- Total Current Liabilities = $350.4 million\n\nNow, we will perform the calculation:\n\n**Working Capital = $563.4 million - $350.4 million**\n\nCalculating this gives:\n\n**Working Capital = $213.0 million**\n\nThus, the working capital for FY202"
+}

@@ -1,0 +1,19 @@
+{
+  "question_id": "profitability_137",
+  "category": "profitability",
+  "difficulty": "easy",
+  "company": "Atlas Industrial Holdings",
+  "question": "What was the gross margin for FY2022?",
+  "ground_truth": "38.1%",
+  "ground_truth_numeric": 38.1,
+  "model_answer": "38.06%",
+  "model_answer_numeric": 38.06,
+  "is_correct": true,
+  "numeric_error": 0.04,
+  "latency_seconds": 1.645,
+  "prompt_tokens": 526,
+  "completion_tokens": 173,
+  "cost_usd": 0.0001218,
+  "error": null,
+  "raw_response": "Here's the calculation of the gross margin for Atlas Industrial Holdings (ATLH) in FY2022:\n\n1.  **Identify the relevant values:**\n    *   Revenue (FY Total): $2,946.5 million\n    *   Gross Profit (FY Total): $1,121.6 million\n\n2.  **Calculate the gross margin:**\n    *   Gross Margin = (Gross Profit / Revenue) * 100\n    *   Gross Margin = ($1,121.6 / $2,946.5) * 100\n    *   Gross Margin = 0.3806 * 100\n    *   Gross Margin = 38.06%\n\nANSWER: 38.06%\n"
+}

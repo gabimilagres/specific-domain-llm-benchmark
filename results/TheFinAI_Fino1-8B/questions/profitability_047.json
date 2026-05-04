@@ -1,0 +1,19 @@
+{
+  "question_id": "profitability_047",
+  "category": "profitability",
+  "difficulty": "medium",
+  "company": "Summit Mining Corporation",
+  "question": "What was the operating margin for FY2023?",
+  "ground_truth": "19.0%",
+  "ground_truth_numeric": 19.0,
+  "model_answer": "19.01%assistant",
+  "model_answer_numeric": 19.01,
+  "is_correct": true,
+  "numeric_error": 0.01,
+  "latency_seconds": 28.948,
+  "prompt_tokens": 474,
+  "completion_tokens": 512,
+  "cost_usd": 0.0001756,
+  "error": null,
+  "raw_response": "## Thinking\n\nAlright, let's figure out the operating margin for Summit Mining Corporation's FY2023. First, I need to understand what operating margin is. It's basically the percentage of revenue that remains after covering operating costs, right? So, I'll need the revenue and the operating income for this calculation.\n\nLooking at the data, the total revenue for the year is $2,309.8 million. Got it. Now, for the operating income, it says $438.0 million. Perfect, I have both numbers I need.\n\nNext,"
+}

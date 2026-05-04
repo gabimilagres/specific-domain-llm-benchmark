@@ -1,0 +1,19 @@
+{
+  "question_id": "balance_sheet_021",
+  "category": "balance_sheet",
+  "difficulty": "easy",
+  "company": "Starboard Logistics Inc.",
+  "question": "What is the working capital for FY2023?",
+  "ground_truth": "$715.5 million",
+  "ground_truth_numeric": 715.5,
+  "model_answer": "$715.5 million",
+  "model_answer_numeric": 715.5,
+  "is_correct": true,
+  "numeric_error": 0.0,
+  "latency_seconds": 3.916,
+  "prompt_tokens": 473,
+  "completion_tokens": 245,
+  "cost_usd": 0.0013584,
+  "error": null,
+  "raw_response": "Let's solve this step by step:\n\n1. Working Capital Definition:\n   Working Capital = Total Current Assets - Total Current Liabilities\n\n2. Identify Current Assets:\n   Total Current Assets = $1,301.5 million\n\n3. Identify Current Liabilities:\n   Total Current Liabilities = $586.0 million\n\n4. Calculate Working Capital:\n   $1,301.5 million - $586.0 million = $715.5 million\n\n5. Verify the calculation:\n   Current Assets: Cash & Equivalents ($377.7M) + Accounts Receivable ($570.4M) + Inventory ($246.5M) "
+}

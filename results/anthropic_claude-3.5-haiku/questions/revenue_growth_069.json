@@ -1,0 +1,19 @@
+{
+  "question_id": "revenue_growth_069",
+  "category": "revenue_growth",
+  "difficulty": "easy",
+  "company": "Hartwell Consumer Brands",
+  "question": "What was the revenue growth rate from Q1 to Q2 in FY2021?",
+  "ground_truth": "5.3%",
+  "ground_truth_numeric": 5.3,
+  "model_answer": "5.33%",
+  "model_answer_numeric": 5.33,
+  "is_correct": true,
+  "numeric_error": 0.03,
+  "latency_seconds": 2.903,
+  "prompt_tokens": 499,
+  "completion_tokens": 174,
+  "cost_usd": 0.0010952000000000002,
+  "error": null,
+  "raw_response": "Let's solve this step by step:\n\n1. Q1 Revenue: $482.0 million\n2. Q2 Revenue: $507.7 million\n\n3. Calculate revenue growth:\n   - Absolute growth = Q2 Revenue - Q1 Revenue\n   - Absolute growth = $507.7 million - $482.0 million = $25.7 million\n\n4. Calculate growth rate:\n   - Growth Rate = (Change in Revenue / Original Revenue) × 100%\n   - Growth Rate = ($25.7 million / $482.0 million) × 100%\n   - Growth Rate = 0.0533 × 100%\n   - Growth Rate = 5.33%\n\nANSWER: 5.33%"
+}

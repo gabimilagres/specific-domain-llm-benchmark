@@ -1,0 +1,19 @@
+{
+  "question_id": "financial_ratios_026",
+  "category": "financial_ratios",
+  "difficulty": "medium",
+  "company": "Nexus Communications Corp.",
+  "question": "What is the Return on Equity (ROE) for FY2023?",
+  "ground_truth": "36.2%",
+  "ground_truth_numeric": 36.2,
+  "model_answer": "36.2%",
+  "model_answer_numeric": 36.2,
+  "is_correct": true,
+  "numeric_error": 0.0,
+  "latency_seconds": 4.999,
+  "prompt_tokens": 749,
+  "completion_tokens": 211,
+  "cost_usd": 5.7600000000000004e-05,
+  "error": null,
+  "raw_response": "To calculate the Return on Equity (ROE) for FY2023, we need to follow these steps:\n\n1. Identify the Net Income for FY2023 from the Income Statement.\n2. Identify the Total Equity for FY2023 from the Balance Sheet.\n3. Calculate the ROE using the formula: ROE = Net Income / Total Equity.\n\nFrom the Income Statement, the Net Income for FY2023 is $862.4 million.\n\nFrom the Balance Sheet, the Total Equity for FY2023 is $2,382.0 million.\n\nNow, let's calculate the ROE:\n\nROE = Net Income / Total Equity\n= $"
+}

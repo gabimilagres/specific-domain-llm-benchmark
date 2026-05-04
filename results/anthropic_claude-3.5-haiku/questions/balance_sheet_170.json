@@ -1,0 +1,19 @@
+{
+  "question_id": "balance_sheet_170",
+  "category": "balance_sheet",
+  "difficulty": "easy",
+  "company": "Horizon Real Estate Trust",
+  "question": "What is the working capital for FY2023?",
+  "ground_truth": "$152.1 million",
+  "ground_truth_numeric": 152.1,
+  "model_answer": "$152.1 million",
+  "model_answer_numeric": 152.1,
+  "is_correct": true,
+  "numeric_error": 0.0,
+  "latency_seconds": 3.696,
+  "prompt_tokens": 457,
+  "completion_tokens": 236,
+  "cost_usd": 0.0013096,
+  "error": null,
+  "raw_response": "Let's solve this step by step:\n\n1. Working Capital Formula:\n   Working Capital = Total Current Assets - Total Current Liabilities\n\n2. Identify Current Assets:\n   Total Current Assets = $301.1 million\n\n3. Identify Current Liabilities:\n   Total Current Liabilities = $149.0 million\n\n4. Calculate Working Capital:\n   $301.1 million - $149.0 million = $152.1 million\n\n5. Verify the calculation:\n   Current Assets: Cash & Equivalents ($91.4M) + Accounts Receivable ($133.9M) + Inventory ($53.0M) + Other C"
+}

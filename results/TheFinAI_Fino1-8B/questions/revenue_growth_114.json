@@ -1,0 +1,19 @@
+{
+  "question_id": "revenue_growth_114",
+  "category": "revenue_growth",
+  "difficulty": "easy",
+  "company": "Redwood Retail Partners",
+  "question": "What was the revenue growth rate from Q1 to Q2 in FY2022?",
+  "ground_truth": "12.7%",
+  "ground_truth_numeric": 12.7,
+  "model_answer": "12.74%assistant",
+  "model_answer_numeric": 12.74,
+  "is_correct": true,
+  "numeric_error": 0.04,
+  "latency_seconds": 28.459,
+  "prompt_tokens": 481,
+  "completion_tokens": 512,
+  "cost_usd": 0.00017263,
+  "error": null,
+  "raw_response": "## Thinking\n\nAlright, let's figure out the revenue growth rate from Q1 to Q2 in FY2022. First, I need to find the revenue numbers for both quarters. Looking at the data, Q1 revenue is $309.1 million and Q2 revenue is $348.4 million. \n\nNow, I need to calculate the growth rate. I remember the formula for growth rate is the difference between the new value and the old value, divided by the old value, and then multiplied by 100 to get a percentage. So, let's plug in the numbers: \n\nFirst, I'll find t"
+}

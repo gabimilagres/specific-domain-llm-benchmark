@@ -1,0 +1,19 @@
+{
+  "question_id": "cash_flow_132",
+  "category": "cash_flow",
+  "difficulty": "medium",
+  "company": "Cascade Pharmaceuticals",
+  "question": "What is the free cash flow for FY2023?",
+  "ground_truth": "$228.9 million",
+  "ground_truth_numeric": 228.9,
+  "model_answer": "$228.9 million",
+  "model_answer_numeric": 228.9,
+  "is_correct": true,
+  "numeric_error": 0.0,
+  "latency_seconds": 2.944,
+  "prompt_tokens": 334,
+  "completion_tokens": 221,
+  "cost_usd": 0.0001827,
+  "error": null,
+  "raw_response": "To calculate the free cash flow (FCF) for Cascade Pharmaceuticals (CSPH) for FY2023, we will follow these steps:\n\n1. **Identify Operating Cash Flow**: This is provided directly in the cash flow statement.\n   - Operating Cash Flow = $324.6 million\n\n2. **Identify Capital Expenditures (CapEx)**: This is also provided directly in the cash flow statement.\n   - Capital Expenditures = ($95.7 million)\n\n3. **Calculate Free Cash Flow**: The formula for free cash flow is:\n   \\[\n   \\text{Free Cash Flow} = \\"
+}

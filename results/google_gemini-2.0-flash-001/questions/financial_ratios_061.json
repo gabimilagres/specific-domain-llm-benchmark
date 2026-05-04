@@ -1,0 +1,19 @@
+{
+  "question_id": "financial_ratios_061",
+  "category": "financial_ratios",
+  "difficulty": "medium",
+  "company": "Greenfield Agricultural Inc.",
+  "question": "What is the Return on Equity (ROE) for FY2023?",
+  "ground_truth": "21.9%",
+  "ground_truth_numeric": 21.9,
+  "model_answer": "21.90%",
+  "model_answer_numeric": 21.9,
+  "is_correct": true,
+  "numeric_error": 0.0,
+  "latency_seconds": 1.971,
+  "prompt_tokens": 821,
+  "completion_tokens": 237,
+  "cost_usd": 0.00017690000000000002,
+  "error": null,
+  "raw_response": "Here's the calculation of Return on Equity (ROE) for Greenfield Agricultural Inc. (GFAG) for FY2023:\n\n1.  **Identify Net Income:** From the Income Statement, Net Income for FY2023 is $223.5 million.\n\n2.  **Identify Total Equity:** From the Balance Sheet, Total Equity for FY2023 is $1,020.7 million.\n\n3.  **Calculate ROE:** ROE is calculated as Net Income divided by Total Equity.\n\n    ROE = Net Income / Total Equity\n    ROE = $223.5 million / $1,020.7 million\n    ROE = 0.21896\n\n4.  **Convert to Pe"
+}

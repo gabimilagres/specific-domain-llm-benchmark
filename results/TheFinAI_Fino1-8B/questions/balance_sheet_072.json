@@ -1,0 +1,19 @@
+{
+  "question_id": "balance_sheet_072",
+  "category": "balance_sheet",
+  "difficulty": "easy",
+  "company": "Meridian Technologies Inc.",
+  "question": "What is the working capital for FY2023?",
+  "ground_truth": "$243.4 million",
+  "ground_truth_numeric": 243.4,
+  "model_answer": "$243.4 millionassistant",
+  "model_answer_numeric": 243.4,
+  "is_correct": true,
+  "numeric_error": 0.0,
+  "latency_seconds": 28.859,
+  "prompt_tokens": 447,
+  "completion_tokens": 512,
+  "cost_usd": 0.00017506,
+  "error": null,
+  "raw_response": "## Thinking\n\nAlright, let's figure out the working capital for Meridian Technologies Inc. for the year FY2023. First, I need to understand what working capital actually is. It's basically the difference between a company's current assets and current liabilities. So, I'll need to find those figures from the balance sheet.\n\nOkay, let's see what the balance sheet says. The current assets are listed as $494.9 million. That includes cash and equivalents, accounts receivable, inventory, and other curr"
+}

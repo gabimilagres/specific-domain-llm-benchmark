@@ -1,0 +1,19 @@
+{
+  "question_id": "profitability_143",
+  "category": "profitability",
+  "difficulty": "easy",
+  "company": "Hartwell Consumer Brands",
+  "question": "What was the gross margin for FY2022?",
+  "ground_truth": "52.0%",
+  "ground_truth_numeric": 52.0,
+  "model_answer": "51.95%",
+  "model_answer_numeric": 51.95,
+  "is_correct": true,
+  "numeric_error": 0.05,
+  "latency_seconds": 4.096,
+  "prompt_tokens": 448,
+  "completion_tokens": 209,
+  "cost_usd": 0.0001926,
+  "error": null,
+  "raw_response": "To calculate the gross margin for FY2022, we will use the formula for gross margin, which is:\n\n\\[\n\\text{Gross Margin} = \\frac{\\text{Gross Profit}}{\\text{Revenue}}\n\\]\n\nFrom the income statement data provided, we have:\n\n- **Gross Profit for FY2022**: $1,158.4 million\n- **Revenue for FY2022**: $2,229.6 million\n\nNow, we can plug these values into the formula:\n\n\\[\n\\text{Gross Margin} = \\frac{1,158.4}{2,229.6}\n\\]\n\nCalculating this gives:\n\n\\[\n\\text{Gross Margin} = 0.5195\n\\]\n\nTo express this as a percen"
+}

@@ -1,0 +1,19 @@
+{
+  "question_id": "financial_ratios_195",
+  "category": "financial_ratios",
+  "difficulty": "easy",
+  "company": "Greenfield Agricultural Inc.",
+  "question": "What is the debt-to-equity ratio for FY2023?",
+  "ground_truth": "0.72",
+  "ground_truth_numeric": 0.72,
+  "model_answer": "0.39",
+  "model_answer_numeric": 0.39,
+  "is_correct": false,
+  "numeric_error": 0.33,
+  "latency_seconds": 4.129,
+  "prompt_tokens": 466,
+  "completion_tokens": 235,
+  "cost_usd": 0.0013128,
+  "error": null,
+  "raw_response": "Let's solve this step by step:\n\n1. Identify Total Debt:\n   - Short-Term Debt: $96.1 million\n   - Long-Term Debt: $299.4 million\n   - Total Debt = $96.1 + $299.4 = $395.5 million\n\n2. Identify Total Equity:\n   - Total Equity: $1,020.7 million\n\n3. Calculate Debt-to-Equity Ratio:\n   - Debt-to-Equity Ratio = Total Debt ÷ Total Equity\n   - $395.5 million ÷ $1,020.7 million = 0.39\n\n4. Verify the calculation:\n   - The result is a decimal representing the proportion of debt to equity\n   - A ratio of 0.39"
+}

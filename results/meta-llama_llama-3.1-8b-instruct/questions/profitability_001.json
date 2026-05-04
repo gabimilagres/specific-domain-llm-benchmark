@@ -1,0 +1,19 @@
+{
+  "question_id": "profitability_001",
+  "category": "profitability",
+  "difficulty": "easy",
+  "company": "Summit Mining Corporation",
+  "question": "What was the gross margin for FY2022?",
+  "ground_truth": "40.7%",
+  "ground_truth_numeric": 40.7,
+  "model_answer": "40.67%",
+  "model_answer_numeric": 40.67,
+  "is_correct": true,
+  "numeric_error": 0.03,
+  "latency_seconds": 6.016,
+  "prompt_tokens": 448,
+  "completion_tokens": 177,
+  "cost_usd": 3.7500000000000003e-05,
+  "error": null,
+  "raw_response": "To calculate the gross margin for FY2022, we need to follow these steps:\n\n1. Calculate the gross profit for FY2022.\n2. Calculate the revenue for FY2022.\n3. Calculate the gross margin percentage.\n\nStep 1: Calculate the gross profit for FY2022.\n\nGross Profit = $863.4 million (already given in the data)\n\nStep 2: Calculate the revenue for FY2022.\n\nRevenue = $2,120.5 million (already given in the data)\n\nStep 3: Calculate the gross margin percentage.\n\nGross Margin = (Gross Profit / Revenue) * 100\n= ($"
+}

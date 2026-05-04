@@ -1,0 +1,19 @@
+{
+  "question_id": "profitability_002",
+  "category": "profitability",
+  "difficulty": "medium",
+  "company": "Starboard Logistics Inc.",
+  "question": "What was the operating margin for FY2023?",
+  "ground_truth": "11.9%",
+  "ground_truth_numeric": 11.9,
+  "model_answer": "11.88%",
+  "model_answer_numeric": 11.88,
+  "is_correct": true,
+  "numeric_error": 0.02,
+  "latency_seconds": 3.511,
+  "prompt_tokens": 488,
+  "completion_tokens": 199,
+  "cost_usd": 0.0011864000000000002,
+  "error": null,
+  "raw_response": "Let's solve this step by step:\n\n1. Operating Margin Formula:\nOperating Margin = (Operating Income ÷ Revenue) × 100%\n\n2. Identify Key Values from FY2023 Total:\n- Operating Income: $422.2 million\n- Revenue: $3,551.9 million\n\n3. Calculate Operating Margin:\n($422.2 million ÷ $3,551.9 million) × 100% = 0.1188 × 100% = 11.88%\n\n4. Verify Calculation:\n- Operating Income: $422.2 million ✓\n- Total Revenue: $3,551.9 million ✓\n- Percentage: 11.88% ✓\n\n5. Round to Two Decimal Places:\n11.88%\n\nANSWER: 11.88%"
+}

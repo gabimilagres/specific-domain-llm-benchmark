@@ -1,0 +1,19 @@
+{
+  "question_id": "profitability_067",
+  "category": "profitability",
+  "difficulty": "medium",
+  "company": "Atlas Industrial Holdings",
+  "question": "What was the operating margin for FY2023?",
+  "ground_truth": "18.1%",
+  "ground_truth_numeric": 18.1,
+  "model_answer": "18.07%",
+  "model_answer_numeric": 18.07,
+  "is_correct": true,
+  "numeric_error": 0.03,
+  "latency_seconds": 1.748,
+  "prompt_tokens": 526,
+  "completion_tokens": 132,
+  "cost_usd": 0.00010540000000000001,
+  "error": null,
+  "raw_response": "Here's the calculation of the operating margin for Atlas Industrial Holdings (ATLH) in FY2023:\n\n1.  Identify the Operating Income for FY2023: $549.4 million\n2.  Identify the Revenue for FY2023: $3,041.2 million\n3.  Calculate the Operating Margin: (Operating Income / Revenue) * 100\n    ($549.4 / $3,041.2) * 100 = 18.065%\n\nANSWER: 18.07%\n"
+}

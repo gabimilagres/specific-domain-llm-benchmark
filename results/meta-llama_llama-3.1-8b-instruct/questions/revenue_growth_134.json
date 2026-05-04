@@ -1,0 +1,19 @@
+{
+  "question_id": "revenue_growth_134",
+  "category": "revenue_growth",
+  "difficulty": "easy",
+  "company": "Ironclad Defense Systems",
+  "question": "What was the revenue growth rate from Q1 to Q2 in FY2022?",
+  "ground_truth": "13.1%",
+  "ground_truth_numeric": 13.1,
+  "model_answer": "13.1%",
+  "model_answer_numeric": 13.1,
+  "is_correct": true,
+  "numeric_error": 0.0,
+  "latency_seconds": 3.436,
+  "prompt_tokens": 459,
+  "completion_tokens": 223,
+  "cost_usd": 4.092e-05,
+  "error": null,
+  "raw_response": "To find the revenue growth rate from Q1 to Q2 in FY2022, we need to calculate the percentage change in revenue between these two quarters.\n\nStep 1: Identify the revenue figures for Q1 and Q2.\n- Q1 Revenue: $520.2 million\n- Q2 Revenue: $588.4 million\n\nStep 2: Calculate the difference in revenue between Q2 and Q1.\n- Difference = Q2 Revenue - Q1 Revenue\n- Difference = $588.4 million - $520.2 million\n- Difference = $68.2 million\n\nStep 3: Calculate the percentage change in revenue from Q1 to Q2.\n- Pe"
+}

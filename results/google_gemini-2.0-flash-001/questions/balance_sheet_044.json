@@ -1,0 +1,19 @@
+{
+  "question_id": "balance_sheet_044",
+  "category": "balance_sheet",
+  "difficulty": "easy",
+  "company": "Summit Mining Corporation",
+  "question": "What is the working capital for FY2023?",
+  "ground_truth": "$451.7 million",
+  "ground_truth_numeric": 451.7,
+  "model_answer": "$451.7 million",
+  "model_answer_numeric": 451.7,
+  "is_correct": true,
+  "numeric_error": 0.0,
+  "latency_seconds": 1.475,
+  "prompt_tokens": 456,
+  "completion_tokens": 101,
+  "cost_usd": 8.6e-05,
+  "error": null,
+  "raw_response": "Here's the breakdown to calculate Summit Mining Corporation's working capital for FY2023:\n\nWorking Capital = Total Current Assets - Total Current Liabilities\n\nFrom the provided balance sheet:\nTotal Current Assets = $863.0 million\nTotal Current Liabilities = $411.3 million\n\nWorking Capital = $863.0 million - $411.3 million = $451.7 million\n\nANSWER: $451.7 million\n"
+}

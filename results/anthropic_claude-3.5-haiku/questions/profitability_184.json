@@ -1,0 +1,19 @@
+{
+  "question_id": "profitability_184",
+  "category": "profitability",
+  "difficulty": "easy",
+  "company": "Pacific Coast Energy Corp.",
+  "question": "What was the gross margin for FY2022?",
+  "ground_truth": "42.3%",
+  "ground_truth_numeric": 42.3,
+  "model_answer": "42.36%",
+  "model_answer_numeric": 42.36,
+  "is_correct": true,
+  "numeric_error": 0.06,
+  "latency_seconds": 3.23,
+  "prompt_tokens": 489,
+  "completion_tokens": 184,
+  "cost_usd": 0.0011272,
+  "error": null,
+  "raw_response": "Let's solve this step by step:\n\n1. Gross Margin is calculated by dividing Gross Profit by Revenue\n\n2. From the income statement:\n   - Total Revenue for FY2022: $3,584.7 million\n   - Total Gross Profit for FY2022: $1,517.8 million\n\n3. Gross Margin Calculation:\n   Gross Margin = (Gross Profit ÷ Revenue) × 100%\n   = ($1,517.8 million ÷ $3,584.7 million) × 100%\n   = 0.4236 × 100%\n   = 42.36%\n\n4. Rounding to two decimal places: 42.36%\n\nANSWER: 42.36%"
+}

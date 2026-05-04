@@ -1,0 +1,19 @@
+{
+  "question_id": "revenue_growth_007",
+  "category": "revenue_growth",
+  "difficulty": "medium",
+  "company": "Pinnacle Healthcare Systems",
+  "question": "What was the year-over-year revenue growth from FY2021 to FY2022?",
+  "ground_truth": "10.1%",
+  "ground_truth_numeric": 10.1,
+  "model_answer": "10.08%",
+  "model_answer_numeric": 10.08,
+  "is_correct": true,
+  "numeric_error": 0.02,
+  "latency_seconds": 2.66,
+  "prompt_tokens": 891,
+  "completion_tokens": 226,
+  "cost_usd": 0.00017950000000000003,
+  "error": null,
+  "raw_response": "Here's the breakdown of the revenue growth calculation:\n\n1.  **Identify FY2021 Revenue:** From the provided data, Pinnacle Healthcare Systems' (PHCS) revenue for FY2021 was $1,813.0 million.\n\n2.  **Identify FY2022 Revenue:** From the provided data, Pinnacle Healthcare Systems' (PHCS) revenue for FY2022 was $1,995.7 million.\n\n3.  **Calculate the Revenue Increase:** Subtract FY2021 revenue from FY2022 revenue: $1,995.7 million - $1,813.0 million = $182.7 million.\n\n4.  **Calculate the Percentage Gr"
+}

@@ -1,0 +1,19 @@
+{
+  "question_id": "revenue_growth_148",
+  "category": "revenue_growth",
+  "difficulty": "easy",
+  "company": "Starboard Logistics Inc.",
+  "question": "What was the revenue growth rate from Q1 to Q2 in FY2021?",
+  "ground_truth": "1.4%",
+  "ground_truth_numeric": 1.4,
+  "model_answer": "1.35%",
+  "model_answer_numeric": 1.35,
+  "is_correct": true,
+  "numeric_error": 0.05,
+  "latency_seconds": 10.585,
+  "prompt_tokens": 444,
+  "completion_tokens": 185,
+  "cost_usd": 0.00011396,
+  "error": null,
+  "raw_response": "To calculate the revenue growth rate from Q1 to Q2 in FY2021, follow these steps:\n\n1. **Identify Q1 and Q2 Revenue:**\n   - Q1 Revenue: $724.2 million  \n   - Q2 Revenue: $734.0 million  \n\n2. **Calculate the Revenue Change:**\n   Revenue Change = Q2 Revenue - Q1 Revenue  \n   Revenue Change = $734.0 million - $724.2 million  \n   Revenue Change = $9.8 million  \n\n3. **Calculate the Revenue Growth Rate:**\n   Revenue Growth Rate = (Revenue Change / Q1 Revenue) × 100  \n   Revenue Growth Rate = ($9.8 mill"
+}

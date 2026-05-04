@@ -1,0 +1,19 @@
+{
+  "question_id": "profitability_010",
+  "category": "profitability",
+  "difficulty": "easy",
+  "company": "Cascade Pharmaceuticals",
+  "question": "What was the gross margin for FY2021?",
+  "ground_truth": "74.3%",
+  "ground_truth_numeric": 74.3,
+  "model_answer": "74.37%assistant",
+  "model_answer_numeric": 74.37,
+  "is_correct": true,
+  "numeric_error": 0.07,
+  "latency_seconds": 30.439,
+  "prompt_tokens": 470,
+  "completion_tokens": 512,
+  "cost_usd": 0.00018464,
+  "error": null,
+  "raw_response": "## Thinking\n\nAlright, let's figure out the gross margin for Cascade Pharmaceuticals in FY2021. First, I need to understand what gross margin actually is. It's basically the percentage of revenue that remains after accounting for the cost of goods sold. So, to get this, I'll take the gross profit and divide it by the total revenue, then multiply by 100 to convert it into a percentage.\n\nNow, let's find the numbers I need. The gross profit for the entire year is $582.0 million, and the total revenu"
+}

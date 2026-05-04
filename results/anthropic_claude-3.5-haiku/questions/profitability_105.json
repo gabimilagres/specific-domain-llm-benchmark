@@ -1,0 +1,19 @@
+{
+  "question_id": "profitability_105",
+  "category": "profitability",
+  "difficulty": "medium",
+  "company": "Pacific Coast Energy Corp.",
+  "question": "What was the operating margin for FY2023?",
+  "ground_truth": "20.3%",
+  "ground_truth_numeric": 20.3,
+  "model_answer": "20.33%",
+  "model_answer_numeric": 20.33,
+  "is_correct": true,
+  "numeric_error": 0.03,
+  "latency_seconds": 3.658,
+  "prompt_tokens": 489,
+  "completion_tokens": 197,
+  "cost_usd": 0.0011792,
+  "error": null,
+  "raw_response": "I'll solve this step by step:\n\n1. Operating Margin Formula:\nOperating Margin = (Operating Income ÷ Revenue) × 100%\n\n2. Identify Key Values from FY2023 Total:\n- Operating Income: $765.4 million\n- Total Revenue: $3,764.2 million\n\n3. Calculate Operating Margin:\n($765.4 million ÷ $3,764.2 million) × 100% = 0.2033 × 100% = 20.33%\n\n4. Verify Calculation:\n- Operating Income: $765.4 million ✓\n- Total Revenue: $3,764.2 million ✓\n- Percentage calculation checks out ✓\n\n5. Round to Two Decimal Places:\n20.33"
+}

@@ -1,0 +1,19 @@
+{
+  "question_id": "profitability_046",
+  "category": "profitability",
+  "difficulty": "easy",
+  "company": "Redwood Retail Partners",
+  "question": "What was the gross margin for FY2022?",
+  "ground_truth": "47.8%",
+  "ground_truth_numeric": 47.8,
+  "model_answer": "47.7%",
+  "model_answer_numeric": 47.7,
+  "is_correct": true,
+  "numeric_error": 0.1,
+  "latency_seconds": 3.081,
+  "prompt_tokens": 442,
+  "completion_tokens": 217,
+  "cost_usd": 0.0001965,
+  "error": null,
+  "raw_response": "To calculate the gross margin for Redwood Retail Partners (RWRP) for FY2022, we will use the formula for gross margin:\n\n\\[\n\\text{Gross Margin} = \\frac{\\text{Gross Profit}}{\\text{Revenue}} \\times 100\n\\]\n\nFrom the income statement, we have the following values for FY2022:\n\n- **Gross Profit**: $730.1 million\n- **Revenue**: $1,527.8 million\n\nNow, we will plug these values into the formula:\n\n\\[\n\\text{Gross Margin} = \\frac{730.1}{1,527.8} \\times 100\n\\]\n\nCalculating the fraction:\n\n\\[\n\\frac{730.1}{1,527"
+}

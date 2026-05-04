@@ -1,0 +1,19 @@
+{
+  "question_id": "revenue_growth_088",
+  "category": "revenue_growth",
+  "difficulty": "medium",
+  "company": "Summit Mining Corporation",
+  "question": "What was the year-over-year revenue growth from FY2022 to FY2023?",
+  "ground_truth": "8.9%",
+  "ground_truth_numeric": 8.9,
+  "model_answer": "Here's the calculation",
+  "model_answer_numeric": null,
+  "is_correct": false,
+  "numeric_error": null,
+  "latency_seconds": 3.774,
+  "prompt_tokens": 896,
+  "completion_tokens": 5,
+  "cost_usd": 9.16e-05,
+  "error": null,
+  "raw_response": "Here's the calculation"
+}

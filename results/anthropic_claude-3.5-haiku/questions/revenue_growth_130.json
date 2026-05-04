@@ -1,0 +1,19 @@
+{
+  "question_id": "revenue_growth_130",
+  "category": "revenue_growth",
+  "difficulty": "medium",
+  "company": "Nexus Communications Corp.",
+  "question": "What was the year-over-year revenue growth from FY2021 to FY2022?",
+  "ground_truth": "3.8%",
+  "ground_truth_numeric": 3.8,
+  "model_answer": "3.81%",
+  "model_answer_numeric": 3.81,
+  "is_correct": true,
+  "numeric_error": 0.01,
+  "latency_seconds": 3.314,
+  "prompt_tokens": 846,
+  "completion_tokens": 218,
+  "cost_usd": 0.0015488000000000001,
+  "error": null,
+  "raw_response": "Let's solve this step by step:\n\n1. Identify total annual revenue for FY2021:\n   FY2021 Total Revenue = $4,227.6 million\n\n2. Identify total annual revenue for FY2022:\n   FY2022 Total Revenue = $4,388.8 million\n\n3. Calculate revenue growth:\n   Revenue Growth = (FY2022 Revenue - FY2021 Revenue) / FY2021 Revenue\n   = ($4,388.8 million - $4,227.6 million) / $4,227.6 million\n   = $161.2 million / $4,227.6 million\n   = 0.0381 or 3.81%\n\n4. Verify the calculation:\n   3.81% represents the year-over-year r"
+}

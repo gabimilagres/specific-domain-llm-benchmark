@@ -1,0 +1,19 @@
+{
+  "question_id": "profitability_100",
+  "category": "profitability",
+  "difficulty": "easy",
+  "company": "Starboard Logistics Inc.",
+  "question": "What was the gross margin for FY2023?",
+  "ground_truth": "29.8%",
+  "ground_truth_numeric": 29.8,
+  "model_answer": "29.85%",
+  "model_answer_numeric": 29.85,
+  "is_correct": true,
+  "numeric_error": 0.05,
+  "latency_seconds": 4.193,
+  "prompt_tokens": 447,
+  "completion_tokens": 215,
+  "cost_usd": 0.00019605,
+  "error": null,
+  "raw_response": "To calculate the gross margin for FY2023, we will use the following formula:\n\n\\[\n\\text{Gross Margin} = \\frac{\\text{Gross Profit}}{\\text{Revenue}} \\times 100\n\\]\n\nFrom the income statement, we have:\n\n- **Gross Profit (FY Total)**: $1,059.3 million\n- **Revenue (FY Total)**: $3,551.9 million\n\nNow, we can plug these values into the formula:\n\n\\[\n\\text{Gross Margin} = \\frac{1,059.3}{3,551.9} \\times 100\n\\]\n\nCalculating the fraction:\n\n\\[\n\\frac{1,059.3}{3,551.9} \\approx 0.2985\n\\]\n\nNow, converting this to "
+}

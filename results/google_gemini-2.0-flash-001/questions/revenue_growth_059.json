@@ -1,0 +1,19 @@
+{
+  "question_id": "revenue_growth_059",
+  "category": "revenue_growth",
+  "difficulty": "medium",
+  "company": "Silverline Financial Group",
+  "question": "What was the year-over-year revenue growth from FY2022 to FY2023?",
+  "ground_truth": "11.5%",
+  "ground_truth_numeric": 11.5,
+  "model_answer": "11.54%",
+  "model_answer_numeric": 11.54,
+  "is_correct": true,
+  "numeric_error": 0.04,
+  "latency_seconds": 2.053,
+  "prompt_tokens": 879,
+  "completion_tokens": 206,
+  "cost_usd": 0.00017030000000000002,
+  "error": null,
+  "raw_response": "Here's the breakdown of the revenue growth calculation:\n\n1. **Identify FY2022 Revenue:** From the provided data, Silverline Financial Group's (SLFG) revenue for FY2022 was $1,036.1 million.\n\n2. **Identify FY2023 Revenue:** From the provided data, SLFG's revenue for FY2023 was $1,155.7 million.\n\n3. **Calculate the Dollar Increase in Revenue:** $1,155.7 million (FY2023) - $1,036.1 million (FY2022) = $119.6 million\n\n4. **Calculate the Percentage Increase (Year-over-Year Growth):** ($119.6 million /"
+}

@@ -1,0 +1,19 @@
+{
+  "question_id": "cash_flow_066",
+  "category": "cash_flow",
+  "difficulty": "medium",
+  "company": "Silverline Financial Group",
+  "question": "What is the free cash flow for FY2023?",
+  "ground_truth": "$248.6 million",
+  "ground_truth_numeric": 248.6,
+  "model_answer": "FCF = Operating Cash Flow - Capital Expenditures - Changes in Working Capital - Stock-Based Compensation - Debt",
+  "model_answer_numeric": null,
+  "is_correct": false,
+  "numeric_error": null,
+  "latency_seconds": 12.926,
+  "prompt_tokens": 342,
+  "completion_tokens": 512,
+  "cost_usd": 5.124e-05,
+  "error": null,
+  "raw_response": "To calculate the free cash flow for FY2023, we need to analyze the data step by step.\n\n**Step 1: Identify the relevant components**\n\nFree cash flow (FCF) is the cash flow available to a company's investors after deducting the funds invested in the company's operations and assets. The relevant components for calculating FCF are:\n\n* Operating Cash Flow (OCF)\n* Capital Expenditures (CapEx)\n\n**Step 2: Calculate the free cash flow**\n\nFree Cash Flow (FCF) = Operating Cash Flow (OCF) - Capital Expendit"
+}

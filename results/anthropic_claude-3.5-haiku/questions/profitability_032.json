@@ -1,0 +1,19 @@
+{
+  "question_id": "profitability_032",
+  "category": "profitability",
+  "difficulty": "medium",
+  "company": "Silverline Financial Group",
+  "question": "What was the operating margin for FY2023?",
+  "ground_truth": "28.1%",
+  "ground_truth_numeric": 28.1,
+  "model_answer": "28.07%",
+  "model_answer_numeric": 28.07,
+  "is_correct": true,
+  "numeric_error": 0.03,
+  "latency_seconds": 3.799,
+  "prompt_tokens": 483,
+  "completion_tokens": 227,
+  "cost_usd": 0.0012944,
+  "error": null,
+  "raw_response": "Let's solve this step by step:\n\n1. Operating Margin Formula:\nOperating Margin = (Operating Income ÷ Revenue) × 100%\n\n2. Identify Key Values from the Income Statement:\n- Operating Income for FY2023: $324.5 million\n- Total Revenue for FY2023: $1,155.7 million\n\n3. Calculate Operating Margin:\n($324.5 million ÷ $1,155.7 million) × 100% = 0.2807 × 100% = 28.07%\n\n4. Verify Calculation:\n- Operating Income: $324.5 million ✓\n- Revenue: $1,155.7 million ✓\n- Calculation: (324.5 ÷ 1,155.7) × 100% = 28.07% ✓\n"
+}

@@ -1,0 +1,19 @@
+{
+  "question_id": "comparative_127",
+  "category": "comparative",
+  "difficulty": "easy",
+  "company": "Hartwell Consumer Brands",
+  "question": "Which segment had the highest total revenue in FY2023, and what was the amount?",
+  "ground_truth": "Household Products: $920.7 million",
+  "ground_truth_numeric": 920.7,
+  "model_answer": "$920.7 million",
+  "model_answer_numeric": 920.7,
+  "is_correct": true,
+  "numeric_error": 0.0,
+  "latency_seconds": 2.454,
+  "prompt_tokens": 292,
+  "completion_tokens": 170,
+  "cost_usd": 0.0001458,
+  "error": null,
+  "raw_response": "To determine which segment had the highest total revenue in FY2023 for Hartwell Consumer Brands (HCBR), we will analyze the total revenue for each segment as provided in the data.\n\n1. **Household Products**: \n   - Total Revenue = $920.7 million\n\n2. **Personal Care**: \n   - Total Revenue = $818.6 million\n\n3. **Food & Beverage**: \n   - Total Revenue = $565.8 million\n\nNow, we will compare the total revenues of each segment:\n\n- Household Products: $920.7 million\n- Personal Care: $818.6 million\n- Foo"
+}

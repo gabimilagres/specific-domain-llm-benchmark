@@ -1,0 +1,19 @@
+{
+  "question_id": "profitability_100",
+  "category": "profitability",
+  "difficulty": "easy",
+  "company": "Starboard Logistics Inc.",
+  "question": "What was the gross margin for FY2023?",
+  "ground_truth": "29.8%",
+  "ground_truth_numeric": 29.8,
+  "model_answer": "29.8%assistant",
+  "model_answer_numeric": 29.8,
+  "is_correct": true,
+  "numeric_error": 0.0,
+  "latency_seconds": 28.084,
+  "prompt_tokens": 478,
+  "completion_tokens": 512,
+  "cost_usd": 0.00017036,
+  "error": null,
+  "raw_response": "## Thinking\n\nAlright, let's figure out the gross margin for Starboard Logistics Inc. for the entire year FY2023. First, I need to understand what gross margin actually is. It's basically the percentage of revenue that remains after accounting for the cost of goods sold. So, to calculate it, I'll take the gross profit and divide it by the total revenue, then multiply by 100 to get a percentage.\n\nNow, let's find the numbers I need. The gross profit for the year is $1,059.3 million, and the total r"
+}

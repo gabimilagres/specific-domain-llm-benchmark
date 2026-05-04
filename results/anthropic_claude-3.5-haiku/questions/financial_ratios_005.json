@@ -1,0 +1,19 @@
+{
+  "question_id": "financial_ratios_005",
+  "category": "financial_ratios",
+  "difficulty": "easy",
+  "company": "Nexus Communications Corp.",
+  "question": "What is the current ratio for FY2023?",
+  "ground_truth": "2.07",
+  "ground_truth_numeric": 2.07,
+  "model_answer": "2.07",
+  "model_answer_numeric": 2.07,
+  "is_correct": true,
+  "numeric_error": 0.0,
+  "latency_seconds": 3.029,
+  "prompt_tokens": 471,
+  "completion_tokens": 168,
+  "cost_usd": 0.0010488,
+  "error": null,
+  "raw_response": "Let's solve this step by step:\n\n1. Current Ratio Formula:\n   Current Ratio = Total Current Assets ÷ Total Current Liabilities\n\n2. Identify the values from the balance sheet:\n   - Total Current Assets: $1,571.7 million\n   - Total Current Liabilities: $759.2 million\n\n3. Calculate the Current Ratio:\n   $1,571.7 million ÷ $759.2 million = 2.07\n\n4. Verify the calculation:\n   2.07 indicates that for every $1 of current liabilities, the company has $2.07 in current assets, which suggests strong short-t"
+}

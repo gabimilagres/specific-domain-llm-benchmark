@@ -1,0 +1,19 @@
+{
+  "question_id": "balance_sheet_029",
+  "category": "balance_sheet",
+  "difficulty": "easy",
+  "company": "Redwood Retail Partners",
+  "question": "What is the working capital for FY2023?",
+  "ground_truth": "$319.9 million",
+  "ground_truth_numeric": 319.9,
+  "model_answer": "$319.9 million",
+  "model_answer_numeric": 319.9,
+  "is_correct": true,
+  "numeric_error": 0.0,
+  "latency_seconds": 5.541,
+  "prompt_tokens": 421,
+  "completion_tokens": 214,
+  "cost_usd": 3.81e-05,
+  "error": null,
+  "raw_response": "To calculate the working capital for FY2023, we need to follow these steps:\n\n1. Calculate the Total Current Assets\n2. Calculate the Total Current Liabilities\n3. Subtract the Total Current Liabilities from the Total Current Assets to get the Working Capital\n\n**Step 1: Calculate the Total Current Assets**\n\nTotal Current Assets = Cash & Equivalents + Accounts Receivable + Inventory + Other Current Assets\n= $237.1 + $206.2 + $131.8 + $48.8\n= $623.8\n\n**Step 2: Calculate the Total Current Liabilities*"
+}

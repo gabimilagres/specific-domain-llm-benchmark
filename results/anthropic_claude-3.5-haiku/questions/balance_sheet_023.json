@@ -1,0 +1,19 @@
+{
+  "question_id": "balance_sheet_023",
+  "category": "balance_sheet",
+  "difficulty": "easy",
+  "company": "Ironclad Defense Systems",
+  "question": "What is the working capital for FY2023?",
+  "ground_truth": "$521.4 million",
+  "ground_truth_numeric": 521.4,
+  "model_answer": "$521.4 million",
+  "model_answer_numeric": 521.4,
+  "is_correct": true,
+  "numeric_error": 0.0,
+  "latency_seconds": 2.609,
+  "prompt_tokens": 467,
+  "completion_tokens": 165,
+  "cost_usd": 0.0010336,
+  "error": null,
+  "raw_response": "Let's solve this step by step:\n\n1. Working Capital Formula:\n   Working Capital = Current Assets - Current Liabilities\n\n2. Identify Current Assets:\n   Total Current Assets = $1,072.1 million\n\n3. Identify Current Liabilities:\n   Total Current Liabilities = $550.7 million\n\n4. Calculate Working Capital:\n   $1,072.1 million - $550.7 million = $521.4 million\n\n5. Verify the calculation:\n   Current Assets: $1,072.1 million\n   Current Liabilities: $550.7 million\n   Difference: $521.4 million ✓\n\nANSWER: $"
+}

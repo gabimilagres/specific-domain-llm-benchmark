@@ -1,0 +1,19 @@
+{
+  "question_id": "profitability_046",
+  "category": "profitability",
+  "difficulty": "easy",
+  "company": "Redwood Retail Partners",
+  "question": "What was the gross margin for FY2022?",
+  "ground_truth": "47.8%",
+  "ground_truth_numeric": 47.8,
+  "model_answer": "47.8%",
+  "model_answer_numeric": 47.8,
+  "is_correct": true,
+  "numeric_error": 0.0,
+  "latency_seconds": 0.625,
+  "prompt_tokens": 473,
+  "completion_tokens": 173,
+  "cost_usd": 3.876e-05,
+  "error": null,
+  "raw_response": "To calculate the gross margin for FY2022, we need to follow these steps:\n\n1. Calculate the total gross profit for FY2022.\n2. Calculate the total revenue for FY2022.\n3. Calculate the gross margin percentage.\n\nStep 1: Calculate the total gross profit for FY2022.\n\nGross Profit (FY Total) = $730.1 million\n\nStep 2: Calculate the total revenue for FY2022.\n\nRevenue (FY Total) = $1,527.8 million\n\nStep 3: Calculate the gross margin percentage.\n\nGross Margin = (Gross Profit / Revenue) * 100\nGross Margin ="
+}

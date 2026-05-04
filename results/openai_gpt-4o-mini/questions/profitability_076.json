@@ -1,0 +1,19 @@
+{
+  "question_id": "profitability_076",
+  "category": "profitability",
+  "difficulty": "easy",
+  "company": "Meridian Technologies Inc.",
+  "question": "What was the gross margin for FY2022?",
+  "ground_truth": "68.3%",
+  "ground_truth_numeric": 68.3,
+  "model_answer": "68.35%",
+  "model_answer_numeric": 68.35,
+  "is_correct": true,
+  "numeric_error": 0.05,
+  "latency_seconds": 2.823,
+  "prompt_tokens": 442,
+  "completion_tokens": 207,
+  "cost_usd": 0.00019049999999999997,
+  "error": null,
+  "raw_response": "To calculate the gross margin for FY2022, we need to use the formula for gross margin, which is:\n\n\\[\n\\text{Gross Margin} = \\frac{\\text{Gross Profit}}{\\text{Revenue}}\n\\]\n\nFrom the provided income statement data, we have:\n\n- **Total Revenue for FY2022**: $1,431.2 million\n- **Total Gross Profit for FY2022**: $977.7 million\n\nNow, we can plug these values into the formula:\n\n\\[\n\\text{Gross Margin} = \\frac{977.7}{1431.2}\n\\]\n\nCalculating this gives:\n\n\\[\n\\text{Gross Margin} = 0.6835\n\\]\n\nTo express this a"
+}

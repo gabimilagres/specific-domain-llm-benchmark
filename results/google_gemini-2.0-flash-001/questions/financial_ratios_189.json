@@ -1,0 +1,19 @@
+{
+  "question_id": "financial_ratios_189",
+  "category": "financial_ratios",
+  "difficulty": "medium",
+  "company": "Hartwell Consumer Brands",
+  "question": "What is the Return on Equity (ROE) for FY2023?",
+  "ground_truth": "22.6%",
+  "ground_truth_numeric": 22.6,
+  "model_answer": "22.6%",
+  "model_answer_numeric": 22.6,
+  "is_correct": true,
+  "numeric_error": 0.0,
+  "latency_seconds": 3.109,
+  "prompt_tokens": 842,
+  "completion_tokens": 209,
+  "cost_usd": 0.0001678,
+  "error": null,
+  "raw_response": "Here's the calculation of Return on Equity (ROE) for Hartwell Consumer Brands (HCBR) for FY2023:\n\n1.  **Identify Net Income:** From the Income Statement, Net Income for FY2023 is $376.0 million.\n\n2.  **Identify Total Equity:** From the Balance Sheet, Total Equity for FY2023 is $1,664.1 million.\n\n3.  **Calculate ROE:** ROE is calculated as Net Income divided by Total Equity.\n\n    ROE = Net Income / Total Equity\n    ROE = $376.0 million / $1,664.1 million\n    ROE = 0.226\n\n4.  **Convert to Percenta"
+}

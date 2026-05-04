@@ -1,0 +1,19 @@
+{
+  "question_id": "cash_flow_015",
+  "category": "cash_flow",
+  "difficulty": "medium",
+  "company": "Starboard Logistics Inc.",
+  "question": "What is the free cash flow for FY2023?",
+  "ground_truth": "$205.5 million",
+  "ground_truth_numeric": 205.5,
+  "model_answer": "$205.5 million",
+  "model_answer_numeric": 205.5,
+  "is_correct": true,
+  "numeric_error": 0.0,
+  "latency_seconds": 3.058,
+  "prompt_tokens": 336,
+  "completion_tokens": 222,
+  "cost_usd": 0.0001836,
+  "error": null,
+  "raw_response": "To calculate the Free Cash Flow (FCF) for Starboard Logistics Inc. (STLG) for FY2023, we will follow these steps:\n\n1. **Identify Operating Cash Flow**: This is provided directly in the cash flow statement.\n   - Operating Cash Flow = $553.1 million\n\n2. **Identify Capital Expenditures (CapEx)**: This is also provided in the investing activities section.\n   - Capital Expenditures = ($347.6 million)\n\n3. **Calculate Free Cash Flow**: The formula for Free Cash Flow is:\n   \\[\n   \\text{Free Cash Flow} ="
+}

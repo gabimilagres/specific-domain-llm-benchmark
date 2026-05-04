@@ -1,0 +1,19 @@
+{
+  "question_id": "cash_flow_193",
+  "category": "cash_flow",
+  "difficulty": "medium",
+  "company": "Pacific Coast Energy Corp.",
+  "question": "What is the free cash flow for FY2023?",
+  "ground_truth": "$546.8 million",
+  "ground_truth_numeric": 546.8,
+  "model_answer": "$546.8 million",
+  "model_answer_numeric": 546.8,
+  "is_correct": true,
+  "numeric_error": 0.0,
+  "latency_seconds": 1.374,
+  "prompt_tokens": 361,
+  "completion_tokens": 88,
+  "cost_usd": 7.13e-05,
+  "error": null,
+  "raw_response": "Here's the breakdown to calculate Free Cash Flow (FCF):\n\nFree Cash Flow is calculated as Operating Cash Flow less Capital Expenditures.\n\nOperating Cash Flow = $758.8 million\nCapital Expenditures = ($212.0) million\n\nFCF = $758.8 - $212.0 = $546.8 million\n\nANSWER: $546.8 million\n"
+}

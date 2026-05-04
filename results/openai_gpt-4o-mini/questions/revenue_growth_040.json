@@ -1,0 +1,19 @@
+{
+  "question_id": "revenue_growth_040",
+  "category": "revenue_growth",
+  "difficulty": "medium",
+  "company": "Atlas Industrial Holdings",
+  "question": "What was the year-over-year revenue growth from FY2022 to FY2023?",
+  "ground_truth": "3.2%",
+  "ground_truth_numeric": 3.2,
+  "model_answer": "} 3.21\\%",
+  "model_answer_numeric": 3.21,
+  "is_correct": true,
+  "numeric_error": 0.01,
+  "latency_seconds": 3.292,
+  "prompt_tokens": 754,
+  "completion_tokens": 301,
+  "cost_usd": 0.0002937,
+  "error": null,
+  "raw_response": "To calculate the year-over-year revenue growth from FY2022 to FY2023, we will follow these steps:\n\n1. **Identify the total revenue for FY2022 and FY2023**:\n   - FY2022 Total Revenue: $2,946.5 million\n   - FY2023 Total Revenue: $3,041.2 million\n\n2. **Calculate the difference in revenue between FY2023 and FY2022**:\n   \\[\n   \\text{Revenue Increase} = \\text{FY2023 Revenue} - \\text{FY2022 Revenue}\n   \\]\n   \\[\n   \\text{Revenue Increase} = 3,041.2 - 2,946.5 = 94.7 \\text{ million}\n   \\]\n\n3. **Calculate "
+}

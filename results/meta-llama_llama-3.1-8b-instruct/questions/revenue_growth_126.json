@@ -1,0 +1,19 @@
+{
+  "question_id": "revenue_growth_126",
+  "category": "revenue_growth",
+  "difficulty": "easy",
+  "company": "Redwood Retail Partners",
+  "question": "What was the revenue growth rate from Q1 to Q2 in FY2023?",
+  "ground_truth": "11.8%",
+  "ground_truth_numeric": 11.8,
+  "model_answer": "11.74%",
+  "model_answer_numeric": 11.74,
+  "is_correct": true,
+  "numeric_error": 0.06,
+  "latency_seconds": 3.778,
+  "prompt_tokens": 456,
+  "completion_tokens": 203,
+  "cost_usd": 3.954e-05,
+  "error": null,
+  "raw_response": "To find the revenue growth rate from Q1 to Q2 in FY2023, we need to calculate the percentage change in revenue from Q1 to Q2.\n\nStep 1: Identify the revenue figures for Q1 and Q2.\nQ1 Revenue = $320.1 million\nQ2 Revenue = $357.8 million\n\nStep 2: Calculate the change in revenue from Q1 to Q2.\nChange in Revenue = Q2 Revenue - Q1 Revenue\n= $357.8 million - $320.1 million\n= $37.7 million\n\nStep 3: Calculate the percentage change in revenue from Q1 to Q2.\nPercentage Change = (Change in Revenue / Q1 Reve"
+}

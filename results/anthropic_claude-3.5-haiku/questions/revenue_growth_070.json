@@ -1,0 +1,19 @@
+{
+  "question_id": "revenue_growth_070",
+  "category": "revenue_growth",
+  "difficulty": "medium",
+  "company": "Ironclad Defense Systems",
+  "question": "What was the year-over-year revenue growth from FY2021 to FY2022?",
+  "ground_truth": "6.6%",
+  "ground_truth_numeric": 6.6,
+  "model_answer": "6.63%",
+  "model_answer_numeric": 6.63,
+  "is_correct": true,
+  "numeric_error": 0.03,
+  "latency_seconds": 3.443,
+  "prompt_tokens": 820,
+  "completion_tokens": 214,
+  "cost_usd": 0.0015119999999999999,
+  "error": null,
+  "raw_response": "Let's solve this step by step:\n\n1. Identify total revenue for FY2021:\n   FY2021 Total Revenue = $2,196.0 million\n\n2. Identify total revenue for FY2022:\n   FY2022 Total Revenue = $2,341.6 million\n\n3. Calculate the revenue growth:\n   Revenue Growth = (FY2022 Revenue - FY2021 Revenue) / FY2021 Revenue\n   = ($2,341.6 million - $2,196.0 million) / $2,196.0 million\n   = $145.6 million / $2,196.0 million\n   = 0.0663 or 6.63%\n\n4. Verify the calculation:\n   6.63% represents the year-over-year revenue gro"
+}

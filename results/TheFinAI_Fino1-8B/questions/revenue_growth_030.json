@@ -1,0 +1,19 @@
+{
+  "question_id": "revenue_growth_030",
+  "category": "revenue_growth",
+  "difficulty": "easy",
+  "company": "Greenfield Agricultural Inc.",
+  "question": "What was the revenue growth rate from Q1 to Q2 in FY2023?",
+  "ground_truth": "59.5%",
+  "ground_truth_numeric": 59.5,
+  "model_answer": "59.55%.",
+  "model_answer_numeric": 59.55,
+  "is_correct": true,
+  "numeric_error": 0.05,
+  "latency_seconds": 28.435,
+  "prompt_tokens": 483,
+  "completion_tokens": 512,
+  "cost_usd": 0.00017248,
+  "error": null,
+  "raw_response": "## Thinking\n\nAlright, let's figure out the revenue growth rate from Q1 to Q2 in FY2023. First, I need to find the revenue numbers for both quarters. Looking at the data, Q1 revenue is $349.8 million and Q2 revenue is $557.8 million. \n\nNow, I need to calculate the growth rate. The formula for revenue growth rate is the difference between the Q2 and Q1 revenues divided by the Q1 revenue, and then multiplied by 100 to get a percentage. So, let's do the math: \n\nFirst, I'll subtract the Q1 revenue fr"
+}

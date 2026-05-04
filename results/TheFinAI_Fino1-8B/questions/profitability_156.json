@@ -1,0 +1,19 @@
+{
+  "question_id": "profitability_156",
+  "category": "profitability",
+  "difficulty": "easy",
+  "company": "Bluewater Maritime Holdings",
+  "question": "What was the gross margin for FY2021?",
+  "ground_truth": "33.4%",
+  "ground_truth_numeric": 33.4,
+  "model_answer": "33.49%assistant",
+  "model_answer_numeric": 33.49,
+  "is_correct": true,
+  "numeric_error": 0.09,
+  "latency_seconds": 28.73,
+  "prompt_tokens": 476,
+  "completion_tokens": 512,
+  "cost_usd": 0.00017427,
+  "error": null,
+  "raw_response": "## Thinking\n\nAlright, let's figure out the gross margin for Bluewater Maritime Holdings for the year 2021. First, I need to understand what gross margin actually is. It's basically the percentage of revenue that remains after accounting for the cost of goods sold. So, to get this, I'll need the revenue and the cost of revenue numbers from the data.\n\nLooking at the data, the total revenue for the year is $2,610.7 million. That's quite a lot! Now, the cost of revenue, which is also known as the co"
+}

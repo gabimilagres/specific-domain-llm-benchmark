@@ -1,0 +1,19 @@
+{
+  "question_id": "revenue_growth_196",
+  "category": "revenue_growth",
+  "difficulty": "medium",
+  "company": "Cascade Pharmaceuticals",
+  "question": "What was the year-over-year revenue growth from FY2021 to FY2022?",
+  "ground_truth": "21.0%",
+  "ground_truth_numeric": 21.0,
+  "model_answer": "21.03%assistant",
+  "model_answer_numeric": 21.03,
+  "is_correct": true,
+  "numeric_error": 0.03,
+  "latency_seconds": 27.885,
+  "prompt_tokens": 772,
+  "completion_tokens": 512,
+  "cost_usd": 0.00016915,
+  "error": null,
+  "raw_response": "## Thinking\n\nAlright, let's figure out the year-over-year revenue growth from FY2021 to FY2022. First, I need to find the revenue numbers for both years. Looking at the data, I see that in FY2021, the revenue was $783.0 million. Now, let's check the revenue for FY2022, which is $947.1 million. \n\nOkay, so I have both numbers. Now, I need to calculate the growth. To do that, I'll use the formula for revenue growth, which is the difference between the new revenue and the old revenue, divided by the"
+}

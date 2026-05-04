@@ -1,0 +1,19 @@
+{
+  "question_id": "balance_sheet_185",
+  "category": "balance_sheet",
+  "difficulty": "easy",
+  "company": "Silverline Financial Group",
+  "question": "What is the working capital for FY2023?",
+  "ground_truth": "$230.2 million",
+  "ground_truth_numeric": 230.2,
+  "model_answer": "$230.2 million",
+  "model_answer_numeric": 230.2,
+  "is_correct": true,
+  "numeric_error": 0.0,
+  "latency_seconds": 4.716,
+  "prompt_tokens": 404,
+  "completion_tokens": 142,
+  "cost_usd": 9.632e-05,
+  "error": null,
+  "raw_response": "To calculate the working capital for Silverline Financial Group (SLFG) for FY2023, we follow these steps:\n\n### Step 1: Identify Current Assets and Current Liabilities\nFrom the balance sheet:\n- **Total Current Assets** = $451.7 million  \n- **Total Current Liabilities** = $221.5 million  \n\n### Step 2: Calculate Working Capital\nWorking Capital is calculated as:  \n**Working Capital = Total Current Assets - Total Current Liabilities**  \n\nPlugging in the numbers:  \nWorking Capital = $451.7 million - $"
+}

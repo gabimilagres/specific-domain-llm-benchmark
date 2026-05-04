@@ -71,17 +71,4 @@ python main.py visualize
 
 ## Resultados
 
-Após a avaliação, 6 gráficos são gerados em `results/`:
-
-1. **Overall Accuracy** — Acurácia geral por modelo
-2. **Category Accuracy** — Acurácia por categoria de questão
-3. **Difficulty Curve** — Degradação de acurácia por dificuldade
-4. **Latency** — Tempo médio de resposta
-5. **Radar Comparison** — Comparação multidimensional
-6. **Cost vs Accuracy** — Eficiência custo-benefício
-
-## Custo Estimado
-
-Usando modelos de custo reduzido (mini/flash/haiku), o custo total para
-avaliar 200 questões em todos os modelos fica abaixo de **$1 USD**.
-
+A conclusão completa está [aqui](CONCLUSION.md).
